@@ -20,7 +20,7 @@ for filename in os.listdir('json'):
 		for histItem in item['residence_history']:
 			if 'year' in histItem and histItem['year'] is not None:
 				print(histItem['year'])
-				yearFrags = list(filter(isInt, histItem['year'].split('-')))
+				yearFrags = list(filter(isInt, histItem['year'].replace('–', '-').split('-')))
 				print(yearFrags)
 				if len(yearFrags) > 0:
 					histItem['year_from_value'] = int(re.sub('[^0-9]', '', yearFrags[0]))
