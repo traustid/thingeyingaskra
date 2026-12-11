@@ -748,8 +748,8 @@
     },
     {
         "person": {
-            "name": "Hjálmar Jónsson",
-            "status": "ásk. g.",
+            "name": "Hjálmar Jónasson",
+            "status": "ósk. g.",
             "unmarried": false,
             "birth": {
                 "original_string": "F. 28/5. 1823 í Fótaskinni.",
@@ -819,7 +819,7 @@
                 "Jónsson"
             ],
             "firstName": "Hjálmar",
-            "lastName": "Jónsson"
+            "lastName": "Jónasson"
         },
         "spouse": [
             {
@@ -937,28 +937,76 @@
                 }
             },
             {
-                "original_string": "Hjá for. í Arbot 1825-26",
+                "original_string": "Hjá for. í Árbót 1825-26",
                 "year_or_period": "1825-1826",
                 "age": null,
                 "status": "",
-                "location": "Arbot",
+                "location": "Árbót",
                 "note": "Hjá for.",
                 "note_ref": null,
                 "year": "1825-1826",
                 "year_from_value": 1825,
-                "year_to_value": 1826
+                "year_to_value": 1826,
+                "location_obj": {
+                    "id": 16499,
+                    "name": "Árbót",
+                    "lat": "65.911569209",
+                    "lng": "-17.4062919617",
+                    "location_type": {
+                        "id": 1,
+                        "name": "Heimilisfang"
+                    },
+                    "parent": [
+                        {
+                            "name": "Aðaldalur",
+                            "id": 16498
+                        },
+                        {
+                            "name": "Suður-Þingeyjarsýsla",
+                            "id": 1003354
+                        },
+                        {
+                            "name": "Ísland",
+                            "id": 16573
+                        }
+                    ]
+                }
             },
             {
                 "original_string": "Hjá for á Höskuldsst... 1827-28.",
                 "year_or_period": "1827-1828",
                 "age": null,
                 "status": "",
-                "location": "Höskuldsst",
+                "location": "Höskuldsstaðir",
                 "note": "Hjá for.",
                 "note_ref": null,
                 "year": "1827-1828",
                 "year_from_value": 1827,
-                "year_to_value": 1828
+                "year_to_value": 1828,
+                "location_obj": {
+                    "id": 16620,
+                    "name": "Höskuldsstaðir",
+                    "lat": "65.7831735733",
+                    "lng": "-17.4382638931",
+                    "location_type": {
+                        "id": 1,
+                        "name": "Heimilisfang"
+                    },
+                    "parent": [
+                        {
+                            "name": "Reykjadalur",
+                            "id": 16405
+                        },
+                        {
+                            "name": "Suður-Þingeyjarsýsla",
+                            "id": 1003354
+                        },
+                        {
+                            "name": "Ísland",
+                            "id": 16573
+                        }
+                    ]
+                }
             },
             {
                 "original_string": "Með for. á Sandi ... 1828.",
