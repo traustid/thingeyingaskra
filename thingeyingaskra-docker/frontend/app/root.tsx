@@ -14,6 +14,7 @@ import "./app.css";
 import { useState } from "react";
 
 import headerLogo from './img/thingeyingaskra.png';
+import shareImage from './img/fb-share.png';
 
 export const links: Route.LinksFunction = () => [
 	{ rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -35,13 +36,24 @@ export function Layout({ children }: { children: React.ReactNode }) {
 	return (
 		<html lang="en">
 			<head>
+				<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5JDMV9XD"></script>
+				<script dangerouslySetInnerHTML={{
+					 __html: `
+					window.dataLayer = window.dataLayer || [];
+					function gtag(){dataLayer.push(arguments);}
+					gtag('js', new Date());
+					`
+				}}/>
 				<meta charSet="utf-8" />
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
 				<Meta />
 				<Links />
 				<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-     				integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-     				crossOrigin=""/>
+					integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+					crossOrigin=""/>
+				<meta name="og:title" content="Þingeyingaskrá Konráðs Vilhjálmssonar" />
+				<meta name="og:description" content="Þingeyingaskrá Konráðs Vilhjálmssonar er uppflettiskrá yfir rúmlega 15.000 einstaklinga sem voru á lífi á 19. öld í Þingeyjarsýslum. Þessi vefur býður upp á fjölbreittan aðgang að uppflettingu í skránni sem hefur verið skönnuð inn og er aðgengileg á vef Héraðsskjalasafns Þingeyinga." />
+				<meta name="og:image" content={shareImage} />
 			</head>
 			<body>
 
