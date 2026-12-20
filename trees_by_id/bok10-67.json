@@ -1,0 +1,74 @@
+{
+  "root_id": "bok10-67",
+  "nodes": [
+    {
+      "id": "bok10-67",
+      "label": "Davíð Sigmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok57-205",
+      "label": "Sigmundur Sigfússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok57-170",
+      "label": "Sigfús Þorláksson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok3-24",
+      "label": "Anna Sigmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok57-201",
+      "label": "Sigmundur Jónsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1730
+    },
+    {
+      "id": "bok41-161",
+      "label": "Jón Sigmundsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1765
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-205",
+      "target": "bok10-67",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-170",
+      "target": "bok57-205",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-24",
+      "target": "bok57-205",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-201",
+      "target": "bok3-24",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-201",
+      "target": "bok41-161",
+      "type": "parent_of"
+    }
+  ]
+}

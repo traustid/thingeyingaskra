@@ -1,0 +1,50 @@
+{
+  "root_id": "bok24-103",
+  "nodes": [
+    {
+      "id": "bok24-103",
+      "label": "Gunnar Gunnarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok24-108",
+      "label": "Gunnar Hallgrímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1747
+    },
+    {
+      "id": "bok71-176",
+      "label": "Þórunn Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok44-102",
+      "label": "Katrín Hallgrímsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1726
+    }
+  ],
+  "links": [
+    {
+      "source": "bok24-108",
+      "target": "bok24-103",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-176",
+      "target": "bok24-103",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-102",
+      "target": "bok71-176",
+      "type": "parent_of"
+    }
+  ]
+}

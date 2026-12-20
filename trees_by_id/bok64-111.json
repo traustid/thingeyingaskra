@@ -1,0 +1,101 @@
+{
+  "root_id": "bok64-111",
+  "nodes": [
+    {
+      "id": "bok64-111",
+      "label": "Sigvaldi Sigurðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok61-76",
+      "label": "Sigurður Grímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1783
+    },
+    {
+      "id": "bok64-318",
+      "label": "Sólveig Sigvaldadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok68-128",
+      "label": "Vigdís Sigurðardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok46-36",
+      "label": "Kristín Sigurveig Sigurðardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok64-109",
+      "label": "Sigvaldi Sigurðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok57-161",
+      "label": "Sigfús Sigurðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1839
+    }
+  ],
+  "links": [
+    {
+      "source": "bok61-76",
+      "target": "bok64-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-318",
+      "target": "bok64-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-76",
+      "target": "bok68-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-76",
+      "target": "bok46-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-76",
+      "target": "bok64-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-76",
+      "target": "bok57-161",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-318",
+      "target": "bok46-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-318",
+      "target": "bok64-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-318",
+      "target": "bok57-161",
+      "type": "parent_of"
+    }
+  ]
+}

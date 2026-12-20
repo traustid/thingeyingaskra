@@ -1,0 +1,84 @@
+{
+  "root_id": "bok65-301",
+  "nodes": [
+    {
+      "id": "bok65-301",
+      "label": "Steinunn Marteinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok66-108",
+      "label": "Sveinbjörn Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok52-184",
+      "label": "Marteinn Þorgrímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1738
+    },
+    {
+      "id": "bok27-145",
+      "label": "Helga Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1746
+    },
+    {
+      "id": "bok41-69",
+      "label": "Jón Marteinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok70-71",
+      "label": "Þorgrímur Marteinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1775
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-301",
+      "target": "bok66-108",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok52-184",
+      "target": "bok65-301",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-145",
+      "target": "bok65-301",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-184",
+      "target": "bok41-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-184",
+      "target": "bok70-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-145",
+      "target": "bok41-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-145",
+      "target": "bok70-71",
+      "type": "parent_of"
+    }
+  ]
+}

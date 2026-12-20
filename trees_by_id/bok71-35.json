@@ -1,0 +1,38 @@
+{
+  "root_id": "bok71-35",
+  "nodes": [
+    {
+      "id": "bok71-35",
+      "label": "Þorsteinn Gottskálksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok31-88",
+      "label": "Ingibjörg Andrésdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok41-295",
+      "label": "Jón Helgi Júlíus Þorsteinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1857
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-35",
+      "target": "bok31-88",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok71-35",
+      "target": "bok41-295",
+      "type": "parent_of"
+    }
+  ]
+}

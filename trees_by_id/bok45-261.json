@@ -1,0 +1,72 @@
+{
+  "root_id": "bok45-261",
+  "nodes": [
+    {
+      "id": "bok45-261",
+      "label": "Kristín Kristjánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok46-117",
+      "label": "Kristján Andrésson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok63-212",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok63-252",
+      "label": "Sigurlaug Kristjánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok64-74",
+      "label": "Sigurveig Kristjánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1810
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-117",
+      "target": "bok45-261",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-212",
+      "target": "bok45-261",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-117",
+      "target": "bok63-252",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-117",
+      "target": "bok64-74",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-212",
+      "target": "bok63-252",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-212",
+      "target": "bok64-74",
+      "type": "parent_of"
+    }
+  ]
+}

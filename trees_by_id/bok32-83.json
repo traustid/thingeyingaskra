@@ -1,0 +1,50 @@
+{
+  "root_id": "bok32-83",
+  "nodes": [
+    {
+      "id": "bok32-83",
+      "label": "Ingibjörg Jósefsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok26-131",
+      "label": "Hallgrímur Sigmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok16-177",
+      "label": "Guðmundur Guðmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok16-178",
+      "label": "Guðmundur Guðmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1768
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-83",
+      "target": "bok26-131",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok32-83",
+      "target": "bok16-177",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok32-83",
+      "target": "bok16-178",
+      "type": "spouse_of"
+    }
+  ]
+}

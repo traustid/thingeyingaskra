@@ -1,0 +1,103 @@
+{
+  "root_id": "bok3-43",
+  "nodes": [
+    {
+      "id": "bok3-43",
+      "label": "Anna Sveinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok66-146",
+      "label": "Sveinn Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok8-51",
+      "label": "Björg Helgadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok44-127",
+      "label": "Katrín Sveinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok37-39",
+      "label": "Jón Árnason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1758
+    },
+    {
+      "id": "bok21-88",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok28-128",
+      "label": "Helgi Benediktsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok65-238",
+      "label": "Steinunn Bergsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1759
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-146",
+      "target": "bok3-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-51",
+      "target": "bok3-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-146",
+      "target": "bok44-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-51",
+      "target": "bok44-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-39",
+      "target": "bok66-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-88",
+      "target": "bok66-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-128",
+      "target": "bok8-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-238",
+      "target": "bok8-51",
+      "type": "parent_of"
+    }
+  ]
+}

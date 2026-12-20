@@ -1,0 +1,72 @@
+{
+  "root_id": "bok11-119",
+  "nodes": [
+    {
+      "id": "bok11-119",
+      "label": "Einar Sveinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok66-150",
+      "label": "Sveinn Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok21-79",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok15-106",
+      "label": "Guðbjörg Sigurðardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok71-204",
+      "label": "Þórunn Sigurðardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1797
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-150",
+      "target": "bok11-119",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-79",
+      "target": "bok11-119",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-150",
+      "target": "bok15-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-150",
+      "target": "bok71-204",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-79",
+      "target": "bok15-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-79",
+      "target": "bok71-204",
+      "type": "parent_of"
+    }
+  ]
+}

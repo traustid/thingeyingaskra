@@ -1,0 +1,72 @@
+{
+  "root_id": "bok56-152",
+  "nodes": [
+    {
+      "id": "bok56-152",
+      "label": "Rósa Benjamínsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok6-249",
+      "label": "Benjamín Brynjólfsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok63-263",
+      "label": "Sigurlaug Sigfúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok19-103",
+      "label": "Guðrún Benjamínsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok32-256",
+      "label": "Ingveldur Benjamínsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-249",
+      "target": "bok56-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-263",
+      "target": "bok56-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-249",
+      "target": "bok19-103",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-249",
+      "target": "bok32-256",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-263",
+      "target": "bok19-103",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-263",
+      "target": "bok32-256",
+      "type": "parent_of"
+    }
+  ]
+}

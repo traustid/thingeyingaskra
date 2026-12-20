@@ -1,0 +1,38 @@
+{
+  "root_id": "bok61-127",
+  "nodes": [
+    {
+      "id": "bok61-127",
+      "label": "Sigurður Hjörleifsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok72-52",
+      "label": "Þuríður Jakobsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok12-166",
+      "label": "Elísabet Kristín Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1900
+    }
+  ],
+  "links": [
+    {
+      "source": "bok61-127",
+      "target": "bok72-52",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok61-127",
+      "target": "bok12-166",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "root_id": "bok51-43",
+  "nodes": [
+    {
+      "id": "bok51-43",
+      "label": "Margrét Guðbrandsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok15-123",
+      "label": "Guðbrandur Guðmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok56-69",
+      "label": "Rannveig Benediktsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok60-226",
+      "label": "Sigurbjörn Guðbrandsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1843
+    }
+  ],
+  "links": [
+    {
+      "source": "bok15-123",
+      "target": "bok51-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-69",
+      "target": "bok51-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-123",
+      "target": "bok60-226",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-69",
+      "target": "bok60-226",
+      "type": "parent_of"
+    }
+  ]
+}

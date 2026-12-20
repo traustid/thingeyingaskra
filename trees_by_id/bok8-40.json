@@ -1,0 +1,67 @@
+{
+  "root_id": "bok8-40",
+  "nodes": [
+    {
+      "id": "bok8-40",
+      "label": "Björg Halldórsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok25-84",
+      "label": "Halldór Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1756
+    },
+    {
+      "id": "bok24-59",
+      "label": "Guðrún Þorsteinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok38-87",
+      "label": "Jón Halldórsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok37-153",
+      "label": "Jón Einarsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1731
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-84",
+      "target": "bok8-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-59",
+      "target": "bok8-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-84",
+      "target": "bok38-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-59",
+      "target": "bok38-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-153",
+      "target": "bok25-84",
+      "type": "parent_of"
+    }
+  ]
+}

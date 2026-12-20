@@ -1,0 +1,50 @@
+{
+  "root_id": "bok51-156",
+  "nodes": [
+    {
+      "id": "bok51-156",
+      "label": "Margrét Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok51-63",
+      "label": "Margrét Hallgrímsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1740
+    },
+    {
+      "id": "bok26-123",
+      "label": "Hallgrímur Magnússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok59-36",
+      "label": "Sigríður Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1769
+    }
+  ],
+  "links": [
+    {
+      "source": "bok51-63",
+      "target": "bok51-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-63",
+      "target": "bok26-123",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-63",
+      "target": "bok59-36",
+      "type": "parent_of"
+    }
+  ]
+}

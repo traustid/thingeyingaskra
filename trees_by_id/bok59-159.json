@@ -1,0 +1,67 @@
+{
+  "root_id": "bok59-159",
+  "nodes": [
+    {
+      "id": "bok59-159",
+      "label": "Sigríður Stefánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok65-120",
+      "label": "Stefán Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok18-179",
+      "label": "Guðný Magnúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok9-101",
+      "label": "Björn Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok61-37",
+      "label": "Sigurður Bjarnason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1777
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-120",
+      "target": "bok59-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-179",
+      "target": "bok59-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-120",
+      "target": "bok9-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-179",
+      "target": "bok9-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-37",
+      "target": "bok65-120",
+      "type": "parent_of"
+    }
+  ]
+}

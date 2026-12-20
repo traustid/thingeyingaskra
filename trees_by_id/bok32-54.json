@@ -1,0 +1,38 @@
+{
+  "root_id": "bok32-54",
+  "nodes": [
+    {
+      "id": "bok32-54",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok48-50",
+      "label": "Kristján Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok17-80",
+      "label": "Guðmundur Kristjánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1861
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-54",
+      "target": "bok48-50",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok32-54",
+      "target": "bok17-80",
+      "type": "parent_of"
+    }
+  ]
+}

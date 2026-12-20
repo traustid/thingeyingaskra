@@ -1,0 +1,74 @@
+{
+  "root_id": "bok67-51",
+  "nodes": [
+    {
+      "id": "bok67-51",
+      "label": "Torfi Gíslason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok70-236",
+      "label": "Þórey Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok68-77",
+      "label": "Valgerður Torfadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok60-117",
+      "label": "Sigurbjörg Halldórsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok45-131",
+      "label": "Kristín Antonía Halldórsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok47-192",
+      "label": "Kristrún Halldórsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1859
+    }
+  ],
+  "links": [
+    {
+      "source": "bok67-51",
+      "target": "bok70-236",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok67-51",
+      "target": "bok68-77",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-77",
+      "target": "bok60-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-77",
+      "target": "bok45-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-77",
+      "target": "bok47-192",
+      "type": "parent_of"
+    }
+  ]
+}

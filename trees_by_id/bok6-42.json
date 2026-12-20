@@ -1,0 +1,38 @@
+{
+  "root_id": "bok6-42",
+  "nodes": [
+    {
+      "id": "bok6-42",
+      "label": "Baldvin Gíslason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok14-137",
+      "label": "Gísli Þorkelsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok45-221",
+      "label": "Kristín Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1836
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-137",
+      "target": "bok6-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-221",
+      "target": "bok6-42",
+      "type": "parent_of"
+    }
+  ]
+}

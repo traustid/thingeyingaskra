@@ -1,0 +1,38 @@
+{
+  "root_id": "bok14-109",
+  "nodes": [
+    {
+      "id": "bok14-109",
+      "label": "Gísli Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok57-215",
+      "label": "Signý Benediktsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok58-297",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1823
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-215",
+      "target": "bok14-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-215",
+      "target": "bok58-297",
+      "type": "parent_of"
+    }
+  ]
+}

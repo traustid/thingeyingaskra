@@ -1,0 +1,96 @@
+{
+  "root_id": "bok1-193",
+  "nodes": [
+    {
+      "id": "bok1-193",
+      "label": "Albertína Sigvaldadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok64-103",
+      "label": "Sigvaldi Halldórsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok13-85",
+      "label": "Friðbjörg Oddsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok64-133",
+      "label": "Skúli Sigvaldason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok13-100",
+      "label": "Friðbjörn Guðni Sigvaldason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok53-87",
+      "label": "Oddur Benediktsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok19-162",
+      "label": "Guðrún Björnsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1814
+    }
+  ],
+  "links": [
+    {
+      "source": "bok64-103",
+      "target": "bok1-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-85",
+      "target": "bok1-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-103",
+      "target": "bok64-133",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-103",
+      "target": "bok13-100",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-85",
+      "target": "bok64-133",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-85",
+      "target": "bok13-100",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-87",
+      "target": "bok13-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-162",
+      "target": "bok13-85",
+      "type": "parent_of"
+    }
+  ]
+}

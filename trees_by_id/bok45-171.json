@@ -1,0 +1,149 @@
+{
+  "root_id": "bok45-171",
+  "nodes": [
+    {
+      "id": "bok45-171",
+      "label": "Kristín Jónasdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok42-144",
+      "label": "Jónas Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok23-156",
+      "label": "Guðrún Sveinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1779
+    },
+    {
+      "id": "bok35-70",
+      "label": "Jóhanna Jónasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok38-208",
+      "label": "Jón Jónasson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok52-66",
+      "label": "María Jónasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok60-182",
+      "label": "Sigurbjörg Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok56-212",
+      "label": "Rósa Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok11-111",
+      "label": "Einar Sigurðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok62-142",
+      "label": "Sigurður Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok62-143",
+      "label": "Sigurður Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1840
+    }
+  ],
+  "links": [
+    {
+      "source": "bok42-144",
+      "target": "bok45-171",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-156",
+      "target": "bok45-171",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-144",
+      "target": "bok35-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-144",
+      "target": "bok38-208",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-144",
+      "target": "bok52-66",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-156",
+      "target": "bok35-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-156",
+      "target": "bok38-208",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-156",
+      "target": "bok52-66",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-171",
+      "target": "bok60-182",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-171",
+      "target": "bok56-212",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-171",
+      "target": "bok11-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-212",
+      "target": "bok62-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-212",
+      "target": "bok62-143",
+      "type": "parent_of"
+    }
+  ]
+}

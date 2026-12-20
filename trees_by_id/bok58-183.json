@@ -1,0 +1,163 @@
+{
+  "root_id": "bok58-183",
+  "nodes": [
+    {
+      "id": "bok58-183",
+      "label": "Sigríður Indriðadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok50-84",
+      "label": "Magnús Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok31-61",
+      "label": "Indriði Ólafsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok30-92",
+      "label": "Hólmfríður Jónasdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok53-197",
+      "label": "Ólafur Ólafsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok22-136",
+      "label": "Guðrún Oddsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok42-48",
+      "label": "Jónas Einarsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok11-10",
+      "label": "Einar Árnason",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1722
+    },
+    {
+      "id": "bok7-11",
+      "label": "Bergljót Gottskálksdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1725
+    },
+    {
+      "id": "bok58-76",
+      "label": "Sigríður Einarsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1752
+    },
+    {
+      "id": "bok30-142",
+      "label": "Hólmfríður Magnúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok63-260",
+      "label": "Sigurlaug Magnúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok64-76",
+      "label": "Sigurveig Magnúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1857
+    }
+  ],
+  "links": [
+    {
+      "source": "bok58-183",
+      "target": "bok50-84",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok31-61",
+      "target": "bok58-183",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-92",
+      "target": "bok58-183",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-197",
+      "target": "bok31-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-136",
+      "target": "bok31-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-48",
+      "target": "bok30-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-10",
+      "target": "bok42-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-11",
+      "target": "bok42-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-10",
+      "target": "bok58-76",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-11",
+      "target": "bok58-76",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-183",
+      "target": "bok30-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-183",
+      "target": "bok63-260",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-183",
+      "target": "bok64-76",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "root_id": "bok40-21",
+  "nodes": [
+    {
+      "id": "bok40-21",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok12-210",
+      "label": "Engilbjörg Andrésdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok13-10",
+      "label": "Fanný Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok40-112",
+      "label": "Jón Reinholt Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok14-6",
+      "label": "Andrés Geir Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok45-181",
+      "label": "Kristín Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1865
+    }
+  ],
+  "links": [
+    {
+      "source": "bok40-21",
+      "target": "bok12-210",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok40-21",
+      "target": "bok13-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok40-21",
+      "target": "bok40-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok40-21",
+      "target": "bok14-6",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok40-21",
+      "target": "bok45-181",
+      "type": "parent_of"
+    }
+  ]
+}

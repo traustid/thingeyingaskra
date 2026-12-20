@@ -1,0 +1,50 @@
+{
+  "root_id": "bok17-18",
+  "nodes": [
+    {
+      "id": "bok17-18",
+      "label": "Guðmundur Illugason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok47-195",
+      "label": "Kristrún Indriðadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1762
+    },
+    {
+      "id": "bok58-181",
+      "label": "Sigríður Illugadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1783
+    },
+    {
+      "id": "bok10-13",
+      "label": "Daniel Illugason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1786
+    }
+  ],
+  "links": [
+    {
+      "source": "bok47-195",
+      "target": "bok17-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-195",
+      "target": "bok58-181",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-195",
+      "target": "bok10-13",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "root_id": "bok8-101",
+  "nodes": [
+    {
+      "id": "bok8-101",
+      "label": "Björg Sigr. Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok41-311",
+      "label": "Jón Vigfússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok58-47",
+      "label": "Sigríður Benjamínsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok71-190",
+      "label": "Þórunn Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok44-271",
+      "label": "Kristbjörg Jónsdóttir,",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok65-179",
+      "label": "Stefanía Kristbjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1854
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-311",
+      "target": "bok8-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-47",
+      "target": "bok8-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-311",
+      "target": "bok71-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-311",
+      "target": "bok44-271",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-311",
+      "target": "bok65-179",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-47",
+      "target": "bok71-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-47",
+      "target": "bok44-271",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-47",
+      "target": "bok65-179",
+      "type": "parent_of"
+    }
+  ]
+}

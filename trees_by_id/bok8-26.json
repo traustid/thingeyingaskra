@@ -1,0 +1,180 @@
+{
+  "root_id": "bok8-26",
+  "nodes": [
+    {
+      "id": "bok8-26",
+      "label": "Björg Emilía Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok67-22",
+      "label": "Tómas Jónasson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok71-118",
+      "label": "Þorsteinn Torfason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok8-57",
+      "label": "Björg Illugadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok67-53",
+      "label": "Torfi Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1762
+    },
+    {
+      "id": "bok63-191",
+      "label": "Sigurlaug Helgadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok60-191",
+      "label": "Sigurbjörg Þorgrímsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok70-75",
+      "label": "Þorgrímur Þorgrímsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1750
+    },
+    {
+      "id": "bok25-138",
+      "label": "Halldóra Benediktsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok6-231",
+      "label": "Benedikt Þorgrímsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok70-76",
+      "label": "Þorgrímur Þorgrímsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok59-293",
+      "label": "Sigrún Tómasdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok3-92",
+      "label": "Ármann Tómasson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok67-50",
+      "label": "Tómasína Ingibjörg Tómasdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1884
+    }
+  ],
+  "links": [
+    {
+      "source": "bok8-26",
+      "target": "bok67-22",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok71-118",
+      "target": "bok8-26",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-57",
+      "target": "bok8-26",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok67-53",
+      "target": "bok71-118",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-191",
+      "target": "bok71-118",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-191",
+      "target": "bok8-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-75",
+      "target": "bok60-191",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-138",
+      "target": "bok60-191",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-75",
+      "target": "bok6-231",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-75",
+      "target": "bok70-76",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-138",
+      "target": "bok6-231",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-138",
+      "target": "bok70-76",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-26",
+      "target": "bok59-293",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-26",
+      "target": "bok3-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-26",
+      "target": "bok67-50",
+      "type": "parent_of"
+    }
+  ]
+}

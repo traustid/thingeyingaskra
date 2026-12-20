@@ -1,0 +1,38 @@
+{
+  "root_id": "bok11-24",
+  "nodes": [
+    {
+      "id": "bok11-24",
+      "label": "Einar Brynjólfsson Sivertsen",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok23-25",
+      "label": "Guðrún Pálsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok5-146",
+      "label": "Ástríður Einarsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1850
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-24",
+      "target": "bok23-25",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-24",
+      "target": "bok5-146",
+      "type": "parent_of"
+    }
+  ]
+}

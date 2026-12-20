@@ -1,0 +1,168 @@
+{
+  "root_id": "bok46-111",
+  "nodes": [
+    {
+      "id": "bok46-111",
+      "label": "Kristinn Sigurpálsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok29-32",
+      "label": "Herdís Friðfinnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok19-140",
+      "label": "Guðrún Bjarnadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1887
+    },
+    {
+      "id": "bok10-169",
+      "label": "Dóróthea Hólmfríður Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok57-122",
+      "label": "Sigfríður Sigurpálsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1879
+    },
+    {
+      "id": "bok41-52",
+      "label": "Jón Magnússon",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok56-97",
+      "label": "Rannveig Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok50-82",
+      "label": "Magnús Jónsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok56-154",
+      "label": "Rósa Brandsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok17-188",
+      "label": "Guðni Magnússon",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok52-108",
+      "label": "María Magnúsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok19-80",
+      "label": "Guðrún Árnadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok44-197",
+      "label": "Kristbjörg Árnadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1836
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-111",
+      "target": "bok29-32",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok46-111",
+      "target": "bok19-140",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok10-169",
+      "target": "bok46-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-169",
+      "target": "bok57-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-52",
+      "target": "bok10-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-97",
+      "target": "bok10-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-82",
+      "target": "bok41-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-154",
+      "target": "bok41-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-82",
+      "target": "bok17-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-82",
+      "target": "bok52-108",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-154",
+      "target": "bok17-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-154",
+      "target": "bok52-108",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-154",
+      "target": "bok19-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-154",
+      "target": "bok44-197",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "root_id": "bok69-218",
+  "nodes": [
+    {
+      "id": "bok69-218",
+      "label": "Þórarinn Þorláksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok70-152",
+      "label": "Þorlákur Þorláksson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok65-258",
+      "label": "Steinunn Halldórsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok16-62",
+      "label": "Guðlaug Þorláksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok69-217",
+      "label": "Þórarinn Þorláksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok32-161",
+      "label": "Ingibjörg Þorláksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-152",
+      "target": "bok69-218",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-258",
+      "target": "bok69-218",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-152",
+      "target": "bok16-62",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-152",
+      "target": "bok69-217",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-152",
+      "target": "bok32-161",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-258",
+      "target": "bok16-62",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-258",
+      "target": "bok69-217",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-258",
+      "target": "bok32-161",
+      "type": "parent_of"
+    }
+  ]
+}

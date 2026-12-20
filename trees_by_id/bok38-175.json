@@ -1,0 +1,146 @@
+{
+  "root_id": "bok38-175",
+  "nodes": [
+    {
+      "id": "bok38-175",
+      "label": "Jón Jóhannesson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok68-43",
+      "label": "Valgerður Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok36-111",
+      "label": "Jóhannes Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok53-70",
+      "label": "Oddný Guðmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok34-28",
+      "label": "Jóel Sveinsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok21-76",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok36-120",
+      "label": "Jóhannes Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok71-189",
+      "label": "Þórunn Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok43-103",
+      "label": "Jónína Valgerður Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok44-185",
+      "label": "Konráð Friðgeir Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok45-165",
+      "label": "Valgerður Kristín Jóhannesdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok65-194",
+      "label": "Steindór Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1876
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-175",
+      "target": "bok68-43",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok36-111",
+      "target": "bok38-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-70",
+      "target": "bok38-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-28",
+      "target": "bok36-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-76",
+      "target": "bok36-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-175",
+      "target": "bok36-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-175",
+      "target": "bok71-189",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-175",
+      "target": "bok43-103",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-120",
+      "target": "bok44-185",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-120",
+      "target": "bok45-165",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-120",
+      "target": "bok65-194",
+      "type": "parent_of"
+    }
+  ]
+}

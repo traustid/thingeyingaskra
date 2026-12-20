@@ -1,0 +1,38 @@
+{
+  "root_id": "bok25-251",
+  "nodes": [
+    {
+      "id": "bok25-251",
+      "label": "Halldóra Sigfúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok57-144",
+      "label": "Sigfús Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1729
+    },
+    {
+      "id": "bok41-151",
+      "label": "Jón Sigfússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1777
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-144",
+      "target": "bok25-251",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-144",
+      "target": "bok41-151",
+      "type": "parent_of"
+    }
+  ]
+}

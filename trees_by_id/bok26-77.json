@@ -1,0 +1,62 @@
+{
+  "root_id": "bok26-77",
+  "nodes": [
+    {
+      "id": "bok26-77",
+      "label": "Hallgrímur Hallgrímsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok54-99",
+      "label": "Ólöf Illugadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok56-29",
+      "label": "Ragnhildur Hallgrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok14-8",
+      "label": "Gabríel Hallgrímsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok17-13",
+      "label": "Guðmundur Hallgrímsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1840
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-77",
+      "target": "bok54-99",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok26-77",
+      "target": "bok56-29",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-77",
+      "target": "bok14-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-77",
+      "target": "bok17-13",
+      "type": "parent_of"
+    }
+  ]
+}

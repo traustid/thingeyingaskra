@@ -1,0 +1,50 @@
+{
+  "root_id": "bok54-186",
+  "nodes": [
+    {
+      "id": "bok54-186",
+      "label": "Ólöf Þórðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok16-69",
+      "label": "Guðlaugur Ásmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok5-94",
+      "label": "Ásmundur Guðlaugsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok54-88",
+      "label": "Ólöf Guðlaugsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1802
+    }
+  ],
+  "links": [
+    {
+      "source": "bok54-186",
+      "target": "bok16-69",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok54-186",
+      "target": "bok5-94",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-186",
+      "target": "bok54-88",
+      "type": "parent_of"
+    }
+  ]
+}

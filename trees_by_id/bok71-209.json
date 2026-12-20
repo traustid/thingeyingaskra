@@ -1,0 +1,72 @@
+{
+  "root_id": "bok71-209",
+  "nodes": [
+    {
+      "id": "bok71-209",
+      "label": "Þórunn Þorláksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok70-132",
+      "label": "Þorlákur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok26-45",
+      "label": "Hallfríður Tómasdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok59-218",
+      "label": "Sigríður Þorláksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok26-44",
+      "label": "Hallfríður Þorláksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1796
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-132",
+      "target": "bok71-209",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-45",
+      "target": "bok71-209",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-132",
+      "target": "bok59-218",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-132",
+      "target": "bok26-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-45",
+      "target": "bok59-218",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-45",
+      "target": "bok26-44",
+      "type": "parent_of"
+    }
+  ]
+}

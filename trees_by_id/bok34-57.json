@@ -1,0 +1,38 @@
+{
+  "root_id": "bok34-57",
+  "nodes": [
+    {
+      "id": "bok34-57",
+      "label": "Jóhann Eiríksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok8-24",
+      "label": "Björg Eiríksdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok17-165",
+      "label": "Guðni Illugi Jóhannsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    }
+  ],
+  "links": [
+    {
+      "source": "bok34-57",
+      "target": "bok8-24",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok34-57",
+      "target": "bok17-165",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "root_id": "bok18-179",
+  "nodes": [
+    {
+      "id": "bok18-179",
+      "label": "Guðný Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok65-120",
+      "label": "Stefán Sigurðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok9-101",
+      "label": "Björn Stefánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok59-159",
+      "label": "Sigríður Stefánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok65-25",
+      "label": "Stefán Björnsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok45-53",
+      "label": "Kristín Björg Björnsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1868
+    }
+  ],
+  "links": [
+    {
+      "source": "bok18-179",
+      "target": "bok65-120",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok18-179",
+      "target": "bok9-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-179",
+      "target": "bok59-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-101",
+      "target": "bok65-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-101",
+      "target": "bok45-53",
+      "type": "parent_of"
+    }
+  ]
+}

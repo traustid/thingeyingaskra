@@ -1,0 +1,38 @@
+{
+  "root_id": "bok57-24",
+  "nodes": [
+    {
+      "id": "bok57-24",
+      "label": "Salvör Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok53-160",
+      "label": "Ólafur Jóhannesson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok54-41",
+      "label": "Guðrún Ólína Ólafsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1855
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-24",
+      "target": "bok53-160",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok57-24",
+      "target": "bok54-41",
+      "type": "parent_of"
+    }
+  ]
+}

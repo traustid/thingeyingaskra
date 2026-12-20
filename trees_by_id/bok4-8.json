@@ -1,0 +1,38 @@
+{
+  "root_id": "bok4-8",
+  "nodes": [
+    {
+      "id": "bok4-8",
+      "label": "Árni Albert Sigurjónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok63-84",
+      "label": "Sigurjón Björnsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok56-187",
+      "label": "Rósa Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1828
+    }
+  ],
+  "links": [
+    {
+      "source": "bok63-84",
+      "target": "bok4-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-187",
+      "target": "bok4-8",
+      "type": "parent_of"
+    }
+  ]
+}

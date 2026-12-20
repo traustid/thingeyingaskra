@@ -1,0 +1,62 @@
+{
+  "root_id": "bok66-66",
+  "nodes": [
+    {
+      "id": "bok66-66",
+      "label": "Svanhildur Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1783
+    },
+    {
+      "id": "bok50-79",
+      "label": "Magnús Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1724
+    },
+    {
+      "id": "bok41-57",
+      "label": "Jón Magnússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok32-99",
+      "label": "Ingibjörg Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok66-76",
+      "label": "Svanlaugur Tómasson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1813
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-79",
+      "target": "bok66-66",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-79",
+      "target": "bok41-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-79",
+      "target": "bok32-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-66",
+      "target": "bok66-76",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok18-218",
+  "nodes": [
+    {
+      "id": "bok18-218",
+      "label": "Guðný Stefánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok6-217",
+      "label": "Benedikt Sigurðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok58-46",
+      "label": "Sigríður Benediktsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1882
+    }
+  ],
+  "links": [
+    {
+      "source": "bok18-218",
+      "target": "bok6-217",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok18-218",
+      "target": "bok58-46",
+      "type": "parent_of"
+    }
+  ]
+}

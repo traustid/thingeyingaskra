@@ -1,0 +1,127 @@
+{
+  "root_id": "bok71-127",
+  "nodes": [
+    {
+      "id": "bok71-127",
+      "label": "Þorsteinn Þorláksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok27-15",
+      "label": "Helga Árnadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok70-136",
+      "label": "Þorlákur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok51-208",
+      "label": "Margrét Þorsteinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok5-124",
+      "label": "Ásmundur Þorláksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok41-72",
+      "label": "Jón Nikulásson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok71-156",
+      "label": "Þórunn Bessadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1755
+    },
+    {
+      "id": "bok71-68",
+      "label": "Þorsteinn Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok51-52",
+      "label": "Margrét Guðmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok33-122",
+      "label": "Jakobína Margrét Þorsteinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1861
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-127",
+      "target": "bok27-15",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok70-136",
+      "target": "bok71-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-208",
+      "target": "bok71-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-136",
+      "target": "bok5-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-208",
+      "target": "bok5-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-72",
+      "target": "bok70-136",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-156",
+      "target": "bok70-136",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-68",
+      "target": "bok51-208",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-52",
+      "target": "bok51-208",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-127",
+      "target": "bok33-122",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok69-21",
+  "nodes": [
+    {
+      "id": "bok69-21",
+      "label": "Þorbjörg",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": null
+    },
+    {
+      "id": "bok41-54",
+      "label": "Jón Magnússon",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok41-55",
+      "label": "Jón Magnússon",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1807
+    }
+  ],
+  "links": [
+    {
+      "source": "bok69-21",
+      "target": "bok41-54",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok69-21",
+      "target": "bok41-55",
+      "type": "spouse_of"
+    }
+  ]
+}

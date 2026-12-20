@@ -1,0 +1,62 @@
+{
+  "root_id": "bok26-67",
+  "nodes": [
+    {
+      "id": "bok26-67",
+      "label": "Hallgrímur Gíslason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok18-200",
+      "label": "Guðný Kristjánsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok35-132",
+      "label": "Petrea Jóhanna Hallgrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok15-101",
+      "label": "Guðbjörg Hallgrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok34-21",
+      "label": "Jóel Friðgeir Hjálmarsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-67",
+      "target": "bok18-200",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok26-67",
+      "target": "bok35-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-67",
+      "target": "bok15-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-101",
+      "target": "bok34-21",
+      "type": "parent_of"
+    }
+  ]
+}

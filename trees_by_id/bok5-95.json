@@ -1,0 +1,50 @@
+{
+  "root_id": "bok5-95",
+  "nodes": [
+    {
+      "id": "bok5-95",
+      "label": "Ásmundur Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok15-166",
+      "label": "Guðfinna Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok68-220",
+      "label": "Vilhjálmur Ásmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok16-7",
+      "label": "Guðlaug Ásmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1879
+    }
+  ],
+  "links": [
+    {
+      "source": "bok5-95",
+      "target": "bok15-166",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok5-95",
+      "target": "bok68-220",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-95",
+      "target": "bok16-7",
+      "type": "parent_of"
+    }
+  ]
+}

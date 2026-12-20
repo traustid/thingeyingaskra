@@ -1,0 +1,50 @@
+{
+  "root_id": "bok34-124",
+  "nodes": [
+    {
+      "id": "bok34-124",
+      "label": "Jóhann Kristján Magnússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok2-187",
+      "label": "Anna Þuríður Gísladóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok42-89",
+      "label": "Jónas Jóhannsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1888
+    },
+    {
+      "id": "bok12-160",
+      "label": "Elísabet Jóhannesdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1891
+    }
+  ],
+  "links": [
+    {
+      "source": "bok34-124",
+      "target": "bok2-187",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok34-124",
+      "target": "bok42-89",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-124",
+      "target": "bok12-160",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok21-134",
+  "nodes": [
+    {
+      "id": "bok21-134",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok63-115",
+      "label": "Sigurjón Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok56-62",
+      "label": "Randíður Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok48-156",
+      "label": "Kristján Sigtryggsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1877
+    },
+    {
+      "id": "bok60-57",
+      "label": "Sigtryggur Sigurjónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1872
+    }
+  ],
+  "links": [
+    {
+      "source": "bok21-134",
+      "target": "bok63-115",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok21-134",
+      "target": "bok56-62",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-134",
+      "target": "bok48-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-62",
+      "target": "bok60-57",
+      "type": "parent_of"
+    }
+  ]
+}

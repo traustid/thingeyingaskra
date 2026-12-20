@@ -1,0 +1,158 @@
+{
+  "root_id": "bok9-73",
+  "nodes": [
+    {
+      "id": "bok9-73",
+      "label": "Björn Magnússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok50-87",
+      "label": "Magnús Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok57-155",
+      "label": "Sigfús Magnússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok29-108",
+      "label": "Hildur Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok32-100",
+      "label": "Ingibjörg Magnúsdóttir.",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok39-43",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok70-50",
+      "label": "Þorgerður Runólfsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok57-128",
+      "label": "Sigfús Björnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok33-81",
+      "label": "Jakobína Björnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok55-174",
+      "label": "Pétur Björnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1880
+    },
+    {
+      "id": "bok8-163",
+      "label": "Björn Björnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1882
+    },
+    {
+      "id": "bok3-85",
+      "label": "Arinbjörn Hjálmarsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok10-150",
+      "label": "Egill (Hjálmarsson) Hafnis",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1898
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-87",
+      "target": "bok9-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-87",
+      "target": "bok57-155",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-87",
+      "target": "bok29-108",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-87",
+      "target": "bok32-100",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-43",
+      "target": "bok50-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-50",
+      "target": "bok50-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-73",
+      "target": "bok57-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-73",
+      "target": "bok33-81",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-73",
+      "target": "bok55-174",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-73",
+      "target": "bok8-163",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-81",
+      "target": "bok3-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-81",
+      "target": "bok10-150",
+      "type": "parent_of"
+    }
+  ]
+}

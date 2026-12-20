@@ -1,0 +1,38 @@
+{
+  "root_id": "bok17-90",
+  "nodes": [
+    {
+      "id": "bok17-90",
+      "label": "Guðmundur Ólafsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok53-176",
+      "label": "Ólafur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok51-130",
+      "label": "Margrét Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1831
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-176",
+      "target": "bok17-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-130",
+      "target": "bok17-90",
+      "type": "parent_of"
+    }
+  ]
+}

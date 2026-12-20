@@ -1,0 +1,89 @@
+{
+  "root_id": "bok43-12",
+  "nodes": [
+    {
+      "id": "bok43-12",
+      "label": "Jónína Kristlaug Benediktsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok6-106",
+      "label": "Benedikt Benediktsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok71-158",
+      "label": "Þórunn Egilsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok13-250",
+      "label": "Frímann Guðjón Benediktsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok52-146",
+      "label": "Maríus Benediktsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok63-168",
+      "label": "Sigurlaug Benediktsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1876
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-106",
+      "target": "bok43-12",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-158",
+      "target": "bok43-12",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-106",
+      "target": "bok13-250",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-106",
+      "target": "bok52-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-106",
+      "target": "bok63-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-158",
+      "target": "bok13-250",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-158",
+      "target": "bok52-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-158",
+      "target": "bok63-168",
+      "type": "parent_of"
+    }
+  ]
+}

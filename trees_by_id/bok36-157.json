@@ -1,0 +1,38 @@
+{
+  "root_id": "bok36-157",
+  "nodes": [
+    {
+      "id": "bok36-157",
+      "label": "Guðni Jóhannes Kristjánsson Schel.",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok53-81",
+      "label": "Oddný Þorgrímsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok28-12",
+      "label": "Helga Kristjánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1848
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-81",
+      "target": "bok36-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-81",
+      "target": "bok28-12",
+      "type": "parent_of"
+    }
+  ]
+}

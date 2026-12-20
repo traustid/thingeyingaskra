@@ -1,0 +1,50 @@
+{
+  "root_id": "bok62-145",
+  "nodes": [
+    {
+      "id": "bok62-145",
+      "label": "Sigurður Sigurðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok22-42",
+      "label": "Guðrún Jóhannesdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok68-73",
+      "label": "Valgerður Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok62-159",
+      "label": "Sigurður Þorgrímur Sigurðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1880
+    }
+  ],
+  "links": [
+    {
+      "source": "bok62-145",
+      "target": "bok22-42",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok62-145",
+      "target": "bok68-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-145",
+      "target": "bok62-159",
+      "type": "parent_of"
+    }
+  ]
+}

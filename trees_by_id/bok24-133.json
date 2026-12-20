@@ -1,0 +1,38 @@
+{
+  "root_id": "bok24-133",
+  "nodes": [
+    {
+      "id": "bok24-133",
+      "label": "Gunnar Þorsteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok71-115",
+      "label": "Þorsteinn Sturluson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1730
+    },
+    {
+      "id": "bok44-121",
+      "label": "Katrín Pálsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1755
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-115",
+      "target": "bok24-133",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-121",
+      "target": "bok24-133",
+      "type": "parent_of"
+    }
+  ]
+}

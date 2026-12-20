@@ -1,0 +1,50 @@
+{
+  "root_id": "bok7-124",
+  "nodes": [
+    {
+      "id": "bok7-124",
+      "label": "Bjarni Hjaltalín",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok69-170",
+      "label": "Þóra Þórarinsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok26-196",
+      "label": "Hans Fr. Hjaltalín",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok68-210",
+      "label": "Vilhelmína Hansína Oddný Hansdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1864
+    }
+  ],
+  "links": [
+    {
+      "source": "bok7-124",
+      "target": "bok69-170",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok26-196",
+      "target": "bok7-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-196",
+      "target": "bok68-210",
+      "type": "parent_of"
+    }
+  ]
+}

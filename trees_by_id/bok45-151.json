@@ -1,0 +1,86 @@
+{
+  "root_id": "bok45-151",
+  "nodes": [
+    {
+      "id": "bok45-151",
+      "label": "Kristín Jóhannesdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok36-109",
+      "label": "Jóhannes Jónatansson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok48-10",
+      "label": "Kristján Jóhannesson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1892
+    },
+    {
+      "id": "bok32-226",
+      "label": "Ingólfur Jóhannesson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok26-231",
+      "label": "Haraldur Jóhannesson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1898
+    },
+    {
+      "id": "bok42-263",
+      "label": "Jónatan Grímsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok46-56",
+      "label": "Kristín Sveinbjörnsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1819
+    }
+  ],
+  "links": [
+    {
+      "source": "bok36-109",
+      "target": "bok45-151",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-109",
+      "target": "bok48-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-109",
+      "target": "bok32-226",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-109",
+      "target": "bok26-231",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-263",
+      "target": "bok36-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-56",
+      "target": "bok36-109",
+      "type": "parent_of"
+    }
+  ]
+}

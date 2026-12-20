@@ -1,0 +1,86 @@
+{
+  "root_id": "bok14-182",
+  "nodes": [
+    {
+      "id": "bok14-182",
+      "label": "Grímur Jónasson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok42-140",
+      "label": "Jónas Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok27-117",
+      "label": "Helga Jónasdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok39-117",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok1-8",
+      "label": "Abigael Finnbogadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok66-41",
+      "label": "Steinvör Þorkelsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok20-91",
+      "label": "Guðrún Halldórsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1742
+    }
+  ],
+  "links": [
+    {
+      "source": "bok42-140",
+      "target": "bok14-182",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-117",
+      "target": "bok14-182",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-117",
+      "target": "bok42-140",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-8",
+      "target": "bok42-140",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-41",
+      "target": "bok27-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-91",
+      "target": "bok1-8",
+      "type": "parent_of"
+    }
+  ]
+}

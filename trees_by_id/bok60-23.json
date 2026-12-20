@@ -1,0 +1,62 @@
+{
+  "root_id": "bok60-23",
+  "nodes": [
+    {
+      "id": "bok60-23",
+      "label": "Sigtryggur Hallgrímsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok3-18",
+      "label": "Anna Pálsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok68-94",
+      "label": "Vernharður Hallgrímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok30-59",
+      "label": "Hólmfríður Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok70-99",
+      "label": "Þorkell Hallgrímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1871
+    }
+  ],
+  "links": [
+    {
+      "source": "bok3-18",
+      "target": "bok60-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-18",
+      "target": "bok68-94",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-18",
+      "target": "bok30-59",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-18",
+      "target": "bok70-99",
+      "type": "parent_of"
+    }
+  ]
+}

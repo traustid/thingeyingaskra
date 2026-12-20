@@ -1,0 +1,50 @@
+{
+  "root_id": "bok66-125",
+  "nodes": [
+    {
+      "id": "bok66-125",
+      "label": "Sveinn Eyjólfsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1734
+    },
+    {
+      "id": "bok16-36",
+      "label": "Guðlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok56-141",
+      "label": "Reinald Sveinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok16-54",
+      "label": "Guðlaug Reinaldsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1799
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-125",
+      "target": "bok16-36",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok66-125",
+      "target": "bok56-141",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-141",
+      "target": "bok16-54",
+      "type": "parent_of"
+    }
+  ]
+}

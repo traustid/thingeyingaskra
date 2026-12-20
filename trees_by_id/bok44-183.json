@@ -1,0 +1,62 @@
+{
+  "root_id": "bok44-183",
+  "nodes": [
+    {
+      "id": "bok44-183",
+      "label": "Konráð Jóhannesson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok14-34",
+      "label": "Geirlaug Ásmundsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok35-109",
+      "label": "Jóhanna Konráðsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok62-68",
+      "label": "Sigurður Konráðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok44-188",
+      "label": "Konráð Konráðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1840
+    }
+  ],
+  "links": [
+    {
+      "source": "bok44-183",
+      "target": "bok14-34",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok44-183",
+      "target": "bok35-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-183",
+      "target": "bok62-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-183",
+      "target": "bok44-188",
+      "type": "parent_of"
+    }
+  ]
+}

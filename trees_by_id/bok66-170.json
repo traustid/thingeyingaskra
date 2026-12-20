@@ -1,0 +1,50 @@
+{
+  "root_id": "bok66-170",
+  "nodes": [
+    {
+      "id": "bok66-170",
+      "label": "Sveinn Sveinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok30-107",
+      "label": "Hólmfríður Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok1-196",
+      "label": "Albína Svanfríður Sveinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok46-60",
+      "label": "Kristín Ingibjörg Sveinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-170",
+      "target": "bok30-107",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok66-170",
+      "target": "bok1-196",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-170",
+      "target": "bok46-60",
+      "type": "parent_of"
+    }
+  ]
+}

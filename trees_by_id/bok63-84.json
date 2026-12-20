@@ -1,0 +1,38 @@
+{
+  "root_id": "bok63-84",
+  "nodes": [
+    {
+      "id": "bok63-84",
+      "label": "Sigurjón Björnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok56-187",
+      "label": "Rósa Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok4-8",
+      "label": "Árni Albert Sigurjónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1854
+    }
+  ],
+  "links": [
+    {
+      "source": "bok63-84",
+      "target": "bok56-187",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok63-84",
+      "target": "bok4-8",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "root_id": "bok13-189",
+  "nodes": [
+    {
+      "id": "bok13-189",
+      "label": "Friðrik Grímsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok14-171",
+      "label": "Grímur Guðbrandsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1745
+    },
+    {
+      "id": "bok56-31",
+      "label": "Ragnhildur Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok44-100",
+      "label": "Katrín Grímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok46-193",
+      "label": "Kristján Grímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-171",
+      "target": "bok13-189",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-31",
+      "target": "bok13-189",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-171",
+      "target": "bok44-100",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-171",
+      "target": "bok46-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-31",
+      "target": "bok44-100",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-31",
+      "target": "bok46-193",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok65-174",
+  "nodes": [
+    {
+      "id": "bok65-174",
+      "label": "Stefanía Guðrún Helgadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok28-186",
+      "label": "Helgi Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok12-21",
+      "label": "Elín Eggertsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1844
+    }
+  ],
+  "links": [
+    {
+      "source": "bok28-186",
+      "target": "bok65-174",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-21",
+      "target": "bok65-174",
+      "type": "parent_of"
+    }
+  ]
+}

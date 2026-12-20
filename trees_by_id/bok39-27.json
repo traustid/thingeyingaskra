@@ -1,0 +1,161 @@
+{
+  "root_id": "bok39-27",
+  "nodes": [
+    {
+      "id": "bok39-27",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok9-130",
+      "label": "Bóthildur Björnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok39-117",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok1-8",
+      "label": "Abigael Finnbogadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok39-55",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok42-140",
+      "label": "Jónas Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok48-46",
+      "label": "Kristján Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok20-91",
+      "label": "Guðrún Halldórsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1742
+    },
+    {
+      "id": "bok1-9",
+      "label": "Abigael Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok9-51",
+      "label": "Björn Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok13-224",
+      "label": "Friðrika Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok69-134",
+      "label": "Þóra Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1846
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-27",
+      "target": "bok9-130",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-117",
+      "target": "bok39-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-8",
+      "target": "bok39-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-117",
+      "target": "bok39-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-117",
+      "target": "bok42-140",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-117",
+      "target": "bok48-46",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-8",
+      "target": "bok39-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-8",
+      "target": "bok42-140",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-8",
+      "target": "bok48-46",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-91",
+      "target": "bok1-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-27",
+      "target": "bok1-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-27",
+      "target": "bok9-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-27",
+      "target": "bok13-224",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-27",
+      "target": "bok69-134",
+      "type": "parent_of"
+    }
+  ]
+}

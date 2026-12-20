@@ -1,0 +1,125 @@
+{
+  "root_id": "bok29-27",
+  "nodes": [
+    {
+      "id": "bok29-27",
+      "label": "Herdís Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok11-48",
+      "label": "Einar Grímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok54-157",
+      "label": "Ólöf Steinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok57-39",
+      "label": "Sesselja Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok19-190",
+      "label": "Guðrún Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok26-14",
+      "label": "Hallfríður Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok14-157",
+      "label": "Grímur Björnsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1716
+    },
+    {
+      "id": "bok26-16",
+      "label": "Hallfríður Einarsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok13-61",
+      "label": "Freygerður Gunnlaugsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1735
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-48",
+      "target": "bok29-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-157",
+      "target": "bok29-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-48",
+      "target": "bok57-39",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-48",
+      "target": "bok19-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-48",
+      "target": "bok26-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-157",
+      "target": "bok57-39",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-157",
+      "target": "bok19-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-157",
+      "target": "bok26-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-157",
+      "target": "bok11-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-16",
+      "target": "bok11-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-61",
+      "target": "bok54-157",
+      "type": "parent_of"
+    }
+  ]
+}

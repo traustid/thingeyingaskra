@@ -1,0 +1,132 @@
+{
+  "root_id": "bok52-169",
+  "nodes": [
+    {
+      "id": "bok52-169",
+      "label": "Marta Baldvinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1892
+    },
+    {
+      "id": "bok6-33",
+      "label": "Baldvin Bessi Gunnarsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok64-60",
+      "label": "Sigurveig Jóakimsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok26-227",
+      "label": "Haraldur Baldvinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1897
+    },
+    {
+      "id": "bok53-8",
+      "label": "Nanna Baldvinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1900
+    },
+    {
+      "id": "bok24-126",
+      "label": "Gunnar Ólafsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok54-141",
+      "label": "Ólöf Magnúsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok18-219",
+      "label": "Guðný Svanlaugsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok53-231",
+      "label": "Ólafur Þorleifsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok70-162",
+      "label": "Þorleifur Ólafsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1806
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-33",
+      "target": "bok52-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-60",
+      "target": "bok52-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-33",
+      "target": "bok26-227",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-33",
+      "target": "bok53-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-60",
+      "target": "bok26-227",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-60",
+      "target": "bok53-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-126",
+      "target": "bok6-33",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-141",
+      "target": "bok6-33",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-219",
+      "target": "bok64-60",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-231",
+      "target": "bok24-126",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-231",
+      "target": "bok70-162",
+      "type": "parent_of"
+    }
+  ]
+}

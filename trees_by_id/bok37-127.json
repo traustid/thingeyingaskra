@@ -1,0 +1,38 @@
+{
+  "root_id": "bok37-127",
+  "nodes": [
+    {
+      "id": "bok37-127",
+      "label": "Jón Dagsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok58-113",
+      "label": "Sigríður Gísladóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok34-104",
+      "label": "Jóhann Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-127",
+      "target": "bok58-113",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok37-127",
+      "target": "bok34-104",
+      "type": "parent_of"
+    }
+  ]
+}

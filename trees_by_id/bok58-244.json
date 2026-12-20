@@ -1,0 +1,38 @@
+{
+  "root_id": "bok58-244",
+  "nodes": [
+    {
+      "id": "bok58-244",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1730
+    },
+    {
+      "id": "bok12-57",
+      "label": "Elín Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok34-113",
+      "label": "Jóhann Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1775
+    }
+  ],
+  "links": [
+    {
+      "source": "bok58-244",
+      "target": "bok12-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-244",
+      "target": "bok34-113",
+      "type": "parent_of"
+    }
+  ]
+}

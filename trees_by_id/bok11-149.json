@@ -1,0 +1,62 @@
+{
+  "root_id": "bok11-149",
+  "nodes": [
+    {
+      "id": "bok11-149",
+      "label": "Eiríkur Halldórsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok8-18",
+      "label": "Björg Ásbjörnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok71-188",
+      "label": "Þórunn Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok29-91",
+      "label": "Hildur Eiríksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok8-100",
+      "label": "Björg Sigríður Anna Eiríksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1865
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-149",
+      "target": "bok8-18",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-149",
+      "target": "bok71-188",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-149",
+      "target": "bok29-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-149",
+      "target": "bok8-100",
+      "type": "parent_of"
+    }
+  ]
+}

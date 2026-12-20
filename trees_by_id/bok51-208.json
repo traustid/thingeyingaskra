@@ -1,0 +1,86 @@
+{
+  "root_id": "bok51-208",
+  "nodes": [
+    {
+      "id": "bok51-208",
+      "label": "Margrét Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok70-136",
+      "label": "Þorlákur Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok71-68",
+      "label": "Þorsteinn Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok51-52",
+      "label": "Margrét Guðmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok71-127",
+      "label": "Þorsteinn Þorláksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok5-124",
+      "label": "Ásmundur Þorláksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok33-122",
+      "label": "Jakobína Margrét Þorsteinsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1861
+    }
+  ],
+  "links": [
+    {
+      "source": "bok51-208",
+      "target": "bok70-136",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok71-68",
+      "target": "bok51-208",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-52",
+      "target": "bok51-208",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-208",
+      "target": "bok71-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-208",
+      "target": "bok5-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-127",
+      "target": "bok33-122",
+      "type": "parent_of"
+    }
+  ]
+}

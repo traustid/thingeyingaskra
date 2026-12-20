@@ -1,0 +1,86 @@
+{
+  "root_id": "bok12-123",
+  "nodes": [
+    {
+      "id": "bok12-123",
+      "label": "Elínbjörg Guðmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok32-261",
+      "label": "Ingveldur Guðmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok30-214",
+      "label": "Hrólfur Guðmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok54-90",
+      "label": "Ólöf Guðmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok61-88",
+      "label": "Sigurður Guðmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok38-37",
+      "label": "Jón Guðmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok36-48",
+      "label": "Jóhannes Guðmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1811
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-261",
+      "target": "bok12-123",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-261",
+      "target": "bok30-214",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-261",
+      "target": "bok54-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-261",
+      "target": "bok61-88",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-261",
+      "target": "bok38-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-261",
+      "target": "bok36-48",
+      "type": "parent_of"
+    }
+  ]
+}

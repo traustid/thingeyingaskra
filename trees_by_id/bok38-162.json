@@ -1,0 +1,62 @@
+{
+  "root_id": "bok38-162",
+  "nodes": [
+    {
+      "id": "bok38-162",
+      "label": "Jón Jakobsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok19-131",
+      "label": "Guðrún Bjarnadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok68-117",
+      "label": "Vigdís Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1747
+    },
+    {
+      "id": "bok71-57",
+      "label": "Þorsteinn Jakobsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok16-42",
+      "label": "Guðlaug Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1798
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-162",
+      "target": "bok19-131",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok68-117",
+      "target": "bok38-162",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-117",
+      "target": "bok71-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-162",
+      "target": "bok16-42",
+      "type": "parent_of"
+    }
+  ]
+}

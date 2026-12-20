@@ -1,0 +1,38 @@
+{
+  "root_id": "bok47-33",
+  "nodes": [
+    {
+      "id": "bok47-33",
+      "label": "Kristjana Friðfinnsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok55-175",
+      "label": "Pétur Brynjólfsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok33-126",
+      "label": "Björg Jakobína Pétursdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    }
+  ],
+  "links": [
+    {
+      "source": "bok47-33",
+      "target": "bok55-175",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok47-33",
+      "target": "bok33-126",
+      "type": "parent_of"
+    }
+  ]
+}

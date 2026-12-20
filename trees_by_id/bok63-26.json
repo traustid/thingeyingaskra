@@ -1,0 +1,50 @@
+{
+  "root_id": "bok63-26",
+  "nodes": [
+    {
+      "id": "bok63-26",
+      "label": "Sigurgeir Indriðason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok13-245",
+      "label": "Friðrika Þuríður Magnúsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok5-173",
+      "label": "Auður Sigurgeirsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1887
+    },
+    {
+      "id": "bok69-75",
+      "label": "Þorbjörg Sigurgeirsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1890
+    }
+  ],
+  "links": [
+    {
+      "source": "bok63-26",
+      "target": "bok13-245",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok63-26",
+      "target": "bok5-173",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-26",
+      "target": "bok69-75",
+      "type": "parent_of"
+    }
+  ]
+}

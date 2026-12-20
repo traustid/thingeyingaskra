@@ -1,0 +1,55 @@
+{
+  "root_id": "bok13-203",
+  "nodes": [
+    {
+      "id": "bok13-203",
+      "label": "Friðrik Magnússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok50-105",
+      "label": "Magnús Magnússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok29-96",
+      "label": "Hildur Gísladóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok59-38",
+      "label": "Sigríður Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-105",
+      "target": "bok13-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-96",
+      "target": "bok13-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-105",
+      "target": "bok59-38",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-96",
+      "target": "bok59-38",
+      "type": "parent_of"
+    }
+  ]
+}

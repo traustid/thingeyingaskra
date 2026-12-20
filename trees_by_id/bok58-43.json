@@ -1,0 +1,62 @@
+{
+  "root_id": "bok58-43",
+  "nodes": [
+    {
+      "id": "bok58-43",
+      "label": "Sigríður Benediktsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok6-155",
+      "label": "Benedikt Helgason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok28-127",
+      "label": "Helgi Benediktsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok64-260",
+      "label": "Sólveig Benediktsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok63-81",
+      "label": "Sigurjón Benediktsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1849
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-155",
+      "target": "bok58-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-155",
+      "target": "bok28-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-155",
+      "target": "bok64-260",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-155",
+      "target": "bok63-81",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok33-153",
+  "nodes": [
+    {
+      "id": "bok33-153",
+      "label": "Jakobína Þórunn Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok62-74",
+      "label": "Sigurður Kristjánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok64-194",
+      "label": "Soffía Eyjólfsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1821
+    }
+  ],
+  "links": [
+    {
+      "source": "bok62-74",
+      "target": "bok33-153",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-194",
+      "target": "bok33-153",
+      "type": "parent_of"
+    }
+  ]
+}

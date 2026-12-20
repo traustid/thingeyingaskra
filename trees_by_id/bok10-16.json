@@ -1,0 +1,89 @@
+{
+  "root_id": "bok10-16",
+  "nodes": [
+    {
+      "id": "bok10-16",
+      "label": "Daníel Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok37-37",
+      "label": "Jón Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1744
+    },
+    {
+      "id": "bok70-32",
+      "label": "Þorgerður Indriðadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1744
+    },
+    {
+      "id": "bok4-106",
+      "label": "Árni Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok52-73",
+      "label": "María Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok54-120",
+      "label": "Ósk Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1786
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-37",
+      "target": "bok10-16",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-32",
+      "target": "bok10-16",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-37",
+      "target": "bok4-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-37",
+      "target": "bok52-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-37",
+      "target": "bok54-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-32",
+      "target": "bok4-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-32",
+      "target": "bok52-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-32",
+      "target": "bok54-120",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "root_id": "bok58-185",
+  "nodes": [
+    {
+      "id": "bok58-185",
+      "label": "Sigríður Indriðadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok5-126",
+      "label": "Ásmundur Þorsteinsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok1-141",
+      "label": "Aðalsteinn Ásmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok31-39",
+      "label": "Indriði Ásmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok46-139",
+      "label": "Kristján Ásmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok1-146",
+      "label": "Aðalsteinn Indriðason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1884
+    },
+    {
+      "id": "bok57-197",
+      "label": "Sigmundur Indriðason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1887
+    },
+    {
+      "id": "bok46-100",
+      "label": "Kristinn Indriðason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1890
+    }
+  ],
+  "links": [
+    {
+      "source": "bok58-185",
+      "target": "bok5-126",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok58-185",
+      "target": "bok1-141",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-185",
+      "target": "bok31-39",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-185",
+      "target": "bok46-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-39",
+      "target": "bok1-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-39",
+      "target": "bok57-197",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-39",
+      "target": "bok46-100",
+      "type": "parent_of"
+    }
+  ]
+}

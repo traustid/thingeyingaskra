@@ -1,0 +1,38 @@
+{
+  "root_id": "bok44-144",
+  "nodes": [
+    {
+      "id": "bok44-144",
+      "label": "Ketilríður Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok61-129",
+      "label": "Sigurður Ingjaldsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok32-38",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1762
+    }
+  ],
+  "links": [
+    {
+      "source": "bok61-129",
+      "target": "bok44-144",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-38",
+      "target": "bok44-144",
+      "type": "parent_of"
+    }
+  ]
+}

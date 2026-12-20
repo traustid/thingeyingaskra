@@ -1,0 +1,74 @@
+{
+  "root_id": "bok41-146",
+  "nodes": [
+    {
+      "id": "bok41-146",
+      "label": "Jón Sæmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok63-214",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok28-44",
+      "label": "Helga Sæmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok5-115",
+      "label": "Ásmundur Sæmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok46-62",
+      "label": "Kristín Sæmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok13-101",
+      "label": "Friðbjörn Halldórsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1842
+    }
+  ],
+  "links": [
+    {
+      "source": "bok63-214",
+      "target": "bok41-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-214",
+      "target": "bok28-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-214",
+      "target": "bok5-115",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-214",
+      "target": "bok46-62",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-214",
+      "target": "bok13-101",
+      "type": "parent_of"
+    }
+  ]
+}

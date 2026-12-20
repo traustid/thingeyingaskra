@@ -1,0 +1,62 @@
+{
+  "root_id": "bok69-127",
+  "nodes": [
+    {
+      "id": "bok69-127",
+      "label": "Þóra Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok32-193",
+      "label": "Ingiríður Gísladóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok1-75",
+      "label": "Aðalbjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok4-83",
+      "label": "Árni Indriðason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok14-66",
+      "label": "Gísli Arngrímsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1733
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-193",
+      "target": "bok69-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-193",
+      "target": "bok1-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-193",
+      "target": "bok4-83",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-66",
+      "target": "bok32-193",
+      "type": "parent_of"
+    }
+  ]
+}

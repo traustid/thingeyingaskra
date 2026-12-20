@@ -1,0 +1,62 @@
+{
+  "root_id": "bok39-193",
+  "nodes": [
+    {
+      "id": "bok39-193",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok39-129",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok27-89",
+      "label": "Helga Helgadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok28-128",
+      "label": "Helgi Benediktsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok65-238",
+      "label": "Steinunn Bergsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1759
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-129",
+      "target": "bok39-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-89",
+      "target": "bok39-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-128",
+      "target": "bok27-89",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-238",
+      "target": "bok27-89",
+      "type": "parent_of"
+    }
+  ]
+}

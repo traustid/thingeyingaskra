@@ -1,0 +1,72 @@
+{
+  "root_id": "bok72-23",
+  "nodes": [
+    {
+      "id": "bok72-23",
+      "label": "Þuríður Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok11-58",
+      "label": "Einar Halldórsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok27-33",
+      "label": "Helga Bjarnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok25-31",
+      "label": "Halldór Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok57-218",
+      "label": "Signý Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1810
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-58",
+      "target": "bok72-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-33",
+      "target": "bok72-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-58",
+      "target": "bok25-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-58",
+      "target": "bok57-218",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-33",
+      "target": "bok25-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-33",
+      "target": "bok57-218",
+      "type": "parent_of"
+    }
+  ]
+}

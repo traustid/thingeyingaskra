@@ -1,0 +1,86 @@
+{
+  "root_id": "bok39-72",
+  "nodes": [
+    {
+      "id": "bok39-72",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok43-132",
+      "label": "Jórunn Helgadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok27-89",
+      "label": "Helga Helgadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok47-212",
+      "label": "Kristrún Ólöf Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1881
+    },
+    {
+      "id": "bok53-77",
+      "label": "Oddný Ólöf Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok53-168",
+      "label": "Ólafur Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok39-193",
+      "label": "Jón Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1821
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-72",
+      "target": "bok43-132",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-72",
+      "target": "bok27-89",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-72",
+      "target": "bok47-212",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-72",
+      "target": "bok53-77",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-72",
+      "target": "bok53-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-72",
+      "target": "bok39-193",
+      "type": "parent_of"
+    }
+  ]
+}

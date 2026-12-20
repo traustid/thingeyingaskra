@@ -1,0 +1,38 @@
+{
+  "root_id": "bok58-75",
+  "nodes": [
+    {
+      "id": "bok58-75",
+      "label": "Sigríður Egilsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok24-184",
+      "label": "Gunnvör Vigfúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1752
+    },
+    {
+      "id": "bok69-22",
+      "label": "Þorbjörg Arngrímsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1730
+    }
+  ],
+  "links": [
+    {
+      "source": "bok24-184",
+      "target": "bok58-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-22",
+      "target": "bok24-184",
+      "type": "parent_of"
+    }
+  ]
+}

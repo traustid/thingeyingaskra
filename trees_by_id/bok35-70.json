@@ -1,0 +1,89 @@
+{
+  "root_id": "bok35-70",
+  "nodes": [
+    {
+      "id": "bok35-70",
+      "label": "Jóhanna Jónasdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok42-144",
+      "label": "Jónas Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok23-156",
+      "label": "Guðrún Sveinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1779
+    },
+    {
+      "id": "bok45-171",
+      "label": "Kristín Jónasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok38-208",
+      "label": "Jón Jónasson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok52-66",
+      "label": "María Jónasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1818
+    }
+  ],
+  "links": [
+    {
+      "source": "bok42-144",
+      "target": "bok35-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-156",
+      "target": "bok35-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-144",
+      "target": "bok45-171",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-144",
+      "target": "bok38-208",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-144",
+      "target": "bok52-66",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-156",
+      "target": "bok45-171",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-156",
+      "target": "bok38-208",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-156",
+      "target": "bok52-66",
+      "type": "parent_of"
+    }
+  ]
+}

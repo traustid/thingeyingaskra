@@ -1,0 +1,187 @@
+{
+  "root_id": "bok5-82",
+  "nodes": [
+    {
+      "id": "bok5-82",
+      "label": "Ásmundur Björnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok44-120",
+      "label": "Katrín Markúsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok7-58",
+      "label": "Bessi Bjarnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok58-276",
+      "label": "Sigríður Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok25-139",
+      "label": "Halldóra Bessadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok7-138",
+      "label": "Bjarni Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok43-144",
+      "label": "Jórunn Oddsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok41-129",
+      "label": "Jón Pétursson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1720
+    },
+    {
+      "id": "bok30-210",
+      "label": "Hróðný Grímsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1728
+    },
+    {
+      "id": "bok25-85",
+      "label": "Halldór Jónsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1756
+    },
+    {
+      "id": "bok39-98",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok2-163",
+      "label": "Sigríður Anna Ásmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1882
+    },
+    {
+      "id": "bok6-100",
+      "label": "Benedikt Ásmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1889
+    },
+    {
+      "id": "bok6-272",
+      "label": "Sigurður Benedikt Ásmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1892
+    },
+    {
+      "id": "bok61-16",
+      "label": "Sigurður Benedikt Ásmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1892
+    }
+  ],
+  "links": [
+    {
+      "source": "bok5-82",
+      "target": "bok44-120",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok7-58",
+      "target": "bok5-82",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-276",
+      "target": "bok5-82",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-58",
+      "target": "bok25-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-276",
+      "target": "bok25-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-138",
+      "target": "bok7-58",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok43-144",
+      "target": "bok7-58",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-129",
+      "target": "bok7-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-210",
+      "target": "bok43-144",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-129",
+      "target": "bok25-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-129",
+      "target": "bok39-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-82",
+      "target": "bok2-163",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-82",
+      "target": "bok6-100",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-82",
+      "target": "bok6-272",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-82",
+      "target": "bok61-16",
+      "type": "parent_of"
+    }
+  ]
+}

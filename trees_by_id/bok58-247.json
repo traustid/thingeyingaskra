@@ -1,0 +1,38 @@
+{
+  "root_id": "bok58-247",
+  "nodes": [
+    {
+      "id": "bok58-247",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1747
+    },
+    {
+      "id": "bok37-19",
+      "label": "Jón Andrésson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1745
+    },
+    {
+      "id": "bok58-272",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1794
+    }
+  ],
+  "links": [
+    {
+      "source": "bok58-247",
+      "target": "bok37-19",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok58-247",
+      "target": "bok58-272",
+      "type": "parent_of"
+    }
+  ]
+}

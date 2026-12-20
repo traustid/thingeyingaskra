@@ -1,0 +1,110 @@
+{
+  "root_id": "bok37-24",
+  "nodes": [
+    {
+      "id": "bok37-24",
+      "label": "Jón Ármann Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok44-298",
+      "label": "Kristbjörg Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok44-11",
+      "label": "Karen Sigurjónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok4-11",
+      "label": "Árni Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok31-35",
+      "label": "Indriði Árnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok59-273",
+      "label": "Sigrún Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1890
+    },
+    {
+      "id": "bok40-109",
+      "label": "Jón Aðalgeir Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok27-131",
+      "label": "Helga Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1897
+    },
+    {
+      "id": "bok62-64",
+      "label": "Sigurður Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-24",
+      "target": "bok44-298",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok37-24",
+      "target": "bok44-11",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok4-11",
+      "target": "bok37-24",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-11",
+      "target": "bok31-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-24",
+      "target": "bok59-273",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-24",
+      "target": "bok40-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-24",
+      "target": "bok27-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-24",
+      "target": "bok62-64",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok23-86",
+  "nodes": [
+    {
+      "id": "bok23-86",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1737
+    },
+    {
+      "id": "bok41-285",
+      "label": "Jón Þorsteinsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1736
+    },
+    {
+      "id": "bok21-101",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1780
+    }
+  ],
+  "links": [
+    {
+      "source": "bok23-86",
+      "target": "bok41-285",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok23-86",
+      "target": "bok21-101",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "root_id": "bok64-186",
+  "nodes": [
+    {
+      "id": "bok64-186",
+      "label": "Soffía Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok4-180",
+      "label": "Árni Þórðarson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok72-113",
+      "label": "Þuríður Þorkelsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1743
+    },
+    {
+      "id": "bok1-199",
+      "label": "Aldís Árnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok56-121",
+      "label": "Rebekka Árnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok32-280",
+      "label": "Ísak Árnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok18-21",
+      "label": "Guðný Árnadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1734
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-180",
+      "target": "bok64-186",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-113",
+      "target": "bok64-186",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-180",
+      "target": "bok1-199",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-180",
+      "target": "bok56-121",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-180",
+      "target": "bok32-280",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-113",
+      "target": "bok1-199",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-113",
+      "target": "bok56-121",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-113",
+      "target": "bok32-280",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-21",
+      "target": "bok4-180",
+      "type": "parent_of"
+    }
+  ]
+}

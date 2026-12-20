@@ -1,0 +1,38 @@
+{
+  "root_id": "bok30-218",
+  "nodes": [
+    {
+      "id": "bok30-218",
+      "label": "Hrólfur Ólafsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok19-127",
+      "label": "Guðrún Bjarnadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok30-215",
+      "label": "Hrólfur Hrólfsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1811
+    }
+  ],
+  "links": [
+    {
+      "source": "bok30-218",
+      "target": "bok19-127",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok30-218",
+      "target": "bok30-215",
+      "type": "parent_of"
+    }
+  ]
+}

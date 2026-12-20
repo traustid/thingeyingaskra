@@ -1,0 +1,62 @@
+{
+  "root_id": "bok52-101",
+  "nodes": [
+    {
+      "id": "bok52-101",
+      "label": "María Kristjánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok7-132",
+      "label": "Bjarni Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok6-34",
+      "label": "Baldvin Bjarnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok6-83",
+      "label": "Bárður Gunnar Bjarnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok12-146",
+      "label": "Elisabet Bjarnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1874
+    }
+  ],
+  "links": [
+    {
+      "source": "bok52-101",
+      "target": "bok7-132",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok52-101",
+      "target": "bok6-34",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-101",
+      "target": "bok6-83",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-101",
+      "target": "bok12-146",
+      "type": "parent_of"
+    }
+  ]
+}

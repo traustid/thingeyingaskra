@@ -1,0 +1,50 @@
+{
+  "root_id": "bok52-129",
+  "nodes": [
+    {
+      "id": "bok52-129",
+      "label": "María Sveinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok42-83",
+      "label": "Jónas Jakobsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok27-188",
+      "label": "Helga Jórunn Jónasdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok64-158",
+      "label": "Jórunn Snjólaug Jónasdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1865
+    }
+  ],
+  "links": [
+    {
+      "source": "bok52-129",
+      "target": "bok42-83",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok52-129",
+      "target": "bok27-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-129",
+      "target": "bok64-158",
+      "type": "parent_of"
+    }
+  ]
+}

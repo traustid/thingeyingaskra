@@ -1,0 +1,187 @@
+{
+  "root_id": "bok25-20",
+  "nodes": [
+    {
+      "id": "bok25-20",
+      "label": "Halldór Ásmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok2-164",
+      "label": "Sigríður Anna Bjarnadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok64-247",
+      "label": "Sólborg Jónasdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok5-121",
+      "label": "Ásmundur Þórðarson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok58-152",
+      "label": "Sigríður Halldórsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok15-135",
+      "label": "Guðfinna Ásmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok70-220",
+      "label": "Þórður Þorkelsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1737
+    },
+    {
+      "id": "bok6-152",
+      "label": "Benedikt Halldórsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok57-54",
+      "label": "Sesselja Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok2-148",
+      "label": "Anna Margrét Halladórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok35-117",
+      "label": "Jóhanna Margrét Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok61-107",
+      "label": "Sigurður Halldórsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok16-27",
+      "label": "Guðlaug Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok60-114",
+      "label": "Sigurbjörg Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok25-179",
+      "label": "Halldóra Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1846
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-20",
+      "target": "bok2-164",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok25-20",
+      "target": "bok64-247",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok5-121",
+      "target": "bok25-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-152",
+      "target": "bok25-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-121",
+      "target": "bok15-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-152",
+      "target": "bok15-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-220",
+      "target": "bok5-121",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-20",
+      "target": "bok6-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-20",
+      "target": "bok57-54",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-20",
+      "target": "bok2-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-20",
+      "target": "bok35-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-20",
+      "target": "bok61-107",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-20",
+      "target": "bok16-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-20",
+      "target": "bok60-114",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-20",
+      "target": "bok25-179",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok63-167",
+  "nodes": [
+    {
+      "id": "bok63-167",
+      "label": "Sigurlaug Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok12-169",
+      "label": "Elizabeth (Ludvígsdóttir) Knudsen",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok4-30",
+      "label": "Árni Björn Lúðvígsson Knudsen",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1895
+    }
+  ],
+  "links": [
+    {
+      "source": "bok63-167",
+      "target": "bok12-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-167",
+      "target": "bok4-30",
+      "type": "parent_of"
+    }
+  ]
+}

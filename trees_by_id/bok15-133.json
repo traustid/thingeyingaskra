@@ -1,0 +1,122 @@
+{
+  "root_id": "bok15-133",
+  "nodes": [
+    {
+      "id": "bok15-133",
+      "label": "Guðfinna Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1779
+    },
+    {
+      "id": "bok53-110",
+      "label": "Oddur Þorsteinsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok42-180",
+      "label": "Jónas Oddsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok48-137",
+      "label": "Kristján Oddsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok15-184",
+      "label": "Guðfinna Kristjánsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok53-97",
+      "label": "Oddur Kristjánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok48-108",
+      "label": "Kristján Kristjánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok1-169",
+      "label": "Ágúst Kristjánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok41-21",
+      "label": "Jón Kristjánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok71-90",
+      "label": "Þorsteinn Kristjánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1847
+    }
+  ],
+  "links": [
+    {
+      "source": "bok15-133",
+      "target": "bok53-110",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok15-133",
+      "target": "bok42-180",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-133",
+      "target": "bok48-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-137",
+      "target": "bok15-184",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-137",
+      "target": "bok53-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-137",
+      "target": "bok48-108",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-137",
+      "target": "bok1-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-137",
+      "target": "bok41-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-137",
+      "target": "bok71-90",
+      "type": "parent_of"
+    }
+  ]
+}

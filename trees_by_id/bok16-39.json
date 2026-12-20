@@ -1,0 +1,62 @@
+{
+  "root_id": "bok16-39",
+  "nodes": [
+    {
+      "id": "bok16-39",
+      "label": "Guðlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok42-143",
+      "label": "Jónas Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok23-26",
+      "label": "Guðrún Pálsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1723
+    },
+    {
+      "id": "bok70-192",
+      "label": "Þórður Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok32-47",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1790
+    }
+  ],
+  "links": [
+    {
+      "source": "bok16-39",
+      "target": "bok42-143",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok23-26",
+      "target": "bok16-39",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-26",
+      "target": "bok70-192",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-39",
+      "target": "bok32-47",
+      "type": "parent_of"
+    }
+  ]
+}

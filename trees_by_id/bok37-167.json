@@ -1,0 +1,188 @@
+{
+  "root_id": "bok37-167",
+  "nodes": [
+    {
+      "id": "bok37-167",
+      "label": "Jón Eiríksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok11-138",
+      "label": "Eiríkur Björnsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok16-109",
+      "label": "Guðleif Illugadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok53-246",
+      "label": "Olgeir Eiríksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok29-30",
+      "label": "Herdís Eiríksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok8-24",
+      "label": "Björg Eiríksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok64-52",
+      "label": "Sigurveig Eiríksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok9-107",
+      "label": "Björn Þórðarson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok60-191",
+      "label": "Sigurbjörg Þorgrímsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok70-75",
+      "label": "Þorgrímur Þorgrímsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1750
+    },
+    {
+      "id": "bok25-138",
+      "label": "Halldóra Benediktsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok6-231",
+      "label": "Benedikt Þorgrímsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok70-76",
+      "label": "Þorgrímur Þorgrímsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1786
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-138",
+      "target": "bok37-167",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-109",
+      "target": "bok37-167",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-138",
+      "target": "bok53-246",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-138",
+      "target": "bok29-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-138",
+      "target": "bok8-24",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-138",
+      "target": "bok64-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-109",
+      "target": "bok53-246",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-109",
+      "target": "bok29-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-109",
+      "target": "bok8-24",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-109",
+      "target": "bok64-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-107",
+      "target": "bok11-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-191",
+      "target": "bok16-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-75",
+      "target": "bok60-191",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-138",
+      "target": "bok60-191",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-75",
+      "target": "bok6-231",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-75",
+      "target": "bok70-76",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-138",
+      "target": "bok6-231",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-138",
+      "target": "bok70-76",
+      "type": "parent_of"
+    }
+  ]
+}

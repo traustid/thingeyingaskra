@@ -1,0 +1,38 @@
+{
+  "root_id": "bok5-179",
+  "nodes": [
+    {
+      "id": "bok5-179",
+      "label": "Axel Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok66-119",
+      "label": "Sveinína M. Sveinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok18-136",
+      "label": "Guðný Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1888
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-119",
+      "target": "bok5-179",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-119",
+      "target": "bok18-136",
+      "type": "parent_of"
+    }
+  ]
+}

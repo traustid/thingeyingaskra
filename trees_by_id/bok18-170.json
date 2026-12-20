@@ -1,0 +1,38 @@
+{
+  "root_id": "bok18-170",
+  "nodes": [
+    {
+      "id": "bok18-170",
+      "label": "Guðný Kristjánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok46-201",
+      "label": "Kristján Guðmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok64-12",
+      "label": "Sigríður Magnúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1833
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-201",
+      "target": "bok18-170",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-12",
+      "target": "bok18-170",
+      "type": "parent_of"
+    }
+  ]
+}

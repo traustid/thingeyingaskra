@@ -1,0 +1,50 @@
+{
+  "root_id": "bok26-222",
+  "nodes": [
+    {
+      "id": "bok26-222",
+      "label": "Hansine Nielsen",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok21-195",
+      "label": "Guðrún Jónsdóttir Nielsen",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok66-186",
+      "label": "Sylvia Nielsína Nielsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok29-157",
+      "label": "Lovísa Henríetta Níelsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1820
+    }
+  ],
+  "links": [
+    {
+      "source": "bok21-195",
+      "target": "bok26-222",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-195",
+      "target": "bok66-186",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-195",
+      "target": "bok29-157",
+      "type": "parent_of"
+    }
+  ]
+}

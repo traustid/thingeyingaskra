@@ -1,0 +1,38 @@
+{
+  "root_id": "bok60-62",
+  "nodes": [
+    {
+      "id": "bok60-62",
+      "label": "Sigtryggur Þorsteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok58-211",
+      "label": "Sigríður Jóhannesdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok23-13",
+      "label": "Guðrún Hólmfríður Sigtryggsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1896
+    }
+  ],
+  "links": [
+    {
+      "source": "bok60-62",
+      "target": "bok58-211",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok60-62",
+      "target": "bok23-13",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "root_id": "bok66-19",
+  "nodes": [
+    {
+      "id": "bok66-19",
+      "label": "Steinvör Guðlaugsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok56-141",
+      "label": "Reinald Sveinsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok16-54",
+      "label": "Guðlaug Reinaldsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok61-64",
+      "label": "Sigurður Eiríksson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok25-150",
+      "label": "Halldóra Eiríksdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok42-258",
+      "label": "Jónatan Eiríksson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1842
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-19",
+      "target": "bok56-141",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok66-19",
+      "target": "bok16-54",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-54",
+      "target": "bok61-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-54",
+      "target": "bok25-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-54",
+      "target": "bok42-258",
+      "type": "parent_of"
+    }
+  ]
+}

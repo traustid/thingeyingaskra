@@ -1,0 +1,38 @@
+{
+  "root_id": "bok27-106",
+  "nodes": [
+    {
+      "id": "bok27-106",
+      "label": "Helga Jóhanna Friðrika Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok35-160",
+      "label": "Jóhanna Valgerður Hjálmarsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok35-161",
+      "label": "Jóhanna Valgerður Hjálmarsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1847
+    }
+  ],
+  "links": [
+    {
+      "source": "bok27-106",
+      "target": "bok35-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-106",
+      "target": "bok35-161",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "root_id": "bok63-220",
+  "nodes": [
+    {
+      "id": "bok63-220",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok46-221",
+      "label": "Kristján Halldórsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok37-61",
+      "label": "Jón Ásmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok19-159",
+      "label": "Guðrún Björnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok9-41",
+      "label": "Björn Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok15-223",
+      "label": "Guðjón Jóhannesson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok45-161",
+      "label": "Kristín Jóhannesdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok21-62",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1740
+    },
+    {
+      "id": "bok9-108",
+      "label": "Björn Þorgeirsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok63-164",
+      "label": "Sigurlaug Arngrímsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok60-249",
+      "label": "Sigurbjörn Kristjánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1837
+    }
+  ],
+  "links": [
+    {
+      "source": "bok63-220",
+      "target": "bok46-221",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok37-61",
+      "target": "bok63-220",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-159",
+      "target": "bok63-220",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-61",
+      "target": "bok9-41",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-159",
+      "target": "bok9-41",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-159",
+      "target": "bok15-223",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-159",
+      "target": "bok45-161",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-62",
+      "target": "bok37-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-108",
+      "target": "bok19-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-164",
+      "target": "bok19-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-220",
+      "target": "bok60-249",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok68-147",
+  "nodes": [
+    {
+      "id": "bok68-147",
+      "label": "Vigfús Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok23-38",
+      "label": "Guðrún Pétursdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok56-229",
+      "label": "Rósa Vigfúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1806
+    }
+  ],
+  "links": [
+    {
+      "source": "bok68-147",
+      "target": "bok23-38",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok68-147",
+      "target": "bok56-229",
+      "type": "parent_of"
+    }
+  ]
+}

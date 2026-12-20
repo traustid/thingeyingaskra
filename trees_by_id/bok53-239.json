@@ -1,0 +1,72 @@
+{
+  "root_id": "bok53-239",
+  "nodes": [
+    {
+      "id": "bok53-239",
+      "label": "Ólafur Tómasson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok67-49",
+      "label": "Tómas Þorgrímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok29-50",
+      "label": "Herdís Ólafsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok65-325",
+      "label": "Steinunn Tómasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok70-74",
+      "label": "Þorgrímur Tómasson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1814
+    }
+  ],
+  "links": [
+    {
+      "source": "bok67-49",
+      "target": "bok53-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-50",
+      "target": "bok53-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok67-49",
+      "target": "bok65-325",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok67-49",
+      "target": "bok70-74",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-50",
+      "target": "bok65-325",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-50",
+      "target": "bok70-74",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok14-153",
+  "nodes": [
+    {
+      "id": "bok14-153",
+      "label": "Gottskálk Þorkelsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok57-49",
+      "label": "Sesselja Gottskálksdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok16-195",
+      "label": "Guðmundur Hallgrímur Gottskálksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1866
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-153",
+      "target": "bok57-49",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok14-153",
+      "target": "bok16-195",
+      "type": "parent_of"
+    }
+  ]
+}

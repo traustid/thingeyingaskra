@@ -1,0 +1,62 @@
+{
+  "root_id": "bok36-183",
+  "nodes": [
+    {
+      "id": "bok36-183",
+      "label": "Jóhannes Sæmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok70-292",
+      "label": "Þórný Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok41-144",
+      "label": "Jón Sæmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok13-205",
+      "label": "Friðrik Sæmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok48-200",
+      "label": "Kristján Sæmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1878
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-292",
+      "target": "bok36-183",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-292",
+      "target": "bok41-144",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-292",
+      "target": "bok13-205",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-292",
+      "target": "bok48-200",
+      "type": "parent_of"
+    }
+  ]
+}

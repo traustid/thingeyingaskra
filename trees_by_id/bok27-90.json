@@ -1,0 +1,166 @@
+{
+  "root_id": "bok27-90",
+  "nodes": [
+    {
+      "id": "bok27-90",
+      "label": "Málfríður Helga Hjartardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1882
+    },
+    {
+      "id": "bok29-150",
+      "label": "Hjörtur Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok52-127",
+      "label": "María Aðalbjörg Sigurðardóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok59-260",
+      "label": "Sigrún Hjartardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok61-65",
+      "label": "Sigurður Eiríksson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok19-228",
+      "label": "Guðrún Erlendsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok18-63",
+      "label": "Guðný Gísladóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok12-227",
+      "label": "Erlendur Sturluson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok3-32",
+      "label": "Anna Sigurðardóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok63-18",
+      "label": "Sigurgeir Erlendsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok64-42",
+      "label": "Sigursturla Erlendsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok13-25",
+      "label": "Finnbogi Erlendsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1837
+    }
+  ],
+  "links": [
+    {
+      "source": "bok29-150",
+      "target": "bok27-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-127",
+      "target": "bok27-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-150",
+      "target": "bok59-260",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-127",
+      "target": "bok59-260",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-65",
+      "target": "bok52-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-228",
+      "target": "bok52-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-63",
+      "target": "bok61-65",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-227",
+      "target": "bok19-228",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-32",
+      "target": "bok19-228",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-227",
+      "target": "bok63-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-227",
+      "target": "bok64-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-227",
+      "target": "bok13-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-32",
+      "target": "bok63-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-32",
+      "target": "bok64-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-32",
+      "target": "bok13-25",
+      "type": "parent_of"
+    }
+  ]
+}

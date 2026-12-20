@@ -1,0 +1,91 @@
+{
+  "root_id": "bok41-93",
+  "nodes": [
+    {
+      "id": "bok41-93",
+      "label": "Jón Ólafsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok25-232",
+      "label": "Halldóra Kristjánsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok53-133",
+      "label": "Ólafur Eiríksson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1779
+    },
+    {
+      "id": "bok21-106",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1784
+    },
+    {
+      "id": "bok22-153",
+      "label": "Guðrún Ólafsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok68-125",
+      "label": "Vigdís Ólafsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1750
+    },
+    {
+      "id": "bok17-171",
+      "label": "Guðni Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1838
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-93",
+      "target": "bok25-232",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok53-133",
+      "target": "bok41-93",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-106",
+      "target": "bok41-93",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-133",
+      "target": "bok22-153",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-106",
+      "target": "bok22-153",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-125",
+      "target": "bok53-133",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-93",
+      "target": "bok17-171",
+      "type": "parent_of"
+    }
+  ]
+}

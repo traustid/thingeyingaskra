@@ -1,0 +1,74 @@
+{
+  "root_id": "bok68-42",
+  "nodes": [
+    {
+      "id": "bok68-42",
+      "label": "Valgerður Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok55-69",
+      "label": "Páll Halldórsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok41-115",
+      "label": "Jón Pálsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok50-120",
+      "label": "Magnús Pálsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok55-122",
+      "label": "Páll Pálsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok68-126",
+      "label": "Vigdís Pálsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1839
+    }
+  ],
+  "links": [
+    {
+      "source": "bok68-42",
+      "target": "bok55-69",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok68-42",
+      "target": "bok41-115",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-42",
+      "target": "bok50-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-42",
+      "target": "bok55-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-42",
+      "target": "bok68-126",
+      "type": "parent_of"
+    }
+  ]
+}

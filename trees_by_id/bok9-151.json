@@ -1,0 +1,38 @@
+{
+  "root_id": "bok9-151",
+  "nodes": [
+    {
+      "id": "bok9-151",
+      "label": "Brynjólfur Einarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok11-39",
+      "label": "Einar Einarsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok18-148",
+      "label": "Guðný Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1822
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-39",
+      "target": "bok9-151",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-148",
+      "target": "bok9-151",
+      "type": "parent_of"
+    }
+  ]
+}

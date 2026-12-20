@@ -1,0 +1,55 @@
+{
+  "root_id": "bok42-292",
+  "nodes": [
+    {
+      "id": "bok42-292",
+      "label": "Jónatan Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok41-328",
+      "label": "Jón Þorgrímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok56-148",
+      "label": "Rósa Árnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok58-274",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1796
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-328",
+      "target": "bok42-292",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-148",
+      "target": "bok42-292",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-328",
+      "target": "bok58-274",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-148",
+      "target": "bok58-274",
+      "type": "parent_of"
+    }
+  ]
+}

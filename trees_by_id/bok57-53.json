@@ -1,0 +1,38 @@
+{
+  "root_id": "bok57-53",
+  "nodes": [
+    {
+      "id": "bok57-53",
+      "label": "Sesselja Hálfdanardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok70-192",
+      "label": "Þórður Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok25-297",
+      "label": "Hálfdan Þórðarson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1793
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-53",
+      "target": "bok70-192",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok57-53",
+      "target": "bok25-297",
+      "type": "parent_of"
+    }
+  ]
+}

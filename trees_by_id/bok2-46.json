@@ -1,0 +1,74 @@
+{
+  "root_id": "bok2-46",
+  "nodes": [
+    {
+      "id": "bok2-46",
+      "label": "Anna Guðmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok38-96",
+      "label": "Jón Halldórsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok20-101",
+      "label": "Guðrún Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok25-50",
+      "label": "Halldór Halldórsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok1-144",
+      "label": "Aðalsteinn Halldórsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1883
+    },
+    {
+      "id": "bok69-178",
+      "label": "Þóranna Halldórsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1898
+    }
+  ],
+  "links": [
+    {
+      "source": "bok2-46",
+      "target": "bok38-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-46",
+      "target": "bok20-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-46",
+      "target": "bok25-50",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-50",
+      "target": "bok1-144",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-50",
+      "target": "bok69-178",
+      "type": "parent_of"
+    }
+  ]
+}

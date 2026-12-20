@@ -1,0 +1,89 @@
+{
+  "root_id": "bok71-56",
+  "nodes": [
+    {
+      "id": "bok71-56",
+      "label": "Þorsteinn Ívarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok32-298",
+      "label": "Ívar Vigfússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1742
+    },
+    {
+      "id": "bok12-79",
+      "label": "Elín Sigmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1750
+    },
+    {
+      "id": "bok57-198",
+      "label": "Sigmundur Ívarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok31-188",
+      "label": "Ingibjörg Ívarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok61-131",
+      "label": "Sigurður Ívarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1793
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-298",
+      "target": "bok71-56",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-79",
+      "target": "bok71-56",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-298",
+      "target": "bok57-198",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-298",
+      "target": "bok31-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-298",
+      "target": "bok61-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-79",
+      "target": "bok57-198",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-79",
+      "target": "bok31-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-79",
+      "target": "bok61-131",
+      "type": "parent_of"
+    }
+  ]
+}

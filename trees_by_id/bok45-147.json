@@ -1,0 +1,98 @@
+{
+  "root_id": "bok45-147",
+  "nodes": [
+    {
+      "id": "bok45-147",
+      "label": "Kristín Jakobsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1883
+    },
+    {
+      "id": "bok47-119",
+      "label": "Kristjana Guðfinna Kristjánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok48-171",
+      "label": "Kristján Sigurðsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok45-259",
+      "label": "Kristín Kristjánsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok62-181",
+      "label": "Sigurður Sveinsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok54-159",
+      "label": "Ólöf Sigurðardóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": null
+    },
+    {
+      "id": "bok10-21",
+      "label": "Daníel Sigurðsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok36-199",
+      "label": "Jóhannes Sigurðsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1841
+    }
+  ],
+  "links": [
+    {
+      "source": "bok47-119",
+      "target": "bok45-147",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-171",
+      "target": "bok47-119",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-259",
+      "target": "bok47-119",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-181",
+      "target": "bok48-171",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-181",
+      "target": "bok54-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-181",
+      "target": "bok10-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-181",
+      "target": "bok36-199",
+      "type": "parent_of"
+    }
+  ]
+}

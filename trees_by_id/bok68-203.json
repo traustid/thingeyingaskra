@@ -1,0 +1,62 @@
+{
+  "root_id": "bok68-203",
+  "nodes": [
+    {
+      "id": "bok68-203",
+      "label": "Sigurður Vilhelm Pálsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1899
+    },
+    {
+      "id": "bok54-44",
+      "label": "Ólína Olgeirsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok63-50",
+      "label": "Sigurgeir Pálsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1886
+    },
+    {
+      "id": "bok71-100",
+      "label": "Þorsteinn Pálsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1888
+    },
+    {
+      "id": "bok23-17",
+      "label": "Guðrún Karítas Pálsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1892
+    }
+  ],
+  "links": [
+    {
+      "source": "bok54-44",
+      "target": "bok68-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-44",
+      "target": "bok63-50",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-44",
+      "target": "bok71-100",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-44",
+      "target": "bok23-17",
+      "type": "parent_of"
+    }
+  ]
+}

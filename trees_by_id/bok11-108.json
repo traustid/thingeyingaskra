@@ -1,0 +1,72 @@
+{
+  "root_id": "bok11-108",
+  "nodes": [
+    {
+      "id": "bok11-108",
+      "label": "Einar Pétursson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok55-216",
+      "label": "Pétur Magnússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok28-27",
+      "label": "Helga Ögmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok69-64",
+      "label": "Þorbjörg Pétursdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok71-101",
+      "label": "Þorsteinn Pétursson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1799
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-216",
+      "target": "bok11-108",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-27",
+      "target": "bok11-108",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-216",
+      "target": "bok69-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-216",
+      "target": "bok71-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-27",
+      "target": "bok69-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-27",
+      "target": "bok71-101",
+      "type": "parent_of"
+    }
+  ]
+}

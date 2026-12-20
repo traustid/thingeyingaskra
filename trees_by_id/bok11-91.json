@@ -1,0 +1,38 @@
+{
+  "root_id": "bok11-91",
+  "nodes": [
+    {
+      "id": "bok11-91",
+      "label": "Einar Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok30-226",
+      "label": "Hugrún Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok42-255",
+      "label": "Jónatan Einarsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1807
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-91",
+      "target": "bok30-226",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-91",
+      "target": "bok42-255",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok14-152",
+  "nodes": [
+    {
+      "id": "bok14-152",
+      "label": "Gottskálk Sigfússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok30-94",
+      "label": "Hólmfríður Jónatansdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok55-11",
+      "label": "Pálína Gottskálksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok19-8",
+      "label": "Guðríður Anna Gottskálksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1871
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-152",
+      "target": "bok30-94",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok14-152",
+      "target": "bok55-11",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-152",
+      "target": "bok19-8",
+      "type": "parent_of"
+    }
+  ]
+}

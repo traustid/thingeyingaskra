@@ -1,0 +1,74 @@
+{
+  "root_id": "bok47-25",
+  "nodes": [
+    {
+      "id": "bok47-25",
+      "label": "Kristjana Björnsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok69-28",
+      "label": "Þorbjörg Bergþórsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok7-27",
+      "label": "Bergþór Björnsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok18-37",
+      "label": "Guðný Björnsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok7-28",
+      "label": "Bergþór Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok19-193",
+      "label": "Guðrún Einarsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1764
+    }
+  ],
+  "links": [
+    {
+      "source": "bok69-28",
+      "target": "bok47-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-28",
+      "target": "bok7-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-28",
+      "target": "bok18-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-28",
+      "target": "bok69-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-193",
+      "target": "bok69-28",
+      "type": "parent_of"
+    }
+  ]
+}

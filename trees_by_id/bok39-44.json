@@ -1,0 +1,110 @@
+{
+  "root_id": "bok39-44",
+  "nodes": [
+    {
+      "id": "bok39-44",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok29-105",
+      "label": "Hildur Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok39-40",
+      "label": "Jón Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok21-25",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok16-34",
+      "label": "Guðlaug Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok39-34",
+      "label": "Jón Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok13-147",
+      "label": "Friðfinnur Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok7-144",
+      "label": "Bjarni Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok15-73",
+      "label": "Guðbjörg Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1842
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-44",
+      "target": "bok29-105",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-44",
+      "target": "bok39-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-44",
+      "target": "bok21-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-44",
+      "target": "bok16-34",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-44",
+      "target": "bok39-34",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-44",
+      "target": "bok13-147",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-40",
+      "target": "bok7-144",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-40",
+      "target": "bok15-73",
+      "type": "parent_of"
+    }
+  ]
+}

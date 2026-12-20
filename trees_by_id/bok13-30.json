@@ -1,0 +1,67 @@
+{
+  "root_id": "bok13-30",
+  "nodes": [
+    {
+      "id": "bok13-30",
+      "label": "Finnbogi Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok16-125",
+      "label": "Guðmundur Andrésson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok32-277",
+      "label": "Ingveldur Sigurðardóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok61-86",
+      "label": "Sigurður Guðmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok8-59",
+      "label": "Björg Ingjaldsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1730
+    }
+  ],
+  "links": [
+    {
+      "source": "bok16-125",
+      "target": "bok13-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-277",
+      "target": "bok13-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-125",
+      "target": "bok61-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-277",
+      "target": "bok61-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-59",
+      "target": "bok16-125",
+      "type": "parent_of"
+    }
+  ]
+}

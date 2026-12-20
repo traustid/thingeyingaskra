@@ -1,0 +1,62 @@
+{
+  "root_id": "bok28-22",
+  "nodes": [
+    {
+      "id": "bok28-22",
+      "label": "Helga Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok43-175",
+      "label": "Jósef Jósefsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok44-187",
+      "label": "Konráð Jósefsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok13-229",
+      "label": "Friðrika Kristjana Jósefsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok40-126",
+      "label": "Jón Jósefsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1860
+    }
+  ],
+  "links": [
+    {
+      "source": "bok28-22",
+      "target": "bok43-175",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok28-22",
+      "target": "bok44-187",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-22",
+      "target": "bok13-229",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-22",
+      "target": "bok40-126",
+      "type": "parent_of"
+    }
+  ]
+}

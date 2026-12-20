@@ -1,0 +1,50 @@
+{
+  "root_id": "bok32-156",
+  "nodes": [
+    {
+      "id": "bok32-156",
+      "label": "Ingibjörg Þórðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok17-169",
+      "label": "Guðni Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok33-91",
+      "label": "Jakobína Björg Guðnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok43-197",
+      "label": "Júlíana Björg Guðnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1851
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-156",
+      "target": "bok17-169",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok32-156",
+      "target": "bok33-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-156",
+      "target": "bok43-197",
+      "type": "parent_of"
+    }
+  ]
+}

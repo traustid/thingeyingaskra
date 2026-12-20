@@ -1,0 +1,98 @@
+{
+  "root_id": "bok60-264",
+  "nodes": [
+    {
+      "id": "bok60-264",
+      "label": "Sigurbjörn Stefánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1891
+    },
+    {
+      "id": "bok5-142",
+      "label": "Ásta Sigurbjörnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok44-304",
+      "label": "Kristbjörg Stefánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1887
+    },
+    {
+      "id": "bok32-233",
+      "label": "Ingólfur Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1889
+    },
+    {
+      "id": "bok33-145",
+      "label": "Jakobína Stefánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok44-282",
+      "label": "Kristbjörg Kristjánsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok18-115",
+      "label": "Guðný Jónasdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok48-93",
+      "label": "Kristján Kristjánsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1827
+    }
+  ],
+  "links": [
+    {
+      "source": "bok5-142",
+      "target": "bok60-264",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-142",
+      "target": "bok44-304",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-142",
+      "target": "bok32-233",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-142",
+      "target": "bok33-145",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-282",
+      "target": "bok5-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-115",
+      "target": "bok44-282",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-115",
+      "target": "bok48-93",
+      "type": "parent_of"
+    }
+  ]
+}

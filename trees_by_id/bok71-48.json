@@ -1,0 +1,127 @@
+{
+  "root_id": "bok71-48",
+  "nodes": [
+    {
+      "id": "bok71-48",
+      "label": "Þorsteinn Gunnar Halldórsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok25-47",
+      "label": "Halldór Guðmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok57-97",
+      "label": "Sesselja Pétursdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok55-190",
+      "label": "Pétur Júlíus Halldórsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok17-33",
+      "label": "Guðmundur Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok25-132",
+      "label": "Halldóra Árnadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok56-219",
+      "label": "Rósa Stefánsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok71-166",
+      "label": "Þórunn Guðmundsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok45-215",
+      "label": "Kristín Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok51-124",
+      "label": "Margrét Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1798
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-47",
+      "target": "bok71-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-97",
+      "target": "bok71-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-47",
+      "target": "bok55-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-97",
+      "target": "bok55-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-33",
+      "target": "bok25-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-132",
+      "target": "bok25-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-219",
+      "target": "bok57-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-166",
+      "target": "bok17-33",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-166",
+      "target": "bok45-215",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-166",
+      "target": "bok51-124",
+      "type": "parent_of"
+    }
+  ]
+}

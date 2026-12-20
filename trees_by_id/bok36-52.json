@@ -1,0 +1,74 @@
+{
+  "root_id": "bok36-52",
+  "nodes": [
+    {
+      "id": "bok36-52",
+      "label": "Jóhannes Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok35-146",
+      "label": "Jóhanna Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok34-89",
+      "label": "Jóhann Jóhannesson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok9-30",
+      "label": "Björn Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok38-169",
+      "label": "Jón Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok34-95",
+      "label": "Jóhann Jóhannsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1863
+    }
+  ],
+  "links": [
+    {
+      "source": "bok36-52",
+      "target": "bok35-146",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok36-52",
+      "target": "bok34-89",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-89",
+      "target": "bok9-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-89",
+      "target": "bok38-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-89",
+      "target": "bok34-95",
+      "type": "parent_of"
+    }
+  ]
+}

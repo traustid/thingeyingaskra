@@ -1,0 +1,67 @@
+{
+  "root_id": "bok5-84",
+  "nodes": [
+    {
+      "id": "bok5-84",
+      "label": "Ásmundur Einarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok27-64",
+      "label": "Helga Gottskálksdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok11-90",
+      "label": "Einar Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok69-95",
+      "label": "Þóra Ásmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": null
+    },
+    {
+      "id": "bok50-32",
+      "label": "Magnús Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": null
+    }
+  ],
+  "links": [
+    {
+      "source": "bok5-84",
+      "target": "bok27-64",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-90",
+      "target": "bok5-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-95",
+      "target": "bok5-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-90",
+      "target": "bok50-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-95",
+      "target": "bok50-32",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok50-146",
+  "nodes": [
+    {
+      "id": "bok50-146",
+      "label": "Málfríður Arngrímsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1762
+    },
+    {
+      "id": "bok53-95",
+      "label": "Oddur Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok34-135",
+      "label": "Jóhann Oddsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1798
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-146",
+      "target": "bok53-95",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok50-146",
+      "target": "bok34-135",
+      "type": "parent_of"
+    }
+  ]
+}

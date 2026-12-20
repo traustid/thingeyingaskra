@@ -1,0 +1,86 @@
+{
+  "root_id": "bok32-100",
+  "nodes": [
+    {
+      "id": "bok32-100",
+      "label": "Ingibjörg Magnúsdóttir.",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok50-87",
+      "label": "Magnús Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok9-73",
+      "label": "Björn Magnússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok57-155",
+      "label": "Sigfús Magnússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok29-108",
+      "label": "Hildur Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok39-43",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok70-50",
+      "label": "Þorgerður Runólfsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1776
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-87",
+      "target": "bok32-100",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-87",
+      "target": "bok9-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-87",
+      "target": "bok57-155",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-87",
+      "target": "bok29-108",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-43",
+      "target": "bok50-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-50",
+      "target": "bok50-87",
+      "type": "parent_of"
+    }
+  ]
+}

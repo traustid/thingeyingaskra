@@ -1,0 +1,62 @@
+{
+  "root_id": "bok22-131",
+  "nodes": [
+    {
+      "id": "bok22-131",
+      "label": "Guðrún Oddsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok6-69",
+      "label": "Baldvin Sigurðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok31-40",
+      "label": "Indriði Baldvinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok6-27",
+      "label": "Baldvin Baldvinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok6-18",
+      "label": "Baldur Grani Baldvinsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1898
+    }
+  ],
+  "links": [
+    {
+      "source": "bok22-131",
+      "target": "bok6-69",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok22-131",
+      "target": "bok31-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-131",
+      "target": "bok6-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-27",
+      "target": "bok6-18",
+      "type": "parent_of"
+    }
+  ]
+}

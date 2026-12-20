@@ -1,0 +1,38 @@
+{
+  "root_id": "bok63-254",
+  "nodes": [
+    {
+      "id": "bok63-254",
+      "label": "Sigurlaug Kristjánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok72-19",
+      "label": "Þuríður Bjarnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok2-68",
+      "label": "Anna Ingibjörg Kristjánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1854
+    }
+  ],
+  "links": [
+    {
+      "source": "bok72-19",
+      "target": "bok63-254",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-19",
+      "target": "bok2-68",
+      "type": "parent_of"
+    }
+  ]
+}

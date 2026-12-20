@@ -1,0 +1,50 @@
+{
+  "root_id": "bok1-78",
+  "nodes": [
+    {
+      "id": "bok1-78",
+      "label": "Aðalbjörg Jósefsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok43-128",
+      "label": "Jórunn Eiríksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok11-148",
+      "label": "Eiríkur Halldórsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok28-18",
+      "label": "Helga Magnúsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1760
+    }
+  ],
+  "links": [
+    {
+      "source": "bok43-128",
+      "target": "bok1-78",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-148",
+      "target": "bok43-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-18",
+      "target": "bok43-128",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "root_id": "bok33-20",
+  "nodes": [
+    {
+      "id": "bok33-20",
+      "label": "Jakob Guðjónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok15-216",
+      "label": "Guðjón Eiríksson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok35-152",
+      "label": "Jóhanna Soffía Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok38-9",
+      "label": "Jón Guðjónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok33-84",
+      "label": "Guðr. Jakobína Guðjónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok20-143",
+      "label": "Guðrún Jakóbína Guðjónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok18-213",
+      "label": "Guðný Soffía Guðjónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1864
+    }
+  ],
+  "links": [
+    {
+      "source": "bok15-216",
+      "target": "bok33-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-152",
+      "target": "bok33-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-216",
+      "target": "bok38-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-216",
+      "target": "bok33-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-216",
+      "target": "bok20-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-216",
+      "target": "bok18-213",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-152",
+      "target": "bok38-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-152",
+      "target": "bok33-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-152",
+      "target": "bok20-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-152",
+      "target": "bok18-213",
+      "type": "parent_of"
+    }
+  ]
+}

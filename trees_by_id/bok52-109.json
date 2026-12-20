@@ -1,0 +1,74 @@
+{
+  "root_id": "bok52-109",
+  "nodes": [
+    {
+      "id": "bok52-109",
+      "label": "María Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok36-78",
+      "label": "Jóhannes Ísleifsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok64-118",
+      "label": "Skarphéðinn Jóhannesson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok24-156",
+      "label": "Gunnlaugur Jóhannesson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok38-184",
+      "label": "Jón Jóhannesson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok22-27",
+      "label": "Sigurveig Guðrún Jóhannesdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1877
+    }
+  ],
+  "links": [
+    {
+      "source": "bok52-109",
+      "target": "bok36-78",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok52-109",
+      "target": "bok64-118",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-109",
+      "target": "bok24-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-109",
+      "target": "bok38-184",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-109",
+      "target": "bok22-27",
+      "type": "parent_of"
+    }
+  ]
+}

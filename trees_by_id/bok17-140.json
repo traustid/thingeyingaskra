@@ -1,0 +1,185 @@
+{
+  "root_id": "bok17-140",
+  "nodes": [
+    {
+      "id": "bok17-140",
+      "label": "Guðmundur Tryggvason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1880
+    },
+    {
+      "id": "bok52-102",
+      "label": "María Kristjánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok54-176",
+      "label": "Ólöf Tryggvadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1885
+    },
+    {
+      "id": "bok63-149",
+      "label": "Sigurjón Tryggvason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1888
+    },
+    {
+      "id": "bok28-212",
+      "label": "Helgi Tryggvason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1891
+    },
+    {
+      "id": "bok64-19",
+      "label": "Siguróli Tryggvason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1892
+    },
+    {
+      "id": "bok54-177",
+      "label": "Ólöf Tryggvadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok46-178",
+      "label": "Kristján Eiríksson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok54-185",
+      "label": "Ólöf Þorsteinsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok71-133",
+      "label": "Þorsteinn Þorsteinsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok15-189",
+      "label": "Guðfinna Sigfúsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok18-232",
+      "label": "Guðný Þorsteinsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok15-202",
+      "label": "Guðfinna Þorsteinsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok52-137",
+      "label": "María Þorsteinsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1831
+    }
+  ],
+  "links": [
+    {
+      "source": "bok52-102",
+      "target": "bok17-140",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-102",
+      "target": "bok54-176",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-102",
+      "target": "bok63-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-102",
+      "target": "bok28-212",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-102",
+      "target": "bok64-19",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-102",
+      "target": "bok54-177",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-178",
+      "target": "bok52-102",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-185",
+      "target": "bok52-102",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-133",
+      "target": "bok54-185",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-189",
+      "target": "bok54-185",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-133",
+      "target": "bok18-232",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-133",
+      "target": "bok15-202",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-133",
+      "target": "bok52-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-189",
+      "target": "bok18-232",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-189",
+      "target": "bok15-202",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-189",
+      "target": "bok52-137",
+      "type": "parent_of"
+    }
+  ]
+}

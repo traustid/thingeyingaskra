@@ -1,0 +1,62 @@
+{
+  "root_id": "bok51-102",
+  "nodes": [
+    {
+      "id": "bok51-102",
+      "label": "Margrét Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok13-106",
+      "label": "Friðbjörn Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok37-197",
+      "label": "Jón Frímann Friðbjörnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok57-180",
+      "label": "Sigmar Friðbjörnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok68-171",
+      "label": "Vilborg Friðbjörnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1881
+    }
+  ],
+  "links": [
+    {
+      "source": "bok51-102",
+      "target": "bok13-106",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok51-102",
+      "target": "bok37-197",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-102",
+      "target": "bok57-180",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-102",
+      "target": "bok68-171",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok70-82",
+  "nodes": [
+    {
+      "id": "bok70-82",
+      "label": "Þorkatla Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok5-116",
+      "label": "Ásmundur Sigurðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok39-123",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1779
+    },
+    {
+      "id": "bok39-70",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok60-11",
+      "label": "Sigtryggur Ásmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1862
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-82",
+      "target": "bok5-116",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-123",
+      "target": "bok70-82",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-123",
+      "target": "bok39-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-82",
+      "target": "bok60-11",
+      "type": "parent_of"
+    }
+  ]
+}

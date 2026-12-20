@@ -1,0 +1,50 @@
+{
+  "root_id": "bok47-220",
+  "nodes": [
+    {
+      "id": "bok47-220",
+      "label": "Kristrún Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok45-47",
+      "label": "Kristín Bjarnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok7-106",
+      "label": "Bjarni Davíðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok11-139",
+      "label": "Eiríkur Davíðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1848
+    }
+  ],
+  "links": [
+    {
+      "source": "bok47-220",
+      "target": "bok45-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-47",
+      "target": "bok7-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-47",
+      "target": "bok11-139",
+      "type": "parent_of"
+    }
+  ]
+}

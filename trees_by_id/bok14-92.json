@@ -1,0 +1,38 @@
+{
+  "root_id": "bok14-92",
+  "nodes": [
+    {
+      "id": "bok14-92",
+      "label": "Gísli Gíslason Wium",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok14-78",
+      "label": "Gísli Evertsson Wium",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok20-15",
+      "label": "Guðrún Gísladóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1825
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-78",
+      "target": "bok14-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-78",
+      "target": "bok20-15",
+      "type": "parent_of"
+    }
+  ]
+}

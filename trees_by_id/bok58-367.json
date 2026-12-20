@@ -1,0 +1,67 @@
+{
+  "root_id": "bok58-367",
+  "nodes": [
+    {
+      "id": "bok58-367",
+      "label": "Sigríður Jósefsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1881
+    },
+    {
+      "id": "bok4-175",
+      "label": "Árni Steindór Bjarnason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1884
+    },
+    {
+      "id": "bok43-180",
+      "label": "Jósef Kristjánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok6-11",
+      "label": "Baldína Hallgrímsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok22-80",
+      "label": "Guðrún Jósefsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1884
+    }
+  ],
+  "links": [
+    {
+      "source": "bok58-367",
+      "target": "bok4-175",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok43-180",
+      "target": "bok58-367",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-11",
+      "target": "bok58-367",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok43-180",
+      "target": "bok22-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-11",
+      "target": "bok22-80",
+      "type": "parent_of"
+    }
+  ]
+}

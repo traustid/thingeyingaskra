@@ -1,0 +1,98 @@
+{
+  "root_id": "bok30-14",
+  "nodes": [
+    {
+      "id": "bok30-14",
+      "label": "Hólmfríður Aradóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok4-147",
+      "label": "Árni Markússon",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok3-71",
+      "label": "Ari Árnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok37-26",
+      "label": "Jón Árnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok30-13",
+      "label": "Hólmfríður Aradóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok61-7",
+      "label": "Sigurður Arason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok71-8",
+      "label": "Þorsteinn Arason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok43-155",
+      "label": "Jósef Arason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1831
+    }
+  ],
+  "links": [
+    {
+      "source": "bok30-14",
+      "target": "bok4-147",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok30-14",
+      "target": "bok3-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-14",
+      "target": "bok37-26",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-71",
+      "target": "bok30-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-71",
+      "target": "bok61-7",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-71",
+      "target": "bok71-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-71",
+      "target": "bok43-155",
+      "type": "parent_of"
+    }
+  ]
+}

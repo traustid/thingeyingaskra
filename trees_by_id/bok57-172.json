@@ -1,0 +1,38 @@
+{
+  "root_id": "bok57-172",
+  "nodes": [
+    {
+      "id": "bok57-172",
+      "label": "Sigfús Björn Halldórsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok25-59",
+      "label": "Halldór Halldórsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok60-209",
+      "label": "Sigurbjörg Þorláksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1820
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-59",
+      "target": "bok57-172",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-209",
+      "target": "bok57-172",
+      "type": "parent_of"
+    }
+  ]
+}

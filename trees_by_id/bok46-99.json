@@ -1,0 +1,91 @@
+{
+  "root_id": "bok46-99",
+  "nodes": [
+    {
+      "id": "bok46-99",
+      "label": "Kristinn Hallgrímsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1889
+    },
+    {
+      "id": "bok26-62",
+      "label": "Hallgrímur Björnsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok65-177",
+      "label": "Stefanía Kristveig Jónatansdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok2-15",
+      "label": "Anna Baldvinía Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1885
+    },
+    {
+      "id": "bok23-138",
+      "label": "Guðrún Stefánsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok65-61",
+      "label": "Stefán Hallsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok10-155",
+      "label": "Egill Stefánsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1828
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-62",
+      "target": "bok46-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-177",
+      "target": "bok46-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-62",
+      "target": "bok2-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-177",
+      "target": "bok2-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-138",
+      "target": "bok65-177",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-61",
+      "target": "bok23-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-61",
+      "target": "bok10-155",
+      "type": "parent_of"
+    }
+  ]
+}

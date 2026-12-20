@@ -1,0 +1,50 @@
+{
+  "root_id": "bok34-87",
+  "nodes": [
+    {
+      "id": "bok34-87",
+      "label": "Jóhann Jóakimsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok26-167",
+      "label": "Hanna Gísladóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok12-159",
+      "label": "Elísabet Jóhannesdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1891
+    },
+    {
+      "id": "bok65-195",
+      "label": "Steindór Jóhannsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1892
+    }
+  ],
+  "links": [
+    {
+      "source": "bok34-87",
+      "target": "bok26-167",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok34-87",
+      "target": "bok12-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-87",
+      "target": "bok65-195",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok38-94",
+  "nodes": [
+    {
+      "id": "bok38-94",
+      "label": "Jón Halldórsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok27-126-20",
+      "label": "Helga Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok55-102",
+      "label": "Páll Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok43-80",
+      "label": "Jónína Guðný Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-94",
+      "target": "bok27-126-20",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok38-94",
+      "target": "bok55-102",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-94",
+      "target": "bok43-80",
+      "type": "parent_of"
+    }
+  ]
+}

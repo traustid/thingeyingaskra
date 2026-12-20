@@ -1,0 +1,190 @@
+{
+  "root_id": "bok60-11",
+  "nodes": [
+    {
+      "id": "bok60-11",
+      "label": "Sigtryggur Ásmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok5-116",
+      "label": "Ásmundur Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok70-82",
+      "label": "Þorkatla Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok61-67",
+      "label": "Sigurður Erlendsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok69-25",
+      "label": "Þorbjörg Ásmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok39-123",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1779
+    },
+    {
+      "id": "bok12-214",
+      "label": "Erlendur Jónsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok59-171",
+      "label": "Sigríður Sveinsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok5-113",
+      "label": "Ásmundur Pálsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok51-20",
+      "label": "Margrét Benediktsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok15-143",
+      "label": "Guðfinna Erlendsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok44-91",
+      "label": "Katrín Ásmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok14-34",
+      "label": "Geirlaug Ásmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok2-13",
+      "label": "Anna Ásmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1809
+    }
+  ],
+  "links": [
+    {
+      "source": "bok5-116",
+      "target": "bok60-11",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-82",
+      "target": "bok60-11",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-67",
+      "target": "bok5-116",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-25",
+      "target": "bok5-116",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-123",
+      "target": "bok70-82",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-214",
+      "target": "bok61-67",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-171",
+      "target": "bok61-67",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-113",
+      "target": "bok69-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-20",
+      "target": "bok69-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-214",
+      "target": "bok15-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-171",
+      "target": "bok15-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-113",
+      "target": "bok44-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-113",
+      "target": "bok14-34",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-113",
+      "target": "bok2-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-20",
+      "target": "bok44-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-20",
+      "target": "bok14-34",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-20",
+      "target": "bok2-13",
+      "type": "parent_of"
+    }
+  ]
+}

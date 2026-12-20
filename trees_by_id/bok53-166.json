@@ -1,0 +1,86 @@
+{
+  "root_id": "bok53-166",
+  "nodes": [
+    {
+      "id": "bok53-166",
+      "label": "Ólafur Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok56-27",
+      "label": "Ragnhildur Björnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok16-31",
+      "label": "Guðlaug Jóhannesdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok1-207",
+      "label": "Aldís Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok53-200",
+      "label": "Ólafur Ólafsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok9-82",
+      "label": "Björn Ólafsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok9-81",
+      "label": "Björn Ólafsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1823
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-166",
+      "target": "bok56-27",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok53-166",
+      "target": "bok16-31",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok1-207",
+      "target": "bok53-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-166",
+      "target": "bok53-200",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-166",
+      "target": "bok9-82",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-200",
+      "target": "bok9-81",
+      "type": "parent_of"
+    }
+  ]
+}

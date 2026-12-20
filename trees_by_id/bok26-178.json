@@ -1,0 +1,74 @@
+{
+  "root_id": "bok26-178",
+  "nodes": [
+    {
+      "id": "bok26-178",
+      "label": "Hannes Hannesson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok27-48",
+      "label": "Helga Einarsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok46-228",
+      "label": "Kristján Hannesson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok36-71",
+      "label": "Jóhannes Hannesson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok20-8",
+      "label": "Guðrún Hannesdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok44-244",
+      "label": "Kristbjörg Jónatansdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1888
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-178",
+      "target": "bok27-48",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok26-178",
+      "target": "bok46-228",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-178",
+      "target": "bok36-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-178",
+      "target": "bok20-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-8",
+      "target": "bok44-244",
+      "type": "parent_of"
+    }
+  ]
+}

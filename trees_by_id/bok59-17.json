@@ -1,0 +1,38 @@
+{
+  "root_id": "bok59-17",
+  "nodes": [
+    {
+      "id": "bok59-17",
+      "label": "Sigríður Kristjánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok53-171",
+      "label": "Ólafur Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok33-57",
+      "label": "Jakob Ólafsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1865
+    }
+  ],
+  "links": [
+    {
+      "source": "bok59-17",
+      "target": "bok53-171",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok59-17",
+      "target": "bok33-57",
+      "type": "parent_of"
+    }
+  ]
+}

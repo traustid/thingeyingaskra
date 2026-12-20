@@ -1,0 +1,55 @@
+{
+  "root_id": "bok54-182",
+  "nodes": [
+    {
+      "id": "bok54-182",
+      "label": "Ólöf Þorláksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok70-130",
+      "label": "Þorlákur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1741
+    },
+    {
+      "id": "bok57-91",
+      "label": "Sesselja Oddsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok46-75",
+      "label": "Kristín Þorláksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1789
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-130",
+      "target": "bok54-182",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-91",
+      "target": "bok54-182",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-130",
+      "target": "bok46-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-91",
+      "target": "bok46-75",
+      "type": "parent_of"
+    }
+  ]
+}

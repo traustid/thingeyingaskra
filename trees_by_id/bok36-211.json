@@ -1,0 +1,55 @@
+{
+  "root_id": "bok36-211",
+  "nodes": [
+    {
+      "id": "bok36-211",
+      "label": "Jóhannes Þórðarson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok70-217",
+      "label": "Þórður Þorgrímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok21-54",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok28-90",
+      "label": "Helga Jóhanna Þórðardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1846
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-217",
+      "target": "bok36-211",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-54",
+      "target": "bok36-211",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-217",
+      "target": "bok28-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-54",
+      "target": "bok28-90",
+      "type": "parent_of"
+    }
+  ]
+}

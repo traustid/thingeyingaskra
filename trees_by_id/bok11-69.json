@@ -1,0 +1,183 @@
+{
+  "root_id": "bok11-69",
+  "nodes": [
+    {
+      "id": "bok11-69",
+      "label": "Einar Ingjaldsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok32-205",
+      "label": "Ingjaldur Jónasson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok51-97",
+      "label": "Margrét Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok11-71",
+      "label": "Einar Ingjaldsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok58-189",
+      "label": "Sigríður Ingjaldsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok37-191",
+      "label": "Jón Finnbogason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok59-89",
+      "label": "Sigríður Sigfúsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok57-145",
+      "label": "Sigfús Jónsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok56-60",
+      "label": "Randíður Einarsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1762
+    },
+    {
+      "id": "bok41-152",
+      "label": "Jón Sigfússon",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok57-246",
+      "label": "Signý Sigfúsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok14-131",
+      "label": "Gísli Sigfússon",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok42-192",
+      "label": "Jónas Sigfússon",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1800
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-205",
+      "target": "bok11-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-97",
+      "target": "bok11-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-205",
+      "target": "bok11-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-97",
+      "target": "bok11-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-189",
+      "target": "bok32-205",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-191",
+      "target": "bok51-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-89",
+      "target": "bok51-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-145",
+      "target": "bok59-89",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-60",
+      "target": "bok59-89",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-145",
+      "target": "bok41-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-145",
+      "target": "bok57-246",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-145",
+      "target": "bok14-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-145",
+      "target": "bok42-192",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-60",
+      "target": "bok41-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-60",
+      "target": "bok57-246",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-60",
+      "target": "bok14-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-60",
+      "target": "bok42-192",
+      "type": "parent_of"
+    }
+  ]
+}

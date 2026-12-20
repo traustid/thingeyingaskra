@@ -1,0 +1,38 @@
+{
+  "root_id": "bok56-94",
+  "nodes": [
+    {
+      "id": "bok56-94",
+      "label": "Rannveig Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1737
+    },
+    {
+      "id": "bok38-199",
+      "label": "Jón Jónasson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1885
+    },
+    {
+      "id": "bok28-167",
+      "label": "Helgi Jónasson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1887
+    }
+  ],
+  "links": [
+    {
+      "source": "bok56-94",
+      "target": "bok38-199",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-94",
+      "target": "bok28-167",
+      "type": "parent_of"
+    }
+  ]
+}

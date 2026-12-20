@@ -1,0 +1,62 @@
+{
+  "root_id": "bok9-83",
+  "nodes": [
+    {
+      "id": "bok9-83",
+      "label": "Björn Pálsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok30-209",
+      "label": "Hróðný Einarsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok41-118",
+      "label": "Jón Pálsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok28-37",
+      "label": "Helga Pálsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok11-106",
+      "label": "Einar Pálsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1868
+    }
+  ],
+  "links": [
+    {
+      "source": "bok30-209",
+      "target": "bok9-83",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-209",
+      "target": "bok41-118",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-209",
+      "target": "bok28-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-209",
+      "target": "bok11-106",
+      "type": "parent_of"
+    }
+  ]
+}

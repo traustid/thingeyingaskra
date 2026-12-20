@@ -1,0 +1,50 @@
+{
+  "root_id": "bok16-140",
+  "nodes": [
+    {
+      "id": "bok16-140",
+      "label": "Guðmundur Björnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok20-122",
+      "label": "Guðrún Helgadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok26-229",
+      "label": "Haraldur Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1892
+    },
+    {
+      "id": "bok28-142",
+      "label": "Helgi Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1894
+    }
+  ],
+  "links": [
+    {
+      "source": "bok16-140",
+      "target": "bok20-122",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok16-140",
+      "target": "bok26-229",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-140",
+      "target": "bok28-142",
+      "type": "parent_of"
+    }
+  ]
+}

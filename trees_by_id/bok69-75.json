@@ -1,0 +1,38 @@
+{
+  "root_id": "bok69-75",
+  "nodes": [
+    {
+      "id": "bok69-75",
+      "label": "Þorbjörg Sigurgeirsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1890
+    },
+    {
+      "id": "bok63-26",
+      "label": "Sigurgeir Indriðason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok5-173",
+      "label": "Auður Sigurgeirsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1887
+    }
+  ],
+  "links": [
+    {
+      "source": "bok63-26",
+      "target": "bok69-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-26",
+      "target": "bok5-173",
+      "type": "parent_of"
+    }
+  ]
+}

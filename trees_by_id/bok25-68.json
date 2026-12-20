@@ -1,0 +1,55 @@
+{
+  "root_id": "bok25-68",
+  "nodes": [
+    {
+      "id": "bok25-68",
+      "label": "Halldór Jóhannes Guðjohnsen",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok70-204",
+      "label": "Þórður Pétursson Guðjohnsen.",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok50-144",
+      "label": "Maja Sveinbjörnsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok25-241",
+      "label": "Halldóra Margrét Guðjohnsen",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1896
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-204",
+      "target": "bok25-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-144",
+      "target": "bok25-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-204",
+      "target": "bok25-241",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-144",
+      "target": "bok25-241",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok18-98",
+  "nodes": [
+    {
+      "id": "bok18-98",
+      "label": "Guðný Hannesdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok43-156",
+      "label": "Jósef Benediktsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok26-118",
+      "label": "Hallgrímur Jósefsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1851
+    }
+  ],
+  "links": [
+    {
+      "source": "bok18-98",
+      "target": "bok43-156",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok18-98",
+      "target": "bok26-118",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok72-115",
+  "nodes": [
+    {
+      "id": "bok72-115",
+      "label": "Þuríður Þorláksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok70-151",
+      "label": "Þorlákur Sveinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1751
+    },
+    {
+      "id": "bok30-117",
+      "label": "Hólmfríður Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1759
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-151",
+      "target": "bok72-115",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-117",
+      "target": "bok72-115",
+      "type": "parent_of"
+    }
+  ]
+}

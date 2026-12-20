@@ -1,0 +1,38 @@
+{
+  "root_id": "bok43-143",
+  "nodes": [
+    {
+      "id": "bok43-143",
+      "label": "Jórunn Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok50-13",
+      "label": "Magnús Árnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok26-52",
+      "label": "Hallgrímur Árnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1812
+    }
+  ],
+  "links": [
+    {
+      "source": "bok43-143",
+      "target": "bok50-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok43-143",
+      "target": "bok26-52",
+      "type": "parent_of"
+    }
+  ]
+}

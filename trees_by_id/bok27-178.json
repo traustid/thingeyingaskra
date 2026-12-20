@@ -1,0 +1,38 @@
+{
+  "root_id": "bok27-178",
+  "nodes": [
+    {
+      "id": "bok27-178",
+      "label": "Helga Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok4-138",
+      "label": "Árni Kristjánsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok19-259",
+      "label": "Guðrún Ragnheiður Árnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    }
+  ],
+  "links": [
+    {
+      "source": "bok27-178",
+      "target": "bok4-138",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok27-178",
+      "target": "bok19-259",
+      "type": "parent_of"
+    }
+  ]
+}

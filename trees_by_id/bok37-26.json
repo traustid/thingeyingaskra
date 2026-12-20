@@ -1,0 +1,55 @@
+{
+  "root_id": "bok37-26",
+  "nodes": [
+    {
+      "id": "bok37-26",
+      "label": "Jón Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok4-147",
+      "label": "Árni Markússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok30-14",
+      "label": "Hólmfríður Aradóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok3-71",
+      "label": "Ari Árnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1790
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-147",
+      "target": "bok37-26",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-14",
+      "target": "bok37-26",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-147",
+      "target": "bok3-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-14",
+      "target": "bok3-71",
+      "type": "parent_of"
+    }
+  ]
+}

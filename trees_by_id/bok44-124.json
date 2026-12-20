@@ -1,0 +1,74 @@
+{
+  "root_id": "bok44-124",
+  "nodes": [
+    {
+      "id": "bok44-124",
+      "label": "Katrín Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok38-30",
+      "label": "Jón Guðmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok62-51",
+      "label": "Sigurður Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok52-180",
+      "label": "Marteinn Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1891
+    },
+    {
+      "id": "bok44-125",
+      "label": "Jónína Katrín Sigurðardóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok70-18",
+      "label": "Þorgeir Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1897
+    }
+  ],
+  "links": [
+    {
+      "source": "bok44-124",
+      "target": "bok38-30",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok44-124",
+      "target": "bok62-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-51",
+      "target": "bok52-180",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-51",
+      "target": "bok44-125",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-51",
+      "target": "bok70-18",
+      "type": "parent_of"
+    }
+  ]
+}

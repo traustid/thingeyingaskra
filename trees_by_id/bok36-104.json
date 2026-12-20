@@ -1,0 +1,74 @@
+{
+  "root_id": "bok36-104",
+  "nodes": [
+    {
+      "id": "bok36-104",
+      "label": "Jóhannes Jóhannesson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok34-157",
+      "label": "Jóhann Stefánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok31-77",
+      "label": "Inga Jóhannesdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok65-103",
+      "label": "Stefán Magnússon",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok56-214",
+      "label": "Rósa Sigurðardóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok69-26",
+      "label": "Þorbjörg Benediktsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1771
+    }
+  ],
+  "links": [
+    {
+      "source": "bok34-157",
+      "target": "bok36-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-157",
+      "target": "bok31-77",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-103",
+      "target": "bok34-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-214",
+      "target": "bok34-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-26",
+      "target": "bok65-103",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok54-77",
+  "nodes": [
+    {
+      "id": "bok54-77",
+      "label": "Ólöf Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok13-45",
+      "label": "Finnur Þorsteinsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok18-59",
+      "label": "Guðný Finnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1861
+    }
+  ],
+  "links": [
+    {
+      "source": "bok54-77",
+      "target": "bok13-45",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok54-77",
+      "target": "bok18-59",
+      "type": "parent_of"
+    }
+  ]
+}

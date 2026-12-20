@@ -1,0 +1,86 @@
+{
+  "root_id": "bok36-152",
+  "nodes": [
+    {
+      "id": "bok36-152",
+      "label": "Jóhannes Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok46-193",
+      "label": "Kristján Grímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok35-125",
+      "label": "Jóhanna Oddsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok14-171",
+      "label": "Grímur Guðbrandsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1745
+    },
+    {
+      "id": "bok56-31",
+      "label": "Ragnhildur Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok53-66",
+      "label": "Oddi Markússon",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1754
+    },
+    {
+      "id": "bok71-208",
+      "label": "Þórunn Þorláksdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1759
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-193",
+      "target": "bok36-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-125",
+      "target": "bok36-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-171",
+      "target": "bok46-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-31",
+      "target": "bok46-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-66",
+      "target": "bok35-125",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-208",
+      "target": "bok35-125",
+      "type": "parent_of"
+    }
+  ]
+}

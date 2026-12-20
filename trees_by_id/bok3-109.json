@@ -1,0 +1,50 @@
+{
+  "root_id": "bok3-109",
+  "nodes": [
+    {
+      "id": "bok3-109",
+      "label": "Arndís Pálsdóttir Vídalín",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok12-122",
+      "label": "Elínborg Friðriksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok55-123",
+      "label": "Páll Vídalín Pálsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok46-69",
+      "label": "Kristín Pálsdóttir Vídalín Jacobson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1864
+    }
+  ],
+  "links": [
+    {
+      "source": "bok12-122",
+      "target": "bok3-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-122",
+      "target": "bok55-123",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-122",
+      "target": "bok46-69",
+      "type": "parent_of"
+    }
+  ]
+}

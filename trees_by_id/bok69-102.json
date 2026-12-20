@@ -1,0 +1,98 @@
+{
+  "root_id": "bok69-102",
+  "nodes": [
+    {
+      "id": "bok69-102",
+      "label": "Þóra Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok36-34",
+      "label": "Jóhannes Einarsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok21-126",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok19-188",
+      "label": "Guðrún Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok37-152",
+      "label": "Jón Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok8-169",
+      "label": "Björn Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok11-30",
+      "label": "Einar Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok23-92",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1766
+    }
+  ],
+  "links": [
+    {
+      "source": "bok69-102",
+      "target": "bok36-34",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok21-126",
+      "target": "bok69-102",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-126",
+      "target": "bok19-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-126",
+      "target": "bok37-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-126",
+      "target": "bok8-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-126",
+      "target": "bok11-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-92",
+      "target": "bok21-126",
+      "type": "parent_of"
+    }
+  ]
+}

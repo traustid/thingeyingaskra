@@ -1,0 +1,62 @@
+{
+  "root_id": "bok26-180",
+  "nodes": [
+    {
+      "id": "bok26-180",
+      "label": "Hannes Jóhannesson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok36-165",
+      "label": "Jóhannes Oddsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok7-128",
+      "label": "Bjarni Jóhannesson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok53-66",
+      "label": "Oddi Markússon",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1754
+    },
+    {
+      "id": "bok71-208",
+      "label": "Þórunn Þorláksdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1759
+    }
+  ],
+  "links": [
+    {
+      "source": "bok36-165",
+      "target": "bok26-180",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-165",
+      "target": "bok7-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-66",
+      "target": "bok36-165",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-208",
+      "target": "bok36-165",
+      "type": "parent_of"
+    }
+  ]
+}

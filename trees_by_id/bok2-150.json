@@ -1,0 +1,74 @@
+{
+  "root_id": "bok2-150",
+  "nodes": [
+    {
+      "id": "bok2-150",
+      "label": "Anna Margrét Indriðadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok42-18",
+      "label": "Jóna Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok38-143",
+      "label": "Jón Indriðason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok60-126",
+      "label": "Sigurbjörg Indriðadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok32-223",
+      "label": "Ingólfur Indriðason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok31-26",
+      "label": "Indíana Margrét Indriðadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1878
+    }
+  ],
+  "links": [
+    {
+      "source": "bok42-18",
+      "target": "bok2-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-18",
+      "target": "bok38-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-18",
+      "target": "bok60-126",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-18",
+      "target": "bok32-223",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-18",
+      "target": "bok31-26",
+      "type": "parent_of"
+    }
+  ]
+}

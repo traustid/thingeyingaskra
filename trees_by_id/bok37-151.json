@@ -1,0 +1,127 @@
+{
+  "root_id": "bok37-151",
+  "nodes": [
+    {
+      "id": "bok37-151",
+      "label": "Jón Einarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok5-151",
+      "label": "Ástríður Pétursdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok11-92",
+      "label": "Einar Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok54-178",
+      "label": "Ólöf Vigfúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok25-149",
+      "label": "Halldóra Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok13-68",
+      "label": "Friðbjörg Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok11-27",
+      "label": "Einar Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok47-30",
+      "label": "Kristjana Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok19-183",
+      "label": "Guðrún Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok37-153",
+      "label": "Jón Einarsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1731
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-151",
+      "target": "bok5-151",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-92",
+      "target": "bok37-151",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-178",
+      "target": "bok37-151",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-92",
+      "target": "bok25-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-92",
+      "target": "bok13-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-92",
+      "target": "bok11-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-92",
+      "target": "bok47-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-92",
+      "target": "bok19-183",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-178",
+      "target": "bok25-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-153",
+      "target": "bok11-92",
+      "type": "parent_of"
+    }
+  ]
+}

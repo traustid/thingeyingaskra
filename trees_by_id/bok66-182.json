@@ -1,0 +1,38 @@
+{
+  "root_id": "bok66-182",
+  "nodes": [
+    {
+      "id": "bok66-182",
+      "label": "Sveinungi Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1755
+    },
+    {
+      "id": "bok45-49",
+      "label": "Kristín Bjarnadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok17-126",
+      "label": "Guðmundur Sveinungason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1806
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-182",
+      "target": "bok45-49",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok66-182",
+      "target": "bok17-126",
+      "type": "parent_of"
+    }
+  ]
+}

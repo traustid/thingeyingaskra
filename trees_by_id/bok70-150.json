@@ -1,0 +1,74 @@
+{
+  "root_id": "bok70-150",
+  "nodes": [
+    {
+      "id": "bok70-150",
+      "label": "Þorlákur Stefánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok53-59",
+      "label": "Nýbjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok59-219",
+      "label": "Sigríður Þorláksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok41-338",
+      "label": "Jón Þorláksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1884
+    },
+    {
+      "id": "bok10-156",
+      "label": "Egill Þorláksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1886
+    },
+    {
+      "id": "bok53-61",
+      "label": "Nýbjörg Þorláksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1893
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-150",
+      "target": "bok53-59",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok59-219",
+      "target": "bok70-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-150",
+      "target": "bok41-338",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-150",
+      "target": "bok10-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-150",
+      "target": "bok53-61",
+      "type": "parent_of"
+    }
+  ]
+}

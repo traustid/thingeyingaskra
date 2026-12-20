@@ -1,0 +1,122 @@
+{
+  "root_id": "bok69-237",
+  "nodes": [
+    {
+      "id": "bok69-237",
+      "label": "Þórdís Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok37-133",
+      "label": "Jón Davíðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok68-127",
+      "label": "Vigdís Sigfúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok2-91",
+      "label": "Anna Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok15-161",
+      "label": "Guðfinna Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok68-120",
+      "label": "Vigdís Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok57-170",
+      "label": "Sigfús Þorláksson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok3-24",
+      "label": "Anna Sigmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok57-201",
+      "label": "Sigmundur Jónsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1730
+    },
+    {
+      "id": "bok41-161",
+      "label": "Jón Sigmundsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1765
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-133",
+      "target": "bok69-237",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-127",
+      "target": "bok69-237",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-133",
+      "target": "bok2-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-133",
+      "target": "bok15-161",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-133",
+      "target": "bok68-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-170",
+      "target": "bok68-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-24",
+      "target": "bok68-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-201",
+      "target": "bok3-24",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-201",
+      "target": "bok41-161",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok65-49",
+  "nodes": [
+    {
+      "id": "bok65-49",
+      "label": "Stefán Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok22-22",
+      "label": "Guðrún Jóhannesdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok36-208",
+      "label": "Jóhannes Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok46-205",
+      "label": "Kristján Guðmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok36-204",
+      "label": "Jóhannes Sveinsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1758
+    }
+  ],
+  "links": [
+    {
+      "source": "bok22-22",
+      "target": "bok65-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-22",
+      "target": "bok36-208",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-22",
+      "target": "bok46-205",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-204",
+      "target": "bok22-22",
+      "type": "parent_of"
+    }
+  ]
+}

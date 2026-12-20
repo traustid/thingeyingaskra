@@ -1,0 +1,74 @@
+{
+  "root_id": "bok11-111",
+  "nodes": [
+    {
+      "id": "bok11-111",
+      "label": "Einar Sigurðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok45-171",
+      "label": "Kristín Jónasdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok60-182",
+      "label": "Sigurbjörg Sigurðardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok56-212",
+      "label": "Rósa Sigurðardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok42-144",
+      "label": "Jónas Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok23-156",
+      "label": "Guðrún Sveinsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1779
+    }
+  ],
+  "links": [
+    {
+      "source": "bok45-171",
+      "target": "bok11-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-171",
+      "target": "bok60-182",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-171",
+      "target": "bok56-212",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-144",
+      "target": "bok45-171",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-156",
+      "target": "bok45-171",
+      "type": "parent_of"
+    }
+  ]
+}

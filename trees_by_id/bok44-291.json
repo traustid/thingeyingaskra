@@ -1,0 +1,38 @@
+{
+  "root_id": "bok44-291",
+  "nodes": [
+    {
+      "id": "bok44-291",
+      "label": "Kristbjörg Gíslína Kristjánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1889
+    },
+    {
+      "id": "bok46-222",
+      "label": "Jens Kristján Halldórsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok59-31",
+      "label": "Sigríður Kristjánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1889
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-222",
+      "target": "bok44-291",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-222",
+      "target": "bok59-31",
+      "type": "parent_of"
+    }
+  ]
+}

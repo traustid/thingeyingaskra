@@ -1,0 +1,50 @@
+{
+  "root_id": "bok34-159",
+  "nodes": [
+    {
+      "id": "bok34-159",
+      "label": "Jóhann Tryggvi Friðriksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok64-260",
+      "label": "Sólveig Benediktsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok13-239",
+      "label": "Friðrika Sigríður Friðriksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok6-155",
+      "label": "Benedikt Helgason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1795
+    }
+  ],
+  "links": [
+    {
+      "source": "bok64-260",
+      "target": "bok34-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-260",
+      "target": "bok13-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-155",
+      "target": "bok64-260",
+      "type": "parent_of"
+    }
+  ]
+}

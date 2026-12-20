@@ -1,0 +1,62 @@
+{
+  "root_id": "bok7-157",
+  "nodes": [
+    {
+      "id": "bok7-157",
+      "label": "Bjarni Olgeirsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok19-91",
+      "label": "Guðrún Ásmundsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok2-20",
+      "label": "Anna Bjarnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok16-137",
+      "label": "Guðmundur Bjarnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok14-44",
+      "label": "Geirmundur Bjarnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1869
+    }
+  ],
+  "links": [
+    {
+      "source": "bok7-157",
+      "target": "bok19-91",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok7-157",
+      "target": "bok2-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-157",
+      "target": "bok16-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-157",
+      "target": "bok14-44",
+      "type": "parent_of"
+    }
+  ]
+}

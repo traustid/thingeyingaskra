@@ -1,0 +1,72 @@
+{
+  "root_id": "bok55-137",
+  "nodes": [
+    {
+      "id": "bok55-137",
+      "label": "Páll Jóhann Sigurjónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1886
+    },
+    {
+      "id": "bok63-150",
+      "label": "Sigurjón Þorbergsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok22-9",
+      "label": "Guðrún Aðalbjörg Kristjánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok64-233",
+      "label": "Soffía Sigurjónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok59-150",
+      "label": "Sigríður Sigurjónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1895
+    }
+  ],
+  "links": [
+    {
+      "source": "bok63-150",
+      "target": "bok55-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-9",
+      "target": "bok55-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-150",
+      "target": "bok64-233",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-150",
+      "target": "bok59-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-9",
+      "target": "bok64-233",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-9",
+      "target": "bok59-150",
+      "type": "parent_of"
+    }
+  ]
+}

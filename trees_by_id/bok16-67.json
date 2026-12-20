@@ -1,0 +1,89 @@
+{
+  "root_id": "bok16-67",
+  "nodes": [
+    {
+      "id": "bok16-67",
+      "label": "Guðlaugur Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok4-149",
+      "label": "Árni Oddsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok21-167",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok6-14",
+      "label": "Baldvin Árnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok53-85",
+      "label": "Oddur Árnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok19-258",
+      "label": "Guðrún Ragnheiður Árnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1872
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-149",
+      "target": "bok16-67",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-167",
+      "target": "bok16-67",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-149",
+      "target": "bok6-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-149",
+      "target": "bok53-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-149",
+      "target": "bok19-258",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-167",
+      "target": "bok6-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-167",
+      "target": "bok53-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-167",
+      "target": "bok19-258",
+      "type": "parent_of"
+    }
+  ]
+}

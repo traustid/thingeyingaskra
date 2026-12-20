@@ -1,0 +1,50 @@
+{
+  "root_id": "bok48-105",
+  "nodes": [
+    {
+      "id": "bok48-105",
+      "label": "Kristján Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok21-157",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok21-162",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok58-313",
+      "label": "Sigríður Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1835
+    }
+  ],
+  "links": [
+    {
+      "source": "bok48-105",
+      "target": "bok21-157",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok48-105",
+      "target": "bok21-162",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok48-105",
+      "target": "bok58-313",
+      "type": "spouse_of"
+    }
+  ]
+}

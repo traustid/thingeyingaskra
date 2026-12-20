@@ -1,0 +1,38 @@
+{
+  "root_id": "bok34-135",
+  "nodes": [
+    {
+      "id": "bok34-135",
+      "label": "Jóhann Oddsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok53-95",
+      "label": "Oddur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok50-146",
+      "label": "Málfríður Arngrímsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1762
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-95",
+      "target": "bok34-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-146",
+      "target": "bok34-135",
+      "type": "parent_of"
+    }
+  ]
+}

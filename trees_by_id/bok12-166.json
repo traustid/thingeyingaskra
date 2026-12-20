@@ -1,0 +1,38 @@
+{
+  "root_id": "bok12-166",
+  "nodes": [
+    {
+      "id": "bok12-166",
+      "label": "Elísabet Kristín Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1900
+    },
+    {
+      "id": "bok61-127",
+      "label": "Sigurður Hjörleifsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok72-52",
+      "label": "Þuríður Jakobsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1865
+    }
+  ],
+  "links": [
+    {
+      "source": "bok61-127",
+      "target": "bok12-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-52",
+      "target": "bok12-166",
+      "type": "parent_of"
+    }
+  ]
+}

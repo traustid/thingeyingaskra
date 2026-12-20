@@ -1,0 +1,72 @@
+{
+  "root_id": "bok53-177",
+  "nodes": [
+    {
+      "id": "bok53-177",
+      "label": "Ólafur Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok39-160",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok20-28",
+      "label": "Guðrún Gottskálksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok48-52",
+      "label": "Kristján Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok63-221",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1830
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-160",
+      "target": "bok53-177",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-28",
+      "target": "bok53-177",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-160",
+      "target": "bok48-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-160",
+      "target": "bok63-221",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-28",
+      "target": "bok48-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-28",
+      "target": "bok63-221",
+      "type": "parent_of"
+    }
+  ]
+}

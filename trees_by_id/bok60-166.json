@@ -1,0 +1,38 @@
+{
+  "root_id": "bok60-166",
+  "nodes": [
+    {
+      "id": "bok60-166",
+      "label": "Sigurbjörg Ólafsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok34-160",
+      "label": "Jóhann Tryggvi Stefánsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok54-34",
+      "label": "Ólína Kristbjörg Jóhannsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1887
+    }
+  ],
+  "links": [
+    {
+      "source": "bok60-166",
+      "target": "bok34-160",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok60-166",
+      "target": "bok54-34",
+      "type": "parent_of"
+    }
+  ]
+}

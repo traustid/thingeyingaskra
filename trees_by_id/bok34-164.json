@@ -1,0 +1,55 @@
+{
+  "root_id": "bok34-164",
+  "nodes": [
+    {
+      "id": "bok34-164",
+      "label": "Jóhann Þorkelsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1898
+    },
+    {
+      "id": "bok70-114",
+      "label": "Þorkell / Vitales Þorkelsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok51-91",
+      "label": "Margrét Jónasdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok69-169",
+      "label": "Þóra Þorkelsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1887
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-114",
+      "target": "bok34-164",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-91",
+      "target": "bok34-164",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-114",
+      "target": "bok69-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-91",
+      "target": "bok69-169",
+      "type": "parent_of"
+    }
+  ]
+}

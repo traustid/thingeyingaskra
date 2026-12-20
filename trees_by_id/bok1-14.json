@@ -1,0 +1,96 @@
+{
+  "root_id": "bok1-14",
+  "nodes": [
+    {
+      "id": "bok1-14",
+      "label": "Aðalbjörg Andrésdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok1-235",
+      "label": "Andrés Eiríksson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok26-9",
+      "label": "Hallfríður Bessadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok12-210",
+      "label": "Engilbjörg Andrésdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok45-10",
+      "label": "Kristín Andrésdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok7-63",
+      "label": "Bessi Sigurðsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok70-283",
+      "label": "Þórlaug Gunnarsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1761
+    }
+  ],
+  "links": [
+    {
+      "source": "bok1-235",
+      "target": "bok1-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-9",
+      "target": "bok1-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-235",
+      "target": "bok12-210",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-235",
+      "target": "bok45-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-9",
+      "target": "bok12-210",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-9",
+      "target": "bok45-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-63",
+      "target": "bok26-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-283",
+      "target": "bok26-9",
+      "type": "parent_of"
+    }
+  ]
+}

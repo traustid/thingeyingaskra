@@ -1,0 +1,38 @@
+{
+  "root_id": "bok27-8",
+  "nodes": [
+    {
+      "id": "bok27-8",
+      "label": "Helga Andrésdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1731
+    },
+    {
+      "id": "bok19-227",
+      "label": "Guðrún Engilbertsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok19-142",
+      "label": "Guðrún Björnsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1795
+    }
+  ],
+  "links": [
+    {
+      "source": "bok27-8",
+      "target": "bok19-227",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-227",
+      "target": "bok19-142",
+      "type": "parent_of"
+    }
+  ]
+}

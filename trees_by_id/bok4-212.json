@@ -1,0 +1,74 @@
+{
+  "root_id": "bok4-212",
+  "nodes": [
+    {
+      "id": "bok4-212",
+      "label": "Arnþrúður Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok19-234",
+      "label": "Guðrún Finnbogadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok4-207",
+      "label": "Arnþrúður Finnbogadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok63-259",
+      "label": "Sigurlaug Magnúsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok18-174",
+      "label": "Guðný Magnúsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok59-43",
+      "label": "Sigríður Magnúsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1840
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-212",
+      "target": "bok19-234",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-212",
+      "target": "bok4-207",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-207",
+      "target": "bok63-259",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-207",
+      "target": "bok18-174",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-207",
+      "target": "bok59-43",
+      "type": "parent_of"
+    }
+  ]
+}

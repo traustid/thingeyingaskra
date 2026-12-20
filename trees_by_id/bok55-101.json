@@ -1,0 +1,79 @@
+{
+  "root_id": "bok55-101",
+  "nodes": [
+    {
+      "id": "bok55-101",
+      "label": "Páll G. Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok40-70",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok64-223",
+      "label": "Soffía Guðný Magnúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok43-62",
+      "label": "Jónína Soffía Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok39-176",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok64-193",
+      "label": "Soffía Einarsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1808
+    }
+  ],
+  "links": [
+    {
+      "source": "bok40-70",
+      "target": "bok55-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-223",
+      "target": "bok55-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok40-70",
+      "target": "bok43-62",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-223",
+      "target": "bok43-62",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-176",
+      "target": "bok40-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-193",
+      "target": "bok40-70",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "root_id": "bok38-183",
+  "nodes": [
+    {
+      "id": "bok38-183",
+      "label": "Jón Jóhannesson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok54-62",
+      "label": "Ólöf Benediktsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok36-130",
+      "label": "Jóhannes Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok59-165",
+      "label": "Sigríður Steingrímsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok44-82",
+      "label": "Karólína Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1881
+    },
+    {
+      "id": "bok51-138",
+      "label": "Margrét Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1881
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-183",
+      "target": "bok54-62",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok36-130",
+      "target": "bok38-183",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-165",
+      "target": "bok38-183",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-183",
+      "target": "bok44-82",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-183",
+      "target": "bok51-138",
+      "type": "parent_of"
+    }
+  ]
+}

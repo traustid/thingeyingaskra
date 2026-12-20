@@ -1,0 +1,38 @@
+{
+  "root_id": "bok4-173",
+  "nodes": [
+    {
+      "id": "bok4-173",
+      "label": "Árni Stefánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok2-8",
+      "label": "Anna Árnadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok64-258",
+      "label": "Sólveig Árnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1850
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-173",
+      "target": "bok2-8",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok4-173",
+      "target": "bok64-258",
+      "type": "parent_of"
+    }
+  ]
+}

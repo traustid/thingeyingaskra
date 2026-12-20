@@ -1,0 +1,89 @@
+{
+  "root_id": "bok41-264",
+  "nodes": [
+    {
+      "id": "bok41-264",
+      "label": "Jón Sveinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok66-123",
+      "label": "Sveinn Brandsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1741
+    },
+    {
+      "id": "bok23-48",
+      "label": "Guðrún Runólfsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1758
+    },
+    {
+      "id": "bok10-23",
+      "label": "Daniel Sveinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok66-167",
+      "label": "Sveinn Sveinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok56-238",
+      "label": "Runólfur Sveinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1800
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-123",
+      "target": "bok41-264",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-48",
+      "target": "bok41-264",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-123",
+      "target": "bok10-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-123",
+      "target": "bok66-167",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-123",
+      "target": "bok56-238",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-48",
+      "target": "bok10-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-48",
+      "target": "bok66-167",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-48",
+      "target": "bok56-238",
+      "type": "parent_of"
+    }
+  ]
+}

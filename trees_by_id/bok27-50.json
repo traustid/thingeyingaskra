@@ -1,0 +1,50 @@
+{
+  "root_id": "bok27-50",
+  "nodes": [
+    {
+      "id": "bok27-50",
+      "label": "Helga Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok48-9",
+      "label": "Kristján Jóelsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok63-255",
+      "label": "Sigurlaug Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1877
+    },
+    {
+      "id": "bok63-285",
+      "label": "Sigurlína Valgerður Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1879
+    }
+  ],
+  "links": [
+    {
+      "source": "bok27-50",
+      "target": "bok48-9",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok27-50",
+      "target": "bok63-255",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-50",
+      "target": "bok63-285",
+      "type": "parent_of"
+    }
+  ]
+}

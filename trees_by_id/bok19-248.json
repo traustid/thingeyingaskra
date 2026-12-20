@@ -1,0 +1,55 @@
+{
+  "root_id": "bok19-248",
+  "nodes": [
+    {
+      "id": "bok19-248",
+      "label": "Guðrún Friðriksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok13-195",
+      "label": "Friðrik Gunnarsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok51-30",
+      "label": "Margrét Dagsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok69-106",
+      "label": "Þóra Friðrika Friðriksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1863
+    }
+  ],
+  "links": [
+    {
+      "source": "bok13-195",
+      "target": "bok19-248",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-30",
+      "target": "bok19-248",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-195",
+      "target": "bok69-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-30",
+      "target": "bok69-106",
+      "type": "parent_of"
+    }
+  ]
+}

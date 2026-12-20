@@ -1,0 +1,86 @@
+{
+  "root_id": "bok14-43",
+  "nodes": [
+    {
+      "id": "bok14-43",
+      "label": "Geirlaug Tómasdóttir (fyrri)",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok67-40",
+      "label": "Tómas Sveinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok32-168",
+      "label": "Ingibjörg Tómasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok67-45",
+      "label": "Tómas Tómasson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok14-42",
+      "label": "Geirlaug Tómasdóttir (önnur)",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok66-175",
+      "label": "Sveinn Tómasson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1736
+    },
+    {
+      "id": "bok2-99",
+      "label": "Anna Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1742
+    }
+  ],
+  "links": [
+    {
+      "source": "bok67-40",
+      "target": "bok14-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok67-40",
+      "target": "bok32-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok67-40",
+      "target": "bok67-45",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok67-40",
+      "target": "bok14-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-175",
+      "target": "bok67-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-99",
+      "target": "bok67-40",
+      "type": "parent_of"
+    }
+  ]
+}

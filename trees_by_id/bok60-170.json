@@ -1,0 +1,38 @@
+{
+  "root_id": "bok60-170",
+  "nodes": [
+    {
+      "id": "bok60-170",
+      "label": "Sigurbjörg Pétursdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok55-222",
+      "label": "Pétur Pétursson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok29-35",
+      "label": "Herdís Hannesdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1786
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-222",
+      "target": "bok60-170",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-35",
+      "target": "bok60-170",
+      "type": "parent_of"
+    }
+  ]
+}

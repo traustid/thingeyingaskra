@@ -1,0 +1,120 @@
+{
+  "root_id": "bok48-219",
+  "nodes": [
+    {
+      "id": "bok48-219",
+      "label": "Kristján Þorsteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok71-134",
+      "label": "Þorsteinn Þorsteinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok57-217",
+      "label": "Signý Einarsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok41-275",
+      "label": "Jón Þorsteinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok71-138",
+      "label": "Þorsteinn Þorsteinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok71-92",
+      "label": "Þorsteinn Magnússon",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1762
+    },
+    {
+      "id": "bok20-120",
+      "label": "Guðrún Helgadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok11-42",
+      "label": "Einar Erlendsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1746
+    },
+    {
+      "id": "bok3-132",
+      "label": "Arnfríður Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1757
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-134",
+      "target": "bok48-219",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-217",
+      "target": "bok48-219",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-134",
+      "target": "bok41-275",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-134",
+      "target": "bok71-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-217",
+      "target": "bok41-275",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-217",
+      "target": "bok71-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-92",
+      "target": "bok71-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-120",
+      "target": "bok71-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-42",
+      "target": "bok57-217",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-132",
+      "target": "bok57-217",
+      "type": "parent_of"
+    }
+  ]
+}

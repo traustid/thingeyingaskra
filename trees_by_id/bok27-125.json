@@ -1,0 +1,55 @@
+{
+  "root_id": "bok27-125",
+  "nodes": [
+    {
+      "id": "bok27-125",
+      "label": "Helga Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok41-189",
+      "label": "Jón Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok66-23",
+      "label": "Steinvör Helgadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok9-56",
+      "label": "Björn Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1852
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-189",
+      "target": "bok27-125",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-23",
+      "target": "bok27-125",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-189",
+      "target": "bok9-56",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-23",
+      "target": "bok9-56",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok15-94",
+  "nodes": [
+    {
+      "id": "bok15-94",
+      "label": "Guðbjörg Kristjánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok13-150",
+      "label": "Friðfinnur Magnússon",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok57-47",
+      "label": "Sesselja Friðfinnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok64-54",
+      "label": "Sigurveig Friðfinnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok54-189",
+      "label": "Óskar Friðmundsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1895
+    }
+  ],
+  "links": [
+    {
+      "source": "bok15-94",
+      "target": "bok13-150",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok15-94",
+      "target": "bok57-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-94",
+      "target": "bok64-54",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-54",
+      "target": "bok54-189",
+      "type": "parent_of"
+    }
+  ]
+}

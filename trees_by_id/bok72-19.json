@@ -1,0 +1,74 @@
+{
+  "root_id": "bok72-19",
+  "nodes": [
+    {
+      "id": "bok72-19",
+      "label": "Þuríður Bjarnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok2-68",
+      "label": "Anna Ingibjörg Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok63-254",
+      "label": "Sigurlaug Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok41-235",
+      "label": "Jón Stefánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1881
+    },
+    {
+      "id": "bok48-189",
+      "label": "Kristján Stefánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1883
+    },
+    {
+      "id": "bok10-138",
+      "label": "Eggert Stefánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1885
+    }
+  ],
+  "links": [
+    {
+      "source": "bok72-19",
+      "target": "bok2-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-19",
+      "target": "bok63-254",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-68",
+      "target": "bok41-235",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-68",
+      "target": "bok48-189",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-68",
+      "target": "bok10-138",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "root_id": "bok26-123",
+  "nodes": [
+    {
+      "id": "bok26-123",
+      "label": "Hallgrímur Magnússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok12-184",
+      "label": "Elísabet Þórðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok51-63",
+      "label": "Margrét Hallgrímsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1740
+    },
+    {
+      "id": "bok59-36",
+      "label": "Sigríður Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok51-156",
+      "label": "Margrét Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok20-109",
+      "label": "Guðrún Hallgrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok46-225",
+      "label": "Kristján Hallgrímsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok12-168",
+      "label": "Elísabet Kristjánsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok47-113",
+      "label": "Kristjana Kristjánsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok34-123",
+      "label": "Jóhann Kristján Kristjánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1839
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-123",
+      "target": "bok12-184",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok51-63",
+      "target": "bok26-123",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-63",
+      "target": "bok59-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-63",
+      "target": "bok51-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-123",
+      "target": "bok20-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-123",
+      "target": "bok46-225",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-225",
+      "target": "bok12-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-225",
+      "target": "bok47-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-225",
+      "target": "bok34-123",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "root_id": "bok4-73",
+  "nodes": [
+    {
+      "id": "bok4-73",
+      "label": "Árni Hallsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok26-160",
+      "label": "Hallur Stefánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1739
+    },
+    {
+      "id": "bok56-23",
+      "label": "Ragnhildur Árnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok65-61",
+      "label": "Stefán Hallsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok26-155",
+      "label": "Hallur Hallsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok25-184",
+      "label": "Halldóra Hallsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1808
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-160",
+      "target": "bok4-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-23",
+      "target": "bok4-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-160",
+      "target": "bok65-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-160",
+      "target": "bok26-155",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-160",
+      "target": "bok25-184",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-23",
+      "target": "bok65-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-23",
+      "target": "bok26-155",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-23",
+      "target": "bok25-184",
+      "type": "parent_of"
+    }
+  ]
+}

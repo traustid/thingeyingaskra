@@ -1,0 +1,38 @@
+{
+  "root_id": "bok42-198",
+  "nodes": [
+    {
+      "id": "bok42-198",
+      "label": "Jónas Sigurðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok55-20",
+      "label": "Pálína Kristín Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok38-211",
+      "label": "Jón Jónasson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1889
+    }
+  ],
+  "links": [
+    {
+      "source": "bok42-198",
+      "target": "bok55-20",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok42-198",
+      "target": "bok38-211",
+      "type": "parent_of"
+    }
+  ]
+}

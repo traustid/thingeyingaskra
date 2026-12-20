@@ -1,0 +1,163 @@
+{
+  "root_id": "bok62-109",
+  "nodes": [
+    {
+      "id": "bok62-109",
+      "label": "Sigurður Ólafsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok25-177",
+      "label": "Halldóra Halldórsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok53-167",
+      "label": "Ólafur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok59-86",
+      "label": "Sigríður Rafnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok56-12",
+      "label": "Rafn Ólafsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok56-9",
+      "label": "Rafn Hallsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1743
+    },
+    {
+      "id": "bok2-41",
+      "label": "Anna Gísladóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1744
+    },
+    {
+      "id": "bok48-165",
+      "label": "Kristján Sigurðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok59-124",
+      "label": "Sigríður Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok60-184",
+      "label": "Sigurbjörg Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok25-254",
+      "label": "Sigríður Kristjánsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok61-148",
+      "label": "Sigurður Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1888
+    },
+    {
+      "id": "bok13-79",
+      "label": "Friðbjörg Jóhannesdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1897
+    }
+  ],
+  "links": [
+    {
+      "source": "bok62-109",
+      "target": "bok25-177",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok53-167",
+      "target": "bok62-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-86",
+      "target": "bok62-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-167",
+      "target": "bok56-12",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-86",
+      "target": "bok56-12",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-9",
+      "target": "bok59-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-41",
+      "target": "bok59-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-109",
+      "target": "bok48-165",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-109",
+      "target": "bok59-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-109",
+      "target": "bok60-184",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-165",
+      "target": "bok25-254",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-184",
+      "target": "bok61-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-184",
+      "target": "bok13-79",
+      "type": "parent_of"
+    }
+  ]
+}

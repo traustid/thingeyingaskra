@@ -1,0 +1,38 @@
+{
+  "root_id": "bok69-143",
+  "nodes": [
+    {
+      "id": "bok69-143",
+      "label": "Þóra Septína Kristjánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok21-159",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok1-187",
+      "label": "Albert Kristjánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1862
+    }
+  ],
+  "links": [
+    {
+      "source": "bok21-159",
+      "target": "bok69-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-159",
+      "target": "bok1-187",
+      "type": "parent_of"
+    }
+  ]
+}

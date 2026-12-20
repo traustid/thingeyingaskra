@@ -1,0 +1,55 @@
+{
+  "root_id": "bok63-249",
+  "nodes": [
+    {
+      "id": "bok63-249",
+      "label": "Sigurlaug Kristjánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok46-194",
+      "label": "Kristján Grímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok18-145",
+      "label": "Guðný Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok59-18",
+      "label": "Sigríður Ingibjörg Kristjánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1834
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-194",
+      "target": "bok63-249",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-145",
+      "target": "bok63-249",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-194",
+      "target": "bok59-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-145",
+      "target": "bok59-18",
+      "type": "parent_of"
+    }
+  ]
+}

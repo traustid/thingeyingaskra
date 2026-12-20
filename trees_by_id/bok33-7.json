@@ -1,0 +1,62 @@
+{
+  "root_id": "bok33-7",
+  "nodes": [
+    {
+      "id": "bok33-7",
+      "label": "Jakobína Guðrún Ágústsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1890
+    },
+    {
+      "id": "bok47-158",
+      "label": "Kristjana Albertína Sigvaldadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok53-63",
+      "label": "Oddey Ágústsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1883
+    },
+    {
+      "id": "bok15-206",
+      "label": "Guðjón Ágústsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1886
+    },
+    {
+      "id": "bok71-10",
+      "label": "Þorsteinn Jónas Ágústsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1898
+    }
+  ],
+  "links": [
+    {
+      "source": "bok47-158",
+      "target": "bok33-7",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-158",
+      "target": "bok53-63",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-158",
+      "target": "bok15-206",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-158",
+      "target": "bok71-10",
+      "type": "parent_of"
+    }
+  ]
+}

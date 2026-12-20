@@ -1,0 +1,96 @@
+{
+  "root_id": "bok66-16",
+  "nodes": [
+    {
+      "id": "bok66-16",
+      "label": "Steinvör Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok14-88",
+      "label": "Gísli Gíslason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok4-168",
+      "label": "Árni Sigmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok63-195",
+      "label": "Sigurlaug Jónasdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok42-31",
+      "label": "Jónas Björn Árnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok45-13",
+      "label": "Kristín Árnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok66-41",
+      "label": "Steinvör Þorkelsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1770
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-16",
+      "target": "bok14-88",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok4-168",
+      "target": "bok66-16",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-195",
+      "target": "bok66-16",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-168",
+      "target": "bok42-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-168",
+      "target": "bok45-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-195",
+      "target": "bok42-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-195",
+      "target": "bok45-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-41",
+      "target": "bok63-195",
+      "type": "parent_of"
+    }
+  ]
+}

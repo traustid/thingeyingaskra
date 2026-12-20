@@ -1,0 +1,67 @@
+{
+  "root_id": "bok1-20",
+  "nodes": [
+    {
+      "id": "bok1-20",
+      "label": "Aðalbjörg Bjarnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1897
+    },
+    {
+      "id": "bok7-117",
+      "label": "Bjarni Gunnlaugsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1899
+    },
+    {
+      "id": "bok7-134",
+      "label": "Bjarni Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok8-25",
+      "label": "Björg Emilía Snorradóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok45-44",
+      "label": "Kristín Bjarnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok1-20",
+      "target": "bok7-117",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok7-134",
+      "target": "bok1-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-25",
+      "target": "bok1-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-134",
+      "target": "bok45-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-25",
+      "target": "bok45-44",
+      "type": "parent_of"
+    }
+  ]
+}

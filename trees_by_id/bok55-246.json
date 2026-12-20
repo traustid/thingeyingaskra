@@ -1,0 +1,50 @@
+{
+  "root_id": "bok55-246",
+  "nodes": [
+    {
+      "id": "bok55-246",
+      "label": "Pétur Vigfússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok59-51",
+      "label": "Sigríður Marteinsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok45-294",
+      "label": "Kristín Anna Pétursdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok18-189",
+      "label": "Guðný Pálína Pétursdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1879
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-246",
+      "target": "bok59-51",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok55-246",
+      "target": "bok45-294",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-246",
+      "target": "bok18-189",
+      "type": "parent_of"
+    }
+  ]
+}

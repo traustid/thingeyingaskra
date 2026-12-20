@@ -1,0 +1,74 @@
+{
+  "root_id": "bok54-107",
+  "nodes": [
+    {
+      "id": "bok54-107",
+      "label": "Ólöf Jakobsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok26-117",
+      "label": "Hallgrímur Jósefsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok33-26",
+      "label": "Jakob Hallgrímsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok43-165",
+      "label": "Jósef Hallgrímsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok42-83",
+      "label": "Jónas Jakobsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok6-162",
+      "label": "Benedikt Jakobsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1835
+    }
+  ],
+  "links": [
+    {
+      "source": "bok54-107",
+      "target": "bok26-117",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok54-107",
+      "target": "bok33-26",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-107",
+      "target": "bok43-165",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-26",
+      "target": "bok42-83",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-26",
+      "target": "bok6-162",
+      "type": "parent_of"
+    }
+  ]
+}

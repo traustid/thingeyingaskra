@@ -1,0 +1,79 @@
+{
+  "root_id": "bok17-14",
+  "nodes": [
+    {
+      "id": "bok17-14",
+      "label": "Guðmundur Hallgrímsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok23-161",
+      "label": "Guðrún Tómasdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok23-167",
+      "label": "Guðrún Tómasdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok26-83",
+      "label": "Hallgrímur Hallgrímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok20-57",
+      "label": "Guðrún Guðmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok69-118",
+      "label": "Þóra Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    }
+  ],
+  "links": [
+    {
+      "source": "bok17-14",
+      "target": "bok23-161",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok17-14",
+      "target": "bok23-167",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok26-83",
+      "target": "bok17-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-57",
+      "target": "bok17-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-83",
+      "target": "bok69-118",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-57",
+      "target": "bok69-118",
+      "type": "parent_of"
+    }
+  ]
+}

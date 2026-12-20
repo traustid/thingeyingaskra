@@ -1,0 +1,120 @@
+{
+  "root_id": "bok56-64",
+  "nodes": [
+    {
+      "id": "bok56-64",
+      "label": "Randver Magnússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok56-86",
+      "label": "Rannveig Jóhannesdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok50-61",
+      "label": "Magnús Gunnarsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok7-40",
+      "label": "Bergþóra Randversdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok22-119",
+      "label": "Guðrún Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok24-124",
+      "label": "Gunnar Magnússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok10-103",
+      "label": "Dýrleif Rósa Randversdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok36-181",
+      "label": "Jóhannes Randversson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok56-65",
+      "label": "Randver Sigurgeir Pétursson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1872
+    }
+  ],
+  "links": [
+    {
+      "source": "bok56-64",
+      "target": "bok56-86",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok50-61",
+      "target": "bok56-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-40",
+      "target": "bok56-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-61",
+      "target": "bok22-119",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-61",
+      "target": "bok24-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-40",
+      "target": "bok22-119",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-40",
+      "target": "bok24-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-64",
+      "target": "bok10-103",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-64",
+      "target": "bok36-181",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-103",
+      "target": "bok56-65",
+      "type": "parent_of"
+    }
+  ]
+}

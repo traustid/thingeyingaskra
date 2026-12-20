@@ -1,0 +1,216 @@
+{
+  "root_id": "bok12-104",
+  "nodes": [
+    {
+      "id": "bok12-104",
+      "label": "Elína Jóakimsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok25-37",
+      "label": "Halldór Eiríksson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok34-18",
+      "label": "Jóakim Þorsteinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok2-70",
+      "label": "Anna Jóakimsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok13-78",
+      "label": "Friðbjörg Jóakimsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok34-86",
+      "label": "Jóhann Jóakimsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok71-131",
+      "label": "Þorsteinn Þorsteinsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok20-96",
+      "label": "Guðrún Halldórsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1783
+    },
+    {
+      "id": "bok71-67",
+      "label": "Þorsteinn Jónsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok22-135",
+      "label": "Guðrún Oddsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok53-110",
+      "label": "Oddur Þorsteinsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok24-55",
+      "label": "Guðrún Þorsteinsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok2-61",
+      "label": "Anna Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok57-55",
+      "label": "Sesselja Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok11-150",
+      "label": "Eiríkur Halldórsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok47-56",
+      "label": "Kristjana Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok33-93",
+      "label": "Jakobína Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1879
+    }
+  ],
+  "links": [
+    {
+      "source": "bok12-104",
+      "target": "bok25-37",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok34-18",
+      "target": "bok12-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-18",
+      "target": "bok2-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-18",
+      "target": "bok13-78",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-18",
+      "target": "bok34-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-131",
+      "target": "bok34-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-96",
+      "target": "bok34-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-67",
+      "target": "bok71-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-135",
+      "target": "bok71-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-67",
+      "target": "bok53-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-67",
+      "target": "bok24-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-135",
+      "target": "bok53-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-135",
+      "target": "bok24-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-104",
+      "target": "bok2-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-104",
+      "target": "bok57-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-104",
+      "target": "bok11-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-104",
+      "target": "bok47-56",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-104",
+      "target": "bok33-93",
+      "type": "parent_of"
+    }
+  ]
+}

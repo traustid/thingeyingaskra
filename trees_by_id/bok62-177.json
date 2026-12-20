@@ -1,0 +1,38 @@
+{
+  "root_id": "bok62-177",
+  "nodes": [
+    {
+      "id": "bok62-177",
+      "label": "Sigurður Steinþórsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1899
+    },
+    {
+      "id": "bok59-270",
+      "label": "Sigrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok70-278",
+      "label": "Þórir Steinþórsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1895
+    }
+  ],
+  "links": [
+    {
+      "source": "bok59-270",
+      "target": "bok62-177",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-270",
+      "target": "bok70-278",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "root_id": "bok24-61",
+  "nodes": [
+    {
+      "id": "bok24-61",
+      "label": "Guðrún Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok16-64",
+      "label": "Guðlaug Þórarinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok16-101",
+      "label": "Guðlaugur Þorsteinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok62-206",
+      "label": "Sigurður Þorsteinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok21-60",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1732
+    },
+    {
+      "id": "bok34-49",
+      "label": "Jóhann Bjarnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok22-17",
+      "label": "Guðrún Jóhannsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok48-27",
+      "label": "Kristján Jóhannsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok34-98",
+      "label": "Jóhann Jóhannsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1860
+    }
+  ],
+  "links": [
+    {
+      "source": "bok16-64",
+      "target": "bok24-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-64",
+      "target": "bok16-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-64",
+      "target": "bok62-206",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-60",
+      "target": "bok16-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-61",
+      "target": "bok34-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-49",
+      "target": "bok22-17",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-49",
+      "target": "bok48-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-49",
+      "target": "bok34-98",
+      "type": "parent_of"
+    }
+  ]
+}

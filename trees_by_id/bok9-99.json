@@ -1,0 +1,38 @@
+{
+  "root_id": "bok9-99",
+  "nodes": [
+    {
+      "id": "bok9-99",
+      "label": "Björn Snæbjörnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": null
+    },
+    {
+      "id": "bok69-70",
+      "label": "Þorbjörg Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok70-272",
+      "label": "Þórir Björnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1863
+    }
+  ],
+  "links": [
+    {
+      "source": "bok9-99",
+      "target": "bok69-70",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok9-99",
+      "target": "bok70-272",
+      "type": "parent_of"
+    }
+  ]
+}

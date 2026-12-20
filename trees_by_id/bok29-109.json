@@ -1,0 +1,50 @@
+{
+  "root_id": "bok29-109",
+  "nodes": [
+    {
+      "id": "bok29-109",
+      "label": "Hildur Markúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok58-15",
+      "label": "Sigríður Arnþórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok37-55",
+      "label": "Jón Arnþórsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok66-47",
+      "label": "Sunneva Arnþórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1794
+    }
+  ],
+  "links": [
+    {
+      "source": "bok29-109",
+      "target": "bok58-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-109",
+      "target": "bok37-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-109",
+      "target": "bok66-47",
+      "type": "parent_of"
+    }
+  ]
+}

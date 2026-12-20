@@ -1,0 +1,38 @@
+{
+  "root_id": "bok56-34",
+  "nodes": [
+    {
+      "id": "bok56-34",
+      "label": "Ragnhildur Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok41-70",
+      "label": "Jón Matthíasson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok52-189",
+      "label": "Matthías Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1830
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-70",
+      "target": "bok56-34",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-70",
+      "target": "bok52-189",
+      "type": "parent_of"
+    }
+  ]
+}

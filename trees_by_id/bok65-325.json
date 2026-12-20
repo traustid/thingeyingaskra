@@ -1,0 +1,156 @@
+{
+  "root_id": "bok65-325",
+  "nodes": [
+    {
+      "id": "bok65-325",
+      "label": "Steinunn Tómasdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok55-220",
+      "label": "Pétur Pálsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok67-49",
+      "label": "Tómas Þorgrímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok29-50",
+      "label": "Herdís Ólafsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok53-239",
+      "label": "Ólafur Tómasson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok70-74",
+      "label": "Þorgrímur Tómasson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok52-152",
+      "label": "Markús Pétursson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok41-126",
+      "label": "Jón Pétursson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok55-217",
+      "label": "Pétur Markússon",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok44-120",
+      "label": "Katrín Markúsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok22-124",
+      "label": "Guðrún Markúsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok41-64",
+      "label": "Jón Markússon",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1865
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-325",
+      "target": "bok55-220",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok67-49",
+      "target": "bok65-325",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-50",
+      "target": "bok65-325",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok67-49",
+      "target": "bok53-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok67-49",
+      "target": "bok70-74",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-50",
+      "target": "bok53-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-50",
+      "target": "bok70-74",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-325",
+      "target": "bok52-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-325",
+      "target": "bok41-126",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-152",
+      "target": "bok55-217",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-152",
+      "target": "bok44-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-152",
+      "target": "bok22-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-152",
+      "target": "bok41-64",
+      "type": "parent_of"
+    }
+  ]
+}

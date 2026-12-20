@@ -1,0 +1,50 @@
+{
+  "root_id": "bok20-134",
+  "nodes": [
+    {
+      "id": "bok20-134",
+      "label": "Guðrún Indriðadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok4-28",
+      "label": "Árni Bjarnason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok34-122",
+      "label": "Jóhann Arnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok35-128",
+      "label": "Jóhanna Ólína Árnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1856
+    }
+  ],
+  "links": [
+    {
+      "source": "bok20-134",
+      "target": "bok4-28",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok20-134",
+      "target": "bok34-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-134",
+      "target": "bok35-128",
+      "type": "parent_of"
+    }
+  ]
+}

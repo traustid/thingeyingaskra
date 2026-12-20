@@ -1,0 +1,38 @@
+{
+  "root_id": "bok66-180",
+  "nodes": [
+    {
+      "id": "bok66-180",
+      "label": "Sveinsína Margrét Sveinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok41-138",
+      "label": "Jón Rafnsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok1-183",
+      "label": "Albert Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1893
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-180",
+      "target": "bok41-138",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok66-180",
+      "target": "bok1-183",
+      "type": "parent_of"
+    }
+  ]
+}

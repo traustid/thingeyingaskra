@@ -1,0 +1,55 @@
+{
+  "root_id": "bok38-57",
+  "nodes": [
+    {
+      "id": "bok38-57",
+      "label": "Jón Guðmundsson (á Krossastöðum, Þelamörk)",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok17-24",
+      "label": "Guðmundur Jóhannesson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok64-156",
+      "label": "Snjólaug Ísaksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok2-47",
+      "label": "Anna Guðmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1846
+    }
+  ],
+  "links": [
+    {
+      "source": "bok17-24",
+      "target": "bok38-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-156",
+      "target": "bok38-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-24",
+      "target": "bok2-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-156",
+      "target": "bok2-47",
+      "type": "parent_of"
+    }
+  ]
+}

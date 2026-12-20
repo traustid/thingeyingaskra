@@ -1,0 +1,50 @@
+{
+  "root_id": "bok50-101",
+  "nodes": [
+    {
+      "id": "bok50-101",
+      "label": "Magnús Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok13-76",
+      "label": "Friðbjörg Indriðadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok42-300",
+      "label": "Jónatan Magnússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok32-101",
+      "label": "Ingibjörg Magnúsdóttir.",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-101",
+      "target": "bok13-76",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok50-101",
+      "target": "bok42-300",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-101",
+      "target": "bok32-101",
+      "type": "parent_of"
+    }
+  ]
+}

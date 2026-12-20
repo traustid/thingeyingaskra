@@ -1,0 +1,110 @@
+{
+  "root_id": "bok11-58",
+  "nodes": [
+    {
+      "id": "bok11-58",
+      "label": "Einar Halldórsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok27-33",
+      "label": "Helga Bjarnadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok72-23",
+      "label": "Þuríður Einarsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok25-31",
+      "label": "Halldór Einarsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok57-218",
+      "label": "Signý Einarsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok22-77",
+      "label": "Guðrún Jósefsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok72-83",
+      "label": "Þuríður Jósefsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok42-157",
+      "label": "Jónas Jósefsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok11-99",
+      "label": "Einar Jósefsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1848
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-58",
+      "target": "bok27-33",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-58",
+      "target": "bok72-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-58",
+      "target": "bok25-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-58",
+      "target": "bok57-218",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-218",
+      "target": "bok22-77",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-218",
+      "target": "bok72-83",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-218",
+      "target": "bok42-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-218",
+      "target": "bok11-99",
+      "type": "parent_of"
+    }
+  ]
+}

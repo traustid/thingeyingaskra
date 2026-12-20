@@ -1,0 +1,50 @@
+{
+  "root_id": "bok70-88",
+  "nodes": [
+    {
+      "id": "bok70-88",
+      "label": "Þorkatla Ólafsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1756
+    },
+    {
+      "id": "bok55-115",
+      "label": "Páll Pálsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1746
+    },
+    {
+      "id": "bok65-310",
+      "label": "Steinunn Pálsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok70-81",
+      "label": "Þorkatla Hannesdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1819
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-88",
+      "target": "bok55-115",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok70-88",
+      "target": "bok65-310",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-310",
+      "target": "bok70-81",
+      "type": "parent_of"
+    }
+  ]
+}

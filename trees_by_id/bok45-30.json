@@ -1,0 +1,122 @@
+{
+  "root_id": "bok45-30",
+  "nodes": [
+    {
+      "id": "bok45-30",
+      "label": "Kristín Ingveldur Ásmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok5-105",
+      "label": "Ásmundur Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok32-189",
+      "label": "Ingiríður Ásmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok4-91",
+      "label": "Árni Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok15-64",
+      "label": "Guðbjörg Jóhannesdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok5-100",
+      "label": "Ásmundur Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok17-25",
+      "label": "Guðmundur Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok68-34",
+      "label": "Valgerður Jóhannesdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok45-163",
+      "label": "Kristín Jóhannesdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok44-148",
+      "label": "Kjartan Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1876
+    }
+  ],
+  "links": [
+    {
+      "source": "bok45-30",
+      "target": "bok5-105",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok45-30",
+      "target": "bok32-189",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-189",
+      "target": "bok4-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-189",
+      "target": "bok15-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-189",
+      "target": "bok5-100",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-189",
+      "target": "bok17-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-189",
+      "target": "bok68-34",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-189",
+      "target": "bok45-163",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-189",
+      "target": "bok44-148",
+      "type": "parent_of"
+    }
+  ]
+}

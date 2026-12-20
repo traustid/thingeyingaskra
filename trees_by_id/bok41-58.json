@@ -1,0 +1,38 @@
+{
+  "root_id": "bok41-58",
+  "nodes": [
+    {
+      "id": "bok41-58",
+      "label": "Jón Magnússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1782
+    },
+    {
+      "id": "bok50-11",
+      "label": "Magnús Arngrímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1747
+    },
+    {
+      "id": "bok57-22",
+      "label": "Salvör Árnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1751
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-11",
+      "target": "bok41-58",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-22",
+      "target": "bok41-58",
+      "type": "parent_of"
+    }
+  ]
+}

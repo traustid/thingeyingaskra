@@ -1,0 +1,125 @@
+{
+  "root_id": "bok52-178",
+  "nodes": [
+    {
+      "id": "bok52-178",
+      "label": "Marteinn Ólafsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok21-126",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok53-234",
+      "label": "Ólafur Þorsteinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok54-143",
+      "label": "Ólöf Marteinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok17-91",
+      "label": "Guðmundur Ólafsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok16-117",
+      "label": "Guðleif Ólafsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok62-107",
+      "label": "Sigurður Ólafsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok71-52",
+      "label": "Þorsteinn Hjaltason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1739
+    },
+    {
+      "id": "bok18-205",
+      "label": "Guðný Sigurðardóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1727
+    }
+  ],
+  "links": [
+    {
+      "source": "bok52-178",
+      "target": "bok21-126",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok53-234",
+      "target": "bok52-178",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-143",
+      "target": "bok52-178",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-234",
+      "target": "bok17-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-234",
+      "target": "bok16-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-234",
+      "target": "bok62-107",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-143",
+      "target": "bok17-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-143",
+      "target": "bok16-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-143",
+      "target": "bok62-107",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-52",
+      "target": "bok53-234",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-205",
+      "target": "bok53-234",
+      "type": "parent_of"
+    }
+  ]
+}

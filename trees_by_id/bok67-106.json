@@ -1,0 +1,50 @@
+{
+  "root_id": "bok67-106",
+  "nodes": [
+    {
+      "id": "bok67-106",
+      "label": "Una Kristjánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok66-101",
+      "label": "Sveinbjörn Guðmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok54-187",
+      "label": "Sigríður Ósk Sveinbjörnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1890
+    },
+    {
+      "id": "bok67-160",
+      "label": "Valdimar Sveinbjörnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1893
+    }
+  ],
+  "links": [
+    {
+      "source": "bok67-106",
+      "target": "bok66-101",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok67-106",
+      "target": "bok54-187",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok67-106",
+      "target": "bok67-160",
+      "type": "parent_of"
+    }
+  ]
+}

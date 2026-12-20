@@ -1,0 +1,91 @@
+{
+  "root_id": "bok23-50",
+  "nodes": [
+    {
+      "id": "bok23-50",
+      "label": "Guðrún Sigfúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok17-112",
+      "label": "Guðmundur Sigurðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok57-158",
+      "label": "Sigfús Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok2-110",
+      "label": "Anna Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok62-146",
+      "label": "Sigurður Sigurðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok62-124",
+      "label": "Sigurður Sigurðsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1754
+    },
+    {
+      "id": "bok64-57",
+      "label": "Sigurveig Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    }
+  ],
+  "links": [
+    {
+      "source": "bok23-50",
+      "target": "bok17-112",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok57-158",
+      "target": "bok23-50",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-110",
+      "target": "bok23-50",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-158",
+      "target": "bok62-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-110",
+      "target": "bok62-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-124",
+      "target": "bok57-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-50",
+      "target": "bok64-57",
+      "type": "parent_of"
+    }
+  ]
+}

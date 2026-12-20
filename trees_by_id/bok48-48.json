@@ -1,0 +1,192 @@
+{
+  "root_id": "bok48-48",
+  "nodes": [
+    {
+      "id": "bok48-48",
+      "label": "Kristján Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok15-110",
+      "label": "Guðbjörg Sigurveig Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok39-71",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok15-178",
+      "label": "Guðfinna Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok5-103",
+      "label": "Ásmundur Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok39-13",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok15-167",
+      "label": "Guðfinna Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok37-126",
+      "label": "Jón Brandsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1754
+    },
+    {
+      "id": "bok25-215",
+      "label": "Halldóra Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok3-136",
+      "label": "Arnfríður Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok39-148",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok2-188",
+      "label": "Anna Þuríður Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok41-18",
+      "label": "Jón Kristjánsson (á Mýlaugstödum)",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok13-47",
+      "label": "Fjóla Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok5-107",
+      "label": "Ásmundur Kristjánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok48-48",
+      "target": "bok15-110",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-71",
+      "target": "bok48-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-71",
+      "target": "bok15-178",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-71",
+      "target": "bok5-103",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-13",
+      "target": "bok39-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-167",
+      "target": "bok39-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-126",
+      "target": "bok39-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-215",
+      "target": "bok39-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-126",
+      "target": "bok3-136",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-126",
+      "target": "bok39-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-215",
+      "target": "bok3-136",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-215",
+      "target": "bok39-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-48",
+      "target": "bok2-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-48",
+      "target": "bok41-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-48",
+      "target": "bok13-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-48",
+      "target": "bok5-107",
+      "type": "parent_of"
+    }
+  ]
+}

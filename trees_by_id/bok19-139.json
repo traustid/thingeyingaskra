@@ -1,0 +1,50 @@
+{
+  "root_id": "bok19-139",
+  "nodes": [
+    {
+      "id": "bok19-139",
+      "label": "Guðrún Bjarnhéðinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok50-141",
+      "label": "Magnús Þórarinsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok7-38",
+      "label": "Bergþóra Magnúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1892
+    },
+    {
+      "id": "bok44-175",
+      "label": "Kolfinna Magnúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1896
+    }
+  ],
+  "links": [
+    {
+      "source": "bok19-139",
+      "target": "bok50-141",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok19-139",
+      "target": "bok7-38",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-139",
+      "target": "bok44-175",
+      "type": "parent_of"
+    }
+  ]
+}

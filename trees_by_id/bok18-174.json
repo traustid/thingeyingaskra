@@ -1,0 +1,134 @@
+{
+  "root_id": "bok18-174",
+  "nodes": [
+    {
+      "id": "bok18-174",
+      "label": "Guðný Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok64-113",
+      "label": "Símon Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok4-207",
+      "label": "Arnþrúður Finnbogadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok63-259",
+      "label": "Sigurlaug Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok59-43",
+      "label": "Sigríður Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok4-212",
+      "label": "Arnþrúður Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok3-13",
+      "label": "Anna María Símonardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok53-54",
+      "label": "Njáll Símonarson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok64-121",
+      "label": "Skarphéðinn Ármann Símonarson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok35-145",
+      "label": "Jóhanna Sigurbjörg Símonardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok35-148",
+      "label": "Jóhanna Sigurbjörg Símonardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1873
+    }
+  ],
+  "links": [
+    {
+      "source": "bok18-174",
+      "target": "bok64-113",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok4-207",
+      "target": "bok18-174",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-207",
+      "target": "bok63-259",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-207",
+      "target": "bok59-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-212",
+      "target": "bok4-207",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-174",
+      "target": "bok3-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-174",
+      "target": "bok53-54",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-174",
+      "target": "bok64-121",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-174",
+      "target": "bok35-145",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-174",
+      "target": "bok35-148",
+      "type": "parent_of"
+    }
+  ]
+}

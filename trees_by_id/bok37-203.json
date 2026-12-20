@@ -1,0 +1,178 @@
+{
+  "root_id": "bok37-203",
+  "nodes": [
+    {
+      "id": "bok37-203",
+      "label": "Jón Friðfinnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok18-116",
+      "label": "Guðný Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok8-175",
+      "label": "Björn Friðfinnsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok64-246",
+      "label": "Sólborg Friðfinnsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok38-8",
+      "label": "Jón Gottskálksson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok54-98",
+      "label": "Ólöf Hrólfsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok30-220",
+      "label": "Hrólfur Pálsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok22-150",
+      "label": "Guðrún Ólafsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok20-132",
+      "label": "Guðrún Hrólfsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok34-82",
+      "label": "Jóhann Hrólfsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok1-47",
+      "label": "Aðalbjörg Hrólfsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok18-105",
+      "label": "Guðný Hrólfsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok56-15",
+      "label": "Ragna Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1893
+    }
+  ],
+  "links": [
+    {
+      "source": "bok18-116",
+      "target": "bok37-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-116",
+      "target": "bok8-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-116",
+      "target": "bok64-246",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-8",
+      "target": "bok18-116",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-98",
+      "target": "bok18-116",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-220",
+      "target": "bok54-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-150",
+      "target": "bok54-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-220",
+      "target": "bok20-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-220",
+      "target": "bok34-82",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-220",
+      "target": "bok1-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-220",
+      "target": "bok18-105",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-150",
+      "target": "bok20-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-150",
+      "target": "bok34-82",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-150",
+      "target": "bok1-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-150",
+      "target": "bok18-105",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-203",
+      "target": "bok56-15",
+      "type": "parent_of"
+    }
+  ]
+}

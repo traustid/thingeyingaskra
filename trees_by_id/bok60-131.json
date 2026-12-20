@@ -1,0 +1,62 @@
+{
+  "root_id": "bok60-131",
+  "nodes": [
+    {
+      "id": "bok60-131",
+      "label": "Sigurbjörg Jóhannesdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok36-116",
+      "label": "Jóhannes Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok20-116",
+      "label": "Guðrún Hallsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok26-165",
+      "label": "Hallur Þorkelsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1754
+    },
+    {
+      "id": "bok32-248",
+      "label": "Ingunn Þorgeirsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1760
+    }
+  ],
+  "links": [
+    {
+      "source": "bok36-116",
+      "target": "bok60-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-116",
+      "target": "bok60-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-165",
+      "target": "bok20-116",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-248",
+      "target": "bok20-116",
+      "type": "parent_of"
+    }
+  ]
+}

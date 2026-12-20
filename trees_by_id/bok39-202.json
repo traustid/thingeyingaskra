@@ -1,0 +1,50 @@
+{
+  "root_id": "bok39-202",
+  "nodes": [
+    {
+      "id": "bok39-202",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok68-82",
+      "label": "Valgerður Þórarinsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok16-86",
+      "label": "Guðlaugur Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok21-207",
+      "label": "Guðrún Þórey Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1854
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-202",
+      "target": "bok68-82",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-202",
+      "target": "bok16-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-202",
+      "target": "bok21-207",
+      "type": "parent_of"
+    }
+  ]
+}

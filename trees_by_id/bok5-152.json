@@ -1,0 +1,50 @@
+{
+  "root_id": "bok5-152",
+  "nodes": [
+    {
+      "id": "bok5-152",
+      "label": "Ástríður Sigfúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok41-228",
+      "label": "Jón Sölvason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok43-231",
+      "label": "Júlíus Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok40-121",
+      "label": "Jón Trausti Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    }
+  ],
+  "links": [
+    {
+      "source": "bok5-152",
+      "target": "bok41-228",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok5-152",
+      "target": "bok43-231",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-152",
+      "target": "bok40-121",
+      "type": "parent_of"
+    }
+  ]
+}

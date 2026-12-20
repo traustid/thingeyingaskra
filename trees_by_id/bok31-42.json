@@ -1,0 +1,120 @@
+{
+  "root_id": "bok31-42",
+  "nodes": [
+    {
+      "id": "bok31-42",
+      "label": "Indriði Davíðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok13-68",
+      "label": "Friðbjörg Einarsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok10-66",
+      "label": "Davíð Salómonsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok63-193",
+      "label": "Sigurlaug Indriðadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok56-155",
+      "label": "Rósa Davíðsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok27-42",
+      "label": "Helga Salóme Davíðsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok37-134",
+      "label": "Jón Davíðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok46-169",
+      "label": "Kristján Davíðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok12-201",
+      "label": "Emilía Hólmfríður Indriðadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1861
+    }
+  ],
+  "links": [
+    {
+      "source": "bok31-42",
+      "target": "bok13-68",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok10-66",
+      "target": "bok31-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-193",
+      "target": "bok31-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-66",
+      "target": "bok56-155",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-66",
+      "target": "bok27-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-66",
+      "target": "bok37-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-66",
+      "target": "bok46-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-193",
+      "target": "bok56-155",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-193",
+      "target": "bok27-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-42",
+      "target": "bok12-201",
+      "type": "parent_of"
+    }
+  ]
+}

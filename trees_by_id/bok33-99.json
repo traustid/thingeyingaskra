@@ -1,0 +1,122 @@
+{
+  "root_id": "bok33-99",
+  "nodes": [
+    {
+      "id": "bok33-99",
+      "label": "Jakobína Jóhannesdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok53-251",
+      "label": "Olgeir Hinriksson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok12-167",
+      "label": "Elísabet Kristjánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok58-237",
+      "label": "Sigríður Jónatansdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok7-53",
+      "label": "Bergvin Jónatansson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok6-50",
+      "label": "Baldvin Jónatansson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok63-32",
+      "label": "Sigurgeir Jónatansson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok48-89",
+      "label": "Kristján Jósefsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok57-33",
+      "label": "Sesselja Bergsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok12-172",
+      "label": "Elísabet Olgeirsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1868
+    }
+  ],
+  "links": [
+    {
+      "source": "bok33-99",
+      "target": "bok53-251",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok12-167",
+      "target": "bok33-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-167",
+      "target": "bok58-237",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-167",
+      "target": "bok7-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-167",
+      "target": "bok6-50",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-167",
+      "target": "bok63-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-89",
+      "target": "bok12-167",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-33",
+      "target": "bok12-167",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-99",
+      "target": "bok12-172",
+      "type": "parent_of"
+    }
+  ]
+}

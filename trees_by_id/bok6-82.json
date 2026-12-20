@@ -1,0 +1,38 @@
+{
+  "root_id": "bok6-82",
+  "nodes": [
+    {
+      "id": "bok6-82",
+      "label": "Baldvin Þorsteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok65-63",
+      "label": "Stefán Baldvinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok6-60",
+      "label": "Baldvin Magnús Stefánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1838
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-82",
+      "target": "bok65-63",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-63",
+      "target": "bok6-60",
+      "type": "parent_of"
+    }
+  ]
+}

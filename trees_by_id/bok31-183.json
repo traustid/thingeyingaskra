@@ -1,0 +1,38 @@
+{
+  "root_id": "bok31-183",
+  "nodes": [
+    {
+      "id": "bok31-183",
+      "label": "Ingibjörg Hinriksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok68-179",
+      "label": "Vilborg Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok12-248",
+      "label": "María Elízabet Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1866
+    }
+  ],
+  "links": [
+    {
+      "source": "bok31-183",
+      "target": "bok68-179",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-183",
+      "target": "bok12-248",
+      "type": "parent_of"
+    }
+  ]
+}

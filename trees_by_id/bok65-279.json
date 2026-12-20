@@ -1,0 +1,38 @@
+{
+  "root_id": "bok65-279",
+  "nodes": [
+    {
+      "id": "bok65-279",
+      "label": "Steinunn Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok51-160",
+      "label": "Margrét Ólafsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1739
+    },
+    {
+      "id": "bok42-122",
+      "label": "Jónas Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1773
+    }
+  ],
+  "links": [
+    {
+      "source": "bok51-160",
+      "target": "bok65-279",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-160",
+      "target": "bok42-122",
+      "type": "parent_of"
+    }
+  ]
+}

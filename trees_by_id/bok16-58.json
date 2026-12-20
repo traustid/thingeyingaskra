@@ -1,0 +1,38 @@
+{
+  "root_id": "bok16-58",
+  "nodes": [
+    {
+      "id": "bok16-58",
+      "label": "Guðlaug Sigfúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok57-156",
+      "label": "Sigfús Ólafsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok43-44",
+      "label": "Jónína Ingibjörg Sigfúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1864
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-156",
+      "target": "bok16-58",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-156",
+      "target": "bok43-44",
+      "type": "parent_of"
+    }
+  ]
+}

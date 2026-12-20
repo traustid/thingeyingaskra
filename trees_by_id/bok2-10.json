@@ -1,0 +1,62 @@
+{
+  "root_id": "bok2-10",
+  "nodes": [
+    {
+      "id": "bok2-10",
+      "label": "Anna Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok4-77",
+      "label": "Árni Hermann Guðnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1891
+    },
+    {
+      "id": "bok57-220",
+      "label": "Signý Guðnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok7-73",
+      "label": "Bjarnhéðinn Guðnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1899
+    },
+    {
+      "id": "bok7-72",
+      "label": "Bjarnhéðinn Guðnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok2-10",
+      "target": "bok4-77",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-10",
+      "target": "bok57-220",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-10",
+      "target": "bok7-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-10",
+      "target": "bok7-72",
+      "type": "parent_of"
+    }
+  ]
+}

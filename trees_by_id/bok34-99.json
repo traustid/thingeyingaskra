@@ -1,0 +1,38 @@
+{
+  "root_id": "bok34-99",
+  "nodes": [
+    {
+      "id": "bok34-99",
+      "label": "Jóhann Jónasson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok27-39",
+      "label": "Helga Björnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok52-213",
+      "label": "Metúsalem Jóhannesson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1873
+    }
+  ],
+  "links": [
+    {
+      "source": "bok34-99",
+      "target": "bok27-39",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok34-99",
+      "target": "bok52-213",
+      "type": "parent_of"
+    }
+  ]
+}

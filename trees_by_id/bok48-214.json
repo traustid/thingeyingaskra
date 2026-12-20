@@ -1,0 +1,110 @@
+{
+  "root_id": "bok48-214",
+  "nodes": [
+    {
+      "id": "bok48-214",
+      "label": "Kristján Þorkelsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok69-53",
+      "label": "Þorbjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok45-255",
+      "label": "Kristín Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok28-200",
+      "label": "Helgi Sigfússon",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok23-49",
+      "label": "Guðrún Sigfúsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok28-45",
+      "label": "Helga Sigfúsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok48-151",
+      "label": "Kristján Sigfússon",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok41-150",
+      "label": "Jón Sigfússon",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok65-229",
+      "label": "Stein Sigfússon",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1835
+    }
+  ],
+  "links": [
+    {
+      "source": "bok48-214",
+      "target": "bok69-53",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok48-214",
+      "target": "bok45-255",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-255",
+      "target": "bok28-200",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-255",
+      "target": "bok23-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-255",
+      "target": "bok28-45",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-255",
+      "target": "bok48-151",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-255",
+      "target": "bok41-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-255",
+      "target": "bok65-229",
+      "type": "parent_of"
+    }
+  ]
+}

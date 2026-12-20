@@ -1,0 +1,38 @@
+{
+  "root_id": "bok5-55",
+  "nodes": [
+    {
+      "id": "bok5-55",
+      "label": "Ásgrímur Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok26-41",
+      "label": "Hallfríður Símonardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok56-25",
+      "label": "Ragnhildur Arnfríður Ásgrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1861
+    }
+  ],
+  "links": [
+    {
+      "source": "bok5-55",
+      "target": "bok26-41",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok5-55",
+      "target": "bok56-25",
+      "type": "parent_of"
+    }
+  ]
+}

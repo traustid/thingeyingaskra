@@ -1,0 +1,50 @@
+{
+  "root_id": "bok42-142",
+  "nodes": [
+    {
+      "id": "bok42-142",
+      "label": "Jónas Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok17-167",
+      "label": "Guðni Jónasson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok25-163",
+      "label": "Halldóra Guðnadóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok66-21",
+      "label": "Steinvör Guðnadóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1825
+    }
+  ],
+  "links": [
+    {
+      "source": "bok42-142",
+      "target": "bok17-167",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-167",
+      "target": "bok25-163",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-167",
+      "target": "bok66-21",
+      "type": "parent_of"
+    }
+  ]
+}

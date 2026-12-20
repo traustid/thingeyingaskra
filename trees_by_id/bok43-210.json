@@ -1,0 +1,55 @@
+{
+  "root_id": "bok43-210",
+  "nodes": [
+    {
+      "id": "bok43-210",
+      "label": "Júlíana Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok37-127",
+      "label": "Jón Dagsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok58-113",
+      "label": "Sigríður Gísladóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok34-104",
+      "label": "Jóhann Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1858
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-127",
+      "target": "bok43-210",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-113",
+      "target": "bok43-210",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-127",
+      "target": "bok34-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-113",
+      "target": "bok34-104",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "root_id": "bok18-135",
+  "nodes": [
+    {
+      "id": "bok18-135",
+      "label": "Guðný Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok37-191",
+      "label": "Jón Finnbogason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok59-89",
+      "label": "Sigríður Sigfúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok51-97",
+      "label": "Margrét Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok57-145",
+      "label": "Sigfús Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok56-60",
+      "label": "Randíður Einarsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1762
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-191",
+      "target": "bok18-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-89",
+      "target": "bok18-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-191",
+      "target": "bok51-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-89",
+      "target": "bok51-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-145",
+      "target": "bok59-89",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-60",
+      "target": "bok59-89",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok6-226",
+  "nodes": [
+    {
+      "id": "bok6-226",
+      "label": "Benedikt Sveinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok44-97",
+      "label": "Katrín Einarsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok11-18",
+      "label": "Einar Benediktsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok45-33",
+      "label": "Kristín Benediktsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok53-120",
+      "label": "Ólafur Sveinar Haukur Benediktsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-226",
+      "target": "bok44-97",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok6-226",
+      "target": "bok11-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-226",
+      "target": "bok45-33",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-226",
+      "target": "bok53-120",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok41-281",
+  "nodes": [
+    {
+      "id": "bok41-281",
+      "label": "Jón Þorsteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok25-244",
+      "label": "Halldóra Metúsalemsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok15-21",
+      "label": "Guðbjörg Áradóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok69-59",
+      "label": "Þorbjörg Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1891
+    },
+    {
+      "id": "bok44-83",
+      "label": "Karólína Soffía Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-281",
+      "target": "bok25-244",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok15-21",
+      "target": "bok41-281",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-281",
+      "target": "bok69-59",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-281",
+      "target": "bok44-83",
+      "type": "parent_of"
+    }
+  ]
+}

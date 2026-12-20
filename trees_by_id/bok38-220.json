@@ -1,0 +1,50 @@
+{
+  "root_id": "bok38-220",
+  "nodes": [
+    {
+      "id": "bok38-220",
+      "label": "Jón Jónatansson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok57-41",
+      "label": "Sesselja Eiríksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok22-69",
+      "label": "Guðrún Jónatansdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok57-68",
+      "label": "Sesselja Jónatansdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1867
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-41",
+      "target": "bok38-220",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-41",
+      "target": "bok22-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-41",
+      "target": "bok57-68",
+      "type": "parent_of"
+    }
+  ]
+}

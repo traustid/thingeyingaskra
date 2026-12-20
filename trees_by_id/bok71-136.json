@@ -1,0 +1,74 @@
+{
+  "root_id": "bok71-136",
+  "nodes": [
+    {
+      "id": "bok71-136",
+      "label": "Þorsteinn Þorsteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok72-118",
+      "label": "Þuríður Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok17-131",
+      "label": "Guðmundur Þorsteinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok24-56",
+      "label": "Guðrún Þorsteinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok15-203",
+      "label": "Guðfinna Þorsteinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok34-17",
+      "label": "Jóakim Þorsteinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1832
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-136",
+      "target": "bok72-118",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok71-136",
+      "target": "bok17-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-136",
+      "target": "bok24-56",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-136",
+      "target": "bok15-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-136",
+      "target": "bok34-17",
+      "type": "parent_of"
+    }
+  ]
+}

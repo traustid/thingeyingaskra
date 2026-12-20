@@ -1,0 +1,38 @@
+{
+  "root_id": "bok45-287",
+  "nodes": [
+    {
+      "id": "bok45-287",
+      "label": "Kristín Guðrún Ólafsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok53-220",
+      "label": "Ólafur Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok29-14",
+      "label": "Herborg Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1831
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-220",
+      "target": "bok45-287",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-14",
+      "target": "bok45-287",
+      "type": "parent_of"
+    }
+  ]
+}

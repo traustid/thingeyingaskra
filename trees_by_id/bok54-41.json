@@ -1,0 +1,62 @@
+{
+  "root_id": "bok54-41",
+  "nodes": [
+    {
+      "id": "bok54-41",
+      "label": "Guðrún Ólína Ólafsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok53-160",
+      "label": "Ólafur Jóhannesson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok57-24",
+      "label": "Salvör Magnúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok36-163",
+      "label": "Jóhannes Magnússon",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok20-56",
+      "label": "Guðrún Guðmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1770
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-160",
+      "target": "bok54-41",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-24",
+      "target": "bok54-41",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-163",
+      "target": "bok53-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-56",
+      "target": "bok53-160",
+      "type": "parent_of"
+    }
+  ]
+}

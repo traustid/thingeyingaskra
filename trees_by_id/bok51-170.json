@@ -1,0 +1,38 @@
+{
+  "root_id": "bok51-170",
+  "nodes": [
+    {
+      "id": "bok51-170",
+      "label": "Margrét Sigfúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1724
+    },
+    {
+      "id": "bok42-143",
+      "label": "Jónas Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok32-47",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1790
+    }
+  ],
+  "links": [
+    {
+      "source": "bok51-170",
+      "target": "bok42-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-143",
+      "target": "bok32-47",
+      "type": "parent_of"
+    }
+  ]
+}

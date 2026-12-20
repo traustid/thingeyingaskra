@@ -1,0 +1,74 @@
+{
+  "root_id": "bok41-301",
+  "nodes": [
+    {
+      "id": "bok41-301",
+      "label": "Jón Tómasson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok60-111",
+      "label": "Sigurbjörg Gunnarsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok67-32",
+      "label": "Tómas Ólafsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok44-28",
+      "label": "Karitas Tómasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok53-238",
+      "label": "Ólafur Tómasson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1738
+    },
+    {
+      "id": "bok21-70",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1747
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-301",
+      "target": "bok60-111",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok67-32",
+      "target": "bok41-301",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok67-32",
+      "target": "bok44-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-238",
+      "target": "bok67-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-70",
+      "target": "bok67-32",
+      "type": "parent_of"
+    }
+  ]
+}

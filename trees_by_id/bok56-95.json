@@ -1,0 +1,38 @@
+{
+  "root_id": "bok56-95",
+  "nodes": [
+    {
+      "id": "bok56-95",
+      "label": "Rannveig Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok70-120",
+      "label": "Þorlákur Guðmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1740
+    },
+    {
+      "id": "bok41-337",
+      "label": "Jón Þorláksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1786
+    }
+  ],
+  "links": [
+    {
+      "source": "bok56-95",
+      "target": "bok70-120",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok56-95",
+      "target": "bok41-337",
+      "type": "parent_of"
+    }
+  ]
+}

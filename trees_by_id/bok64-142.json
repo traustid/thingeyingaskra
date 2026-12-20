@@ -1,0 +1,115 @@
+{
+  "root_id": "bok64-142",
+  "nodes": [
+    {
+      "id": "bok64-142",
+      "label": "Snæbjörn Pétur Ásmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok5-97",
+      "label": "Ásmundur Guttormsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok47-106",
+      "label": "Kristjana Jósefsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok1-182",
+      "label": "Albert Frímann Ásmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok24-190",
+      "label": "Guttormur Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok2-11",
+      "label": "Anna Ásmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok27-66",
+      "label": "Helga Grímsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok72-66",
+      "label": "Þuríður Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1784
+    },
+    {
+      "id": "bok54-121",
+      "label": "Ólöf Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1788
+    }
+  ],
+  "links": [
+    {
+      "source": "bok5-97",
+      "target": "bok64-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-106",
+      "target": "bok64-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-97",
+      "target": "bok1-182",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-106",
+      "target": "bok1-182",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-190",
+      "target": "bok5-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-11",
+      "target": "bok5-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-66",
+      "target": "bok24-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-66",
+      "target": "bok72-66",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-66",
+      "target": "bok54-121",
+      "type": "parent_of"
+    }
+  ]
+}

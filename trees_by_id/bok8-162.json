@@ -1,0 +1,79 @@
+{
+  "root_id": "bok8-162",
+  "nodes": [
+    {
+      "id": "bok8-162",
+      "label": "Björn Björnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1897
+    },
+    {
+      "id": "bok8-160",
+      "label": "Björn Björnsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok32-97",
+      "label": "Ingibjörg Magnúsdóttir.",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok50-27",
+      "label": "Magnús Björnsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok50-90",
+      "label": "Magnús Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok68-183",
+      "label": "Vilborg Sigurðardóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1829
+    }
+  ],
+  "links": [
+    {
+      "source": "bok8-160",
+      "target": "bok8-162",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-97",
+      "target": "bok8-162",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-160",
+      "target": "bok50-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-97",
+      "target": "bok50-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-90",
+      "target": "bok32-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-183",
+      "target": "bok32-97",
+      "type": "parent_of"
+    }
+  ]
+}

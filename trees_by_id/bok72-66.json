@@ -1,0 +1,50 @@
+{
+  "root_id": "bok72-66",
+  "nodes": [
+    {
+      "id": "bok72-66",
+      "label": "Þuríður Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1784
+    },
+    {
+      "id": "bok27-66",
+      "label": "Helga Grímsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok54-121",
+      "label": "Ólöf Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok24-190",
+      "label": "Guttormur Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1792
+    }
+  ],
+  "links": [
+    {
+      "source": "bok27-66",
+      "target": "bok72-66",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-66",
+      "target": "bok54-121",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-66",
+      "target": "bok24-190",
+      "type": "parent_of"
+    }
+  ]
+}

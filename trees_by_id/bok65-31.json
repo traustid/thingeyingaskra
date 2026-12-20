@@ -1,0 +1,38 @@
+{
+  "root_id": "bok65-31",
+  "nodes": [
+    {
+      "id": "bok65-31",
+      "label": "Stefán Einarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok3-172",
+      "label": "Guðný Arnfríður Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok41-244",
+      "label": "Jón Aðalsteinn Stefánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1880
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-31",
+      "target": "bok3-172",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok65-31",
+      "target": "bok41-244",
+      "type": "parent_of"
+    }
+  ]
+}

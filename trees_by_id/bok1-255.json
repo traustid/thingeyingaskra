@@ -1,0 +1,185 @@
+{
+  "root_id": "bok1-255",
+  "nodes": [
+    {
+      "id": "bok1-255",
+      "label": "Andrés Þorsteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok12-53",
+      "label": "Elín Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok71-7",
+      "label": "Þorsteinn Andrésson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1756
+    },
+    {
+      "id": "bok54-117",
+      "label": "Ólöf Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok69-249",
+      "label": "Þórdís Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok12-228",
+      "label": "Erlendur Þorsteinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok46-79",
+      "label": "Kristín Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok1-234",
+      "label": "Andrés Eiríksson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1728
+    },
+    {
+      "id": "bok57-30",
+      "label": "Sesselja Andrésdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok1-243",
+      "label": "Andrés Jóelsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok42-85",
+      "label": "Jónas Jóelsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok63-104",
+      "label": "Sigurjón Jóelsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok12-45",
+      "label": "Elín Jóelsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok58-202",
+      "label": "Sigríður Jóelsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1862
+    }
+  ],
+  "links": [
+    {
+      "source": "bok1-255",
+      "target": "bok12-53",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok71-7",
+      "target": "bok1-255",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-117",
+      "target": "bok1-255",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-7",
+      "target": "bok69-249",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-7",
+      "target": "bok12-228",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-7",
+      "target": "bok46-79",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-117",
+      "target": "bok69-249",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-117",
+      "target": "bok12-228",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-117",
+      "target": "bok46-79",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-234",
+      "target": "bok71-7",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-255",
+      "target": "bok57-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-30",
+      "target": "bok1-243",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-30",
+      "target": "bok42-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-30",
+      "target": "bok63-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-30",
+      "target": "bok12-45",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-30",
+      "target": "bok58-202",
+      "type": "parent_of"
+    }
+  ]
+}

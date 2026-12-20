@@ -1,0 +1,137 @@
+{
+  "root_id": "bok15-59",
+  "nodes": [
+    {
+      "id": "bok15-59",
+      "label": "Guðbjörg Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok11-55",
+      "label": "Einar Guðnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok64-310",
+      "label": "Sólveig Pétursdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok17-194",
+      "label": "Guðni Sigurðsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok8-23",
+      "label": "Björg Einarsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok61-83",
+      "label": "Sigurður Guðmundsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok51-164",
+      "label": "Margrét Pálsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok16-95",
+      "label": "Guðlaugur Sigurðsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok35-146",
+      "label": "Jóhanna Sigurðardóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok48-158",
+      "label": "Kristján Sigurðsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1808
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-55",
+      "target": "bok15-59",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-310",
+      "target": "bok15-59",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-194",
+      "target": "bok11-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-23",
+      "target": "bok11-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-83",
+      "target": "bok17-194",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-164",
+      "target": "bok17-194",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-83",
+      "target": "bok16-95",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-83",
+      "target": "bok35-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-83",
+      "target": "bok48-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-164",
+      "target": "bok16-95",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-164",
+      "target": "bok35-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-164",
+      "target": "bok48-158",
+      "type": "parent_of"
+    }
+  ]
+}

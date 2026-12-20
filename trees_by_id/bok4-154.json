@@ -1,0 +1,96 @@
+{
+  "root_id": "bok4-154",
+  "nodes": [
+    {
+      "id": "bok4-154",
+      "label": "Árni Sigmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok57-198",
+      "label": "Sigmundur Ívarsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok19-67",
+      "label": "Guðrún Árnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok41-160",
+      "label": "Jón Sigmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok23-52",
+      "label": "Guðrún Sigmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok32-298",
+      "label": "Ívar Vigfússon",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1742
+    },
+    {
+      "id": "bok12-79",
+      "label": "Elín Sigmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1750
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-198",
+      "target": "bok4-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-67",
+      "target": "bok4-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-198",
+      "target": "bok41-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-198",
+      "target": "bok23-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-67",
+      "target": "bok41-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-67",
+      "target": "bok23-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-298",
+      "target": "bok57-198",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-79",
+      "target": "bok57-198",
+      "type": "parent_of"
+    }
+  ]
+}

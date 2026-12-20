@@ -1,0 +1,195 @@
+{
+  "root_id": "bok13-165",
+  "nodes": [
+    {
+      "id": "bok13-165",
+      "label": "Friðgeir Vilhjálmsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok68-242",
+      "label": "Vilhjálmur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok25-258",
+      "label": "Elín Halldóra Sigurgeirsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok59-199",
+      "label": "Sigríður Vilhjálmsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok22-68",
+      "label": "Guðrún Jónatansdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok63-36",
+      "label": "Sigurgeir Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok39-90",
+      "label": "Jón Jónsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok23-124",
+      "label": "Guðrún Skúladóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok39-69",
+      "label": "Jón Jónsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok3-17",
+      "label": "Anna Pálsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok63-210",
+      "label": "Sigurlaug Jónatansdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok38-215",
+      "label": "Jón Jónatansson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok60-139",
+      "label": "Sigurbjörg Jónatansdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok31-70",
+      "label": "Indriði Þorsteinn Jónatansson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1858
+    }
+  ],
+  "links": [
+    {
+      "source": "bok68-242",
+      "target": "bok13-165",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-258",
+      "target": "bok13-165",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-242",
+      "target": "bok59-199",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-258",
+      "target": "bok59-199",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-68",
+      "target": "bok68-242",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-36",
+      "target": "bok25-258",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-90",
+      "target": "bok22-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-124",
+      "target": "bok22-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-69",
+      "target": "bok63-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-17",
+      "target": "bok63-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-90",
+      "target": "bok63-210",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-90",
+      "target": "bok38-215",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-90",
+      "target": "bok60-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-90",
+      "target": "bok31-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-124",
+      "target": "bok63-210",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-124",
+      "target": "bok38-215",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-124",
+      "target": "bok60-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-124",
+      "target": "bok31-70",
+      "type": "parent_of"
+    }
+  ]
+}

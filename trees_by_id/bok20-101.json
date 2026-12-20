@@ -1,0 +1,50 @@
+{
+  "root_id": "bok20-101",
+  "nodes": [
+    {
+      "id": "bok20-101",
+      "label": "Guðrún Halldórsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok2-46",
+      "label": "Anna Guðmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok38-96",
+      "label": "Jón Halldórsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok25-50",
+      "label": "Halldór Halldórsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1862
+    }
+  ],
+  "links": [
+    {
+      "source": "bok2-46",
+      "target": "bok20-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-46",
+      "target": "bok38-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-46",
+      "target": "bok25-50",
+      "type": "parent_of"
+    }
+  ]
+}

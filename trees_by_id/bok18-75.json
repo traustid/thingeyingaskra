@@ -1,0 +1,86 @@
+{
+  "root_id": "bok18-75",
+  "nodes": [
+    {
+      "id": "bok18-75",
+      "label": "Guðný Guðmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok52-187",
+      "label": "Matthías Eggertsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok21-170",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok2-28",
+      "label": "Anna Elín Guðmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok38-61",
+      "label": "Jón Kr. Guðmundsson (í Keldunesi)",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok45-280",
+      "label": "Kristín Matthíasdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1892
+    },
+    {
+      "id": "bok12-200",
+      "label": "Emilía Guðrún Matthíasdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1894
+    }
+  ],
+  "links": [
+    {
+      "source": "bok18-75",
+      "target": "bok52-187",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok21-170",
+      "target": "bok18-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-170",
+      "target": "bok2-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-170",
+      "target": "bok38-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-75",
+      "target": "bok45-280",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-75",
+      "target": "bok12-200",
+      "type": "parent_of"
+    }
+  ]
+}

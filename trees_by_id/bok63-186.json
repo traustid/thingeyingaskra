@@ -1,0 +1,55 @@
+{
+  "root_id": "bok63-186",
+  "nodes": [
+    {
+      "id": "bok63-186",
+      "label": "Sigurlaug Einara Guðmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok17-118",
+      "label": "Guðmundur Stefánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok15-55",
+      "label": "Guðbjörg Hannesdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok65-51",
+      "label": "Stefán Guðmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1853
+    }
+  ],
+  "links": [
+    {
+      "source": "bok17-118",
+      "target": "bok63-186",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-55",
+      "target": "bok63-186",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-118",
+      "target": "bok65-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-55",
+      "target": "bok65-51",
+      "type": "parent_of"
+    }
+  ]
+}

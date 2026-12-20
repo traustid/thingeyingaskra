@@ -1,0 +1,62 @@
+{
+  "root_id": "bok37-190",
+  "nodes": [
+    {
+      "id": "bok37-190",
+      "label": "Jón Finnbogason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok13-40",
+      "label": "Finnbogi Sveinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok55-53",
+      "label": "Páll Finnbogason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok57-44",
+      "label": "Sesselja Finnbogadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok13-135",
+      "label": "Friðfinnur Finnbogason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1802
+    }
+  ],
+  "links": [
+    {
+      "source": "bok13-40",
+      "target": "bok37-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-40",
+      "target": "bok55-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-40",
+      "target": "bok57-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-40",
+      "target": "bok13-135",
+      "type": "parent_of"
+    }
+  ]
+}

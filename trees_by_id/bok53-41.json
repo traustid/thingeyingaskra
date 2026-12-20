@@ -1,0 +1,50 @@
+{
+  "root_id": "bok53-41",
+  "nodes": [
+    {
+      "id": "bok53-41",
+      "label": "Nikólína Sigurjóna Sölvadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1888
+    },
+    {
+      "id": "bok65-251",
+      "label": "Anna Steinunn Einarsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok32-141",
+      "label": "Ingibjörg Sölvadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok25-270",
+      "label": "Vilborg Halldóra Sölvadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1884
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-251",
+      "target": "bok53-41",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-251",
+      "target": "bok32-141",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-251",
+      "target": "bok25-270",
+      "type": "parent_of"
+    }
+  ]
+}

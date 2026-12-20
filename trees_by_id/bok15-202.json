@@ -1,0 +1,113 @@
+{
+  "root_id": "bok15-202",
+  "nodes": [
+    {
+      "id": "bok15-202",
+      "label": "Guðfinna Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok71-133",
+      "label": "Þorsteinn Þorsteinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok15-189",
+      "label": "Guðfinna Sigfúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok18-232",
+      "label": "Guðný Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok54-185",
+      "label": "Ólöf Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok52-137",
+      "label": "María Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok57-169",
+      "label": "Sigfús Þorkelsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1740
+    },
+    {
+      "id": "bok65-305",
+      "label": "Steinunn Ólafsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1760
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-133",
+      "target": "bok15-202",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-189",
+      "target": "bok15-202",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-133",
+      "target": "bok18-232",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-133",
+      "target": "bok54-185",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-133",
+      "target": "bok52-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-189",
+      "target": "bok18-232",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-189",
+      "target": "bok54-185",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-189",
+      "target": "bok52-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-169",
+      "target": "bok15-189",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-305",
+      "target": "bok15-189",
+      "type": "parent_of"
+    }
+  ]
+}

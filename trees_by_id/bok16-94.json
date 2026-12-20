@@ -1,0 +1,190 @@
+{
+  "root_id": "bok16-94",
+  "nodes": [
+    {
+      "id": "bok16-94",
+      "label": "Guðlaugur Sigurðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok62-201",
+      "label": "Sigurður Þorgrímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok59-228",
+      "label": "Sigríður Þorsteinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok71-112",
+      "label": "Þorsteinn Sigurðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok3-38",
+      "label": "Anna Sigurðardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok70-57",
+      "label": "Þorgrímur Brandsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok58-108",
+      "label": "Sigríður Gísladóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok71-131",
+      "label": "Þorsteinn Þorsteinsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok20-96",
+      "label": "Guðrún Halldórsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1783
+    },
+    {
+      "id": "bok69-155",
+      "label": "Þóra Sigurðardóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1728
+    },
+    {
+      "id": "bok71-67",
+      "label": "Þorsteinn Jónsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok22-135",
+      "label": "Guðrún Oddsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok53-110",
+      "label": "Oddur Þorsteinsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok24-55",
+      "label": "Guðrún Þorsteinsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1793
+    }
+  ],
+  "links": [
+    {
+      "source": "bok62-201",
+      "target": "bok16-94",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-228",
+      "target": "bok16-94",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-201",
+      "target": "bok71-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-201",
+      "target": "bok3-38",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-228",
+      "target": "bok71-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-228",
+      "target": "bok3-38",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-57",
+      "target": "bok62-201",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-108",
+      "target": "bok62-201",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-131",
+      "target": "bok59-228",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-96",
+      "target": "bok59-228",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-155",
+      "target": "bok70-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-67",
+      "target": "bok71-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-135",
+      "target": "bok71-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-67",
+      "target": "bok53-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-67",
+      "target": "bok24-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-135",
+      "target": "bok53-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-135",
+      "target": "bok24-55",
+      "type": "parent_of"
+    }
+  ]
+}

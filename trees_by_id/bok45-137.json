@@ -1,0 +1,62 @@
+{
+  "root_id": "bok45-137",
+  "nodes": [
+    {
+      "id": "bok45-137",
+      "label": "Kristín Hinriksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok37-89",
+      "label": "Jón Bergsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1746
+    },
+    {
+      "id": "bok67-12",
+      "label": "Tómas Árnason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok7-48",
+      "label": "Bergur Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok64-249",
+      "label": "Sólborg Tómasdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1809
+    }
+  ],
+  "links": [
+    {
+      "source": "bok45-137",
+      "target": "bok37-89",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok45-137",
+      "target": "bok67-12",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok45-137",
+      "target": "bok7-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-137",
+      "target": "bok64-249",
+      "type": "parent_of"
+    }
+  ]
+}

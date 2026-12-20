@@ -1,0 +1,170 @@
+{
+  "root_id": "bok63-115",
+  "nodes": [
+    {
+      "id": "bok63-115",
+      "label": "Sigurjón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok21-134",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok21-140",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok59-225",
+      "label": "Sigríður Þorsteinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok65-286",
+      "label": "Steinunn Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok5-106",
+      "label": "Ásmundur Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok45-177",
+      "label": "Kristín Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok48-43",
+      "label": "Kristján Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok60-268",
+      "label": "Sigurborg Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok71-130",
+      "label": "Þorsteinn Þorsteinsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1752
+    },
+    {
+      "id": "bok65-304",
+      "label": "Steinunn Ólafsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1756
+    },
+    {
+      "id": "bok56-62",
+      "label": "Randíður Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok48-156",
+      "label": "Kristján Sigtryggsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1877
+    },
+    {
+      "id": "bok60-57",
+      "label": "Sigtryggur Sigurjónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1872
+    }
+  ],
+  "links": [
+    {
+      "source": "bok63-115",
+      "target": "bok21-134",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok63-115",
+      "target": "bok21-140",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok59-225",
+      "target": "bok63-115",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-225",
+      "target": "bok65-286",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-225",
+      "target": "bok5-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-225",
+      "target": "bok45-177",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-225",
+      "target": "bok48-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-225",
+      "target": "bok60-268",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-130",
+      "target": "bok59-225",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-304",
+      "target": "bok59-225",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-115",
+      "target": "bok56-62",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-115",
+      "target": "bok48-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-62",
+      "target": "bok60-57",
+      "type": "parent_of"
+    }
+  ]
+}

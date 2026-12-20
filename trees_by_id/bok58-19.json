@@ -1,0 +1,50 @@
+{
+  "root_id": "bok58-19",
+  "nodes": [
+    {
+      "id": "bok58-19",
+      "label": "Sigríður Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok54-174",
+      "label": "Ólöf Tómasdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1738
+    },
+    {
+      "id": "bok54-52",
+      "label": "Ólöf Árnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok54-53",
+      "label": "Ólöf Árnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1776
+    }
+  ],
+  "links": [
+    {
+      "source": "bok54-174",
+      "target": "bok58-19",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-174",
+      "target": "bok54-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-174",
+      "target": "bok54-53",
+      "type": "parent_of"
+    }
+  ]
+}

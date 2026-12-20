@@ -1,0 +1,62 @@
+{
+  "root_id": "bok70-192",
+  "nodes": [
+    {
+      "id": "bok70-192",
+      "label": "Þórður Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok57-53",
+      "label": "Sesselja Hálfdanardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok23-26",
+      "label": "Guðrún Pálsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1723
+    },
+    {
+      "id": "bok16-39",
+      "label": "Guðlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok25-297",
+      "label": "Hálfdan Þórðarson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1793
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-192",
+      "target": "bok57-53",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok23-26",
+      "target": "bok70-192",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-26",
+      "target": "bok16-39",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-192",
+      "target": "bok25-297",
+      "type": "parent_of"
+    }
+  ]
+}

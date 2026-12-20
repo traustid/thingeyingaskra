@@ -1,0 +1,74 @@
+{
+  "root_id": "bok65-188",
+  "nodes": [
+    {
+      "id": "bok65-188",
+      "label": "Stefanía Stefánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok65-164",
+      "label": "Stefán Þórðarson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok56-46",
+      "label": "Ragnhildur Ólafsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok53-195",
+      "label": "Ólafur Ólafsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok45-210",
+      "label": "Kristín Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok56-48",
+      "label": "Ragnhildur Tómasdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1733
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-164",
+      "target": "bok65-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-46",
+      "target": "bok65-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-195",
+      "target": "bok56-46",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-210",
+      "target": "bok56-46",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-48",
+      "target": "bok45-210",
+      "type": "parent_of"
+    }
+  ]
+}

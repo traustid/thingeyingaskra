@@ -1,0 +1,50 @@
+{
+  "root_id": "bok52-87",
+  "nodes": [
+    {
+      "id": "bok52-87",
+      "label": "María Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok60-235",
+      "label": "Sigurbjörn Jóhannsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok33-133",
+      "label": "Jakobína Sigurbjörnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1883
+    },
+    {
+      "id": "bok63-137",
+      "label": "Sigurjón Sigurbjörnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1886
+    }
+  ],
+  "links": [
+    {
+      "source": "bok52-87",
+      "target": "bok60-235",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok52-87",
+      "target": "bok33-133",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-87",
+      "target": "bok63-137",
+      "type": "parent_of"
+    }
+  ]
+}

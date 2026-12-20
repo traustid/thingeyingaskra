@@ -1,0 +1,62 @@
+{
+  "root_id": "bok33-174",
+  "nodes": [
+    {
+      "id": "bok33-174",
+      "label": "Kristján Jens Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok38-69",
+      "label": "Jón Guðvarðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok47-68",
+      "label": "Kristjana Jensdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok24-82",
+      "label": "Guðvarður Björnsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok8-56",
+      "label": "Björg Hrólfsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1796
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-69",
+      "target": "bok33-174",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-68",
+      "target": "bok33-174",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-82",
+      "target": "bok38-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-56",
+      "target": "bok38-69",
+      "type": "parent_of"
+    }
+  ]
+}

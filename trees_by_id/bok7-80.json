@@ -1,0 +1,86 @@
+{
+  "root_id": "bok7-80",
+  "nodes": [
+    {
+      "id": "bok7-80",
+      "label": "Bjarni Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok27-108",
+      "label": "Helga Jóhannesdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok4-39",
+      "label": "Árni Einarsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok31-120",
+      "label": "Ingibjörg Bjarnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok7-137",
+      "label": "Bjarni Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1745
+    },
+    {
+      "id": "bok28-36",
+      "label": "Helga Pálsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1742
+    },
+    {
+      "id": "bok4-29",
+      "label": "Árni Bjarnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1834
+    }
+  ],
+  "links": [
+    {
+      "source": "bok7-80",
+      "target": "bok27-108",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok4-39",
+      "target": "bok7-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-120",
+      "target": "bok7-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-137",
+      "target": "bok31-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-36",
+      "target": "bok31-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-80",
+      "target": "bok4-29",
+      "type": "parent_of"
+    }
+  ]
+}

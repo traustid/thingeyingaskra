@@ -1,0 +1,103 @@
+{
+  "root_id": "bok72-122",
+  "nodes": [
+    {
+      "id": "bok72-122",
+      "label": "Þuríður Þórðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok62-107",
+      "label": "Sigurður Ólafsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok70-193",
+      "label": "Þórður Jónsson.",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok64-326",
+      "label": "Sólveig Vigfúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok17-128",
+      "label": "Guðmundur Þórðarson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok41-182",
+      "label": "Jón Sigurðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok18-211",
+      "label": "Guðný Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok16-120",
+      "label": "Guðleif Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1842
+    }
+  ],
+  "links": [
+    {
+      "source": "bok72-122",
+      "target": "bok62-107",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok70-193",
+      "target": "bok72-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-326",
+      "target": "bok72-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-193",
+      "target": "bok17-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-326",
+      "target": "bok17-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-122",
+      "target": "bok41-182",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-122",
+      "target": "bok18-211",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-122",
+      "target": "bok16-120",
+      "type": "parent_of"
+    }
+  ]
+}

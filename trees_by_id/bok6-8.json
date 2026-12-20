@@ -1,0 +1,132 @@
+{
+  "root_id": "bok6-8",
+  "nodes": [
+    {
+      "id": "bok6-8",
+      "label": "Baldvin Sveinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok66-176",
+      "label": "Sveinn Tómasson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok10-97",
+      "label": "Dýrleif Jóhannesdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok66-171",
+      "label": "Sveinn Sveinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok41-256",
+      "label": "Jón Sveinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok36-20",
+      "label": "Jóhannes Árnason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok12-30",
+      "label": "Elín Guðmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok59-180",
+      "label": "Sigríður Sörensdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1736
+    },
+    {
+      "id": "bok58-18",
+      "label": "Sigríður Árnadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok72-11",
+      "label": "Þuríður Ánadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1767
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-176",
+      "target": "bok6-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-97",
+      "target": "bok6-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-176",
+      "target": "bok66-171",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-176",
+      "target": "bok41-256",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-97",
+      "target": "bok66-171",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-97",
+      "target": "bok41-256",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-20",
+      "target": "bok10-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-30",
+      "target": "bok10-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-180",
+      "target": "bok36-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-180",
+      "target": "bok58-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-180",
+      "target": "bok72-11",
+      "type": "parent_of"
+    }
+  ]
+}

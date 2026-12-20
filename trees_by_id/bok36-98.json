@@ -1,0 +1,72 @@
+{
+  "root_id": "bok36-98",
+  "nodes": [
+    {
+      "id": "bok36-98",
+      "label": "Jóhannes Jóhannesson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok36-43",
+      "label": "Jóhannes Gíslason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok20-65",
+      "label": "Guðrún Guðmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok64-203",
+      "label": "Soffía Jóhannesdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok26-193",
+      "label": "Hans Árni Jóhannesson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1853
+    }
+  ],
+  "links": [
+    {
+      "source": "bok36-43",
+      "target": "bok36-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-65",
+      "target": "bok36-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-43",
+      "target": "bok64-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-43",
+      "target": "bok26-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-65",
+      "target": "bok64-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-65",
+      "target": "bok26-193",
+      "type": "parent_of"
+    }
+  ]
+}

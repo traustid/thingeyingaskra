@@ -1,0 +1,62 @@
+{
+  "root_id": "bok36-169",
+  "nodes": [
+    {
+      "id": "bok36-169",
+      "label": "Jóhannes Ólafsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok58-302",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok47-69",
+      "label": "Kristjana Karólína Jóhannesdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok26-239",
+      "label": "Haraldur Valdimar Jóhannesson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok43-68",
+      "label": "Jónína Sigurbjörg Jóhannesdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1861
+    }
+  ],
+  "links": [
+    {
+      "source": "bok36-169",
+      "target": "bok58-302",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok36-169",
+      "target": "bok47-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-169",
+      "target": "bok26-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-169",
+      "target": "bok43-68",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "root_id": "bok20-131",
+  "nodes": [
+    {
+      "id": "bok20-131",
+      "label": "Guðrún Hrólfsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok14-156",
+      "label": "Grímur Bjarnason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok30-221",
+      "label": "Hrólfur Þórðarson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1754
+    },
+    {
+      "id": "bok70-125",
+      "label": "Þorlákur Hrólfsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok30-216",
+      "label": "Hrólfur Hrólfsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok57-60",
+      "label": "Sesselja Hrólfsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok15-217",
+      "label": "Guðjón Grímsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1813
+    }
+  ],
+  "links": [
+    {
+      "source": "bok20-131",
+      "target": "bok14-156",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok30-221",
+      "target": "bok20-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-221",
+      "target": "bok70-125",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-221",
+      "target": "bok30-216",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-221",
+      "target": "bok57-60",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-131",
+      "target": "bok15-217",
+      "type": "parent_of"
+    }
+  ]
+}

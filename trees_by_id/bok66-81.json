@@ -1,0 +1,38 @@
+{
+  "root_id": "bok66-81",
+  "nodes": [
+    {
+      "id": "bok66-81",
+      "label": "Svava Björnsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok5-109",
+      "label": "Kristján Ásmundur Kristjánsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok1-226",
+      "label": "Alfreð Ásmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1898
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-81",
+      "target": "bok5-109",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok66-81",
+      "target": "bok1-226",
+      "type": "parent_of"
+    }
+  ]
+}

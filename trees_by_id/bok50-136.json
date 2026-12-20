@@ -1,0 +1,38 @@
+{
+  "root_id": "bok50-136",
+  "nodes": [
+    {
+      "id": "bok50-136",
+      "label": "Magnús Þorláksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok70-129",
+      "label": "Þorlákur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1735
+    },
+    {
+      "id": "bok45-275",
+      "label": "Kristín Magnúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1753
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-129",
+      "target": "bok50-136",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-275",
+      "target": "bok50-136",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok71-188",
+  "nodes": [
+    {
+      "id": "bok71-188",
+      "label": "Þórunn Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok11-149",
+      "label": "Eiríkur Halldórsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok8-100",
+      "label": "Björg Sigríður Anna Eiríksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1865
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-188",
+      "target": "bok11-149",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok71-188",
+      "target": "bok8-100",
+      "type": "parent_of"
+    }
+  ]
+}

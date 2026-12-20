@@ -1,0 +1,55 @@
+{
+  "root_id": "bok7-113",
+  "nodes": [
+    {
+      "id": "bok7-113",
+      "label": "Bjarni Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok16-132",
+      "label": "Guðmundur Bjarnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok24-38",
+      "label": "Guðrún Þorkelsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok31-151",
+      "label": "Ingibjörg Guðmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1848
+    }
+  ],
+  "links": [
+    {
+      "source": "bok16-132",
+      "target": "bok7-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-38",
+      "target": "bok7-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-132",
+      "target": "bok31-151",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-38",
+      "target": "bok31-151",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok9-50",
+  "nodes": [
+    {
+      "id": "bok9-50",
+      "label": "Björn Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok35-167",
+      "label": "Jóhanna Þórarinsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok35-122",
+      "label": "Jóhanna María Björnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok2-83",
+      "label": "Anna Jónasína Björnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1857
+    }
+  ],
+  "links": [
+    {
+      "source": "bok9-50",
+      "target": "bok35-167",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok9-50",
+      "target": "bok35-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-50",
+      "target": "bok2-83",
+      "type": "parent_of"
+    }
+  ]
+}

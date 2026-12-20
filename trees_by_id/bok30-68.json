@@ -1,0 +1,50 @@
+{
+  "root_id": "bok30-68",
+  "nodes": [
+    {
+      "id": "bok30-68",
+      "label": "Hólmfríður Hinriksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok62-36",
+      "label": "Sigurður Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok1-98",
+      "label": "Aðalbjörg Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok41-185",
+      "label": "Jón Sigurðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1868
+    }
+  ],
+  "links": [
+    {
+      "source": "bok30-68",
+      "target": "bok62-36",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok30-68",
+      "target": "bok1-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-68",
+      "target": "bok41-185",
+      "type": "parent_of"
+    }
+  ]
+}

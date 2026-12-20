@@ -1,0 +1,74 @@
+{
+  "root_id": "bok1-218",
+  "nodes": [
+    {
+      "id": "bok1-218",
+      "label": "Alexander Þorvarðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok32-41",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok45-9",
+      "label": "Kristín Alexandersdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok31-86",
+      "label": "Ingibjörg Alexandersdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok19-50",
+      "label": "Guðrún Alexandersdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok61-5",
+      "label": "Sigurður Alexandersson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1805
+    }
+  ],
+  "links": [
+    {
+      "source": "bok1-218",
+      "target": "bok32-41",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok1-218",
+      "target": "bok45-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-218",
+      "target": "bok31-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-218",
+      "target": "bok19-50",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-218",
+      "target": "bok61-5",
+      "type": "parent_of"
+    }
+  ]
+}

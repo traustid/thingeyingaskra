@@ -1,0 +1,38 @@
+{
+  "root_id": "bok19-107",
+  "nodes": [
+    {
+      "id": "bok19-107",
+      "label": "Guðrún Benjamínsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok6-250",
+      "label": "Benjamín Egilsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1779
+    },
+    {
+      "id": "bok71-180",
+      "label": "Þórunn Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1773
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-250",
+      "target": "bok19-107",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-180",
+      "target": "bok19-107",
+      "type": "parent_of"
+    }
+  ]
+}

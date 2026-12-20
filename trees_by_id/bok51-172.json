@@ -1,0 +1,50 @@
+{
+  "root_id": "bok51-172",
+  "nodes": [
+    {
+      "id": "bok51-172",
+      "label": "Margrét Sigmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1740
+    },
+    {
+      "id": "bok70-190",
+      "label": "Þórður Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1739
+    },
+    {
+      "id": "bok70-80",
+      "label": "Þorgrímur Þórðarson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok60-265",
+      "label": "Sigurbjörn Þorgrímsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1829
+    }
+  ],
+  "links": [
+    {
+      "source": "bok51-172",
+      "target": "bok70-190",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok51-172",
+      "target": "bok70-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-80",
+      "target": "bok60-265",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok64-200",
+  "nodes": [
+    {
+      "id": "bok64-200",
+      "label": "Soffía Halldórsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok10-88",
+      "label": "Dóróthea Nikulásdóttir Buch",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok53-42",
+      "label": "Nikulás Buch",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1754
+    }
+  ],
+  "links": [
+    {
+      "source": "bok10-88",
+      "target": "bok64-200",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-42",
+      "target": "bok10-88",
+      "type": "parent_of"
+    }
+  ]
+}

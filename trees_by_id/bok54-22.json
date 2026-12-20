@@ -1,0 +1,50 @@
+{
+  "root_id": "bok54-22",
+  "nodes": [
+    {
+      "id": "bok54-22",
+      "label": "Óli Theodór Sigfússon Schulesen",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok57-163",
+      "label": "Sigfús Skúlason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok26-195",
+      "label": "Hans Árni Skúlason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok64-135",
+      "label": "Skúli Tómasson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1775
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-163",
+      "target": "bok54-22",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-163",
+      "target": "bok26-195",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-135",
+      "target": "bok57-163",
+      "type": "parent_of"
+    }
+  ]
+}

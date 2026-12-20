@@ -1,0 +1,55 @@
+{
+  "root_id": "bok52-206",
+  "nodes": [
+    {
+      "id": "bok52-206",
+      "label": "Mundiana Steinlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok38-71",
+      "label": "Jón Tryggvi Guðmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok18-182",
+      "label": "Guðný Margrét Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok4-86",
+      "label": "Árni Jakobsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1891
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-71",
+      "target": "bok52-206",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-182",
+      "target": "bok52-206",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-71",
+      "target": "bok4-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-182",
+      "target": "bok4-86",
+      "type": "parent_of"
+    }
+  ]
+}

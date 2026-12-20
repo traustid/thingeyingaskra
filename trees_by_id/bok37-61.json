@@ -1,0 +1,98 @@
+{
+  "root_id": "bok37-61",
+  "nodes": [
+    {
+      "id": "bok37-61",
+      "label": "Jón Ásmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok19-159",
+      "label": "Guðrún Björnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok21-62",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1740
+    },
+    {
+      "id": "bok16-69",
+      "label": "Guðlaugur Ásmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok70-91",
+      "label": "Þorkell Ásmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok9-41",
+      "label": "Björn Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok63-220",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok60-249",
+      "label": "Sigurbjörn Kristjánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1837
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-61",
+      "target": "bok19-159",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok21-62",
+      "target": "bok37-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-62",
+      "target": "bok16-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-62",
+      "target": "bok70-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-61",
+      "target": "bok9-41",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-61",
+      "target": "bok63-220",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-220",
+      "target": "bok60-249",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "root_id": "bok66-63",
+  "nodes": [
+    {
+      "id": "bok66-63",
+      "label": "Svanhildur Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok37-100",
+      "label": "Jón Bjarnason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok20-90",
+      "label": "Guðrún Halldórsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1734
+    },
+    {
+      "id": "bok69-198",
+      "label": "Þórarinn Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok39-104",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok10-15",
+      "label": "Daníel Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok62-11",
+      "label": "Sigurður Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1787
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-63",
+      "target": "bok37-100",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok20-90",
+      "target": "bok66-63",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-90",
+      "target": "bok69-198",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-90",
+      "target": "bok39-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-90",
+      "target": "bok10-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-90",
+      "target": "bok62-11",
+      "type": "parent_of"
+    }
+  ]
+}

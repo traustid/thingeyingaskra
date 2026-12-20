@@ -1,0 +1,62 @@
+{
+  "root_id": "bok39-138",
+  "nodes": [
+    {
+      "id": "bok39-138",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok22-47",
+      "label": "Guðrún Jónasdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok22-66",
+      "label": "Guðrún Jónasdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": null
+    },
+    {
+      "id": "bok71-77",
+      "label": "Þorsteinn Halldór Guðmundur Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok52-67",
+      "label": "María Jónasdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1842
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-138",
+      "target": "bok22-47",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-138",
+      "target": "bok22-66",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-138",
+      "target": "bok71-77",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-138",
+      "target": "bok52-67",
+      "type": "parent_of"
+    }
+  ]
+}

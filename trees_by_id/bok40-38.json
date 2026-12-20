@@ -1,0 +1,38 @@
+{
+  "root_id": "bok40-38",
+  "nodes": [
+    {
+      "id": "bok40-38",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok11-96",
+      "label": "Einar Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok71-88",
+      "label": "Þorsteinn Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1888
+    }
+  ],
+  "links": [
+    {
+      "source": "bok40-38",
+      "target": "bok11-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok40-38",
+      "target": "bok71-88",
+      "type": "parent_of"
+    }
+  ]
+}

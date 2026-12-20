@@ -1,0 +1,98 @@
+{
+  "root_id": "bok51-126",
+  "nodes": [
+    {
+      "id": "bok51-126",
+      "label": "Margrét Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok11-75",
+      "label": "Einar Jóhannesson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok1-28",
+      "label": "Aðalbjörg Einarsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok51-57",
+      "label": "Margrét Guðmundsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok20-47",
+      "label": "Guðrún Guðmundsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok15-149",
+      "label": "Guðfinna Guðmundsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok64-170",
+      "label": "Snorri Guðmundsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok51-48",
+      "label": "Margrét Guðmundsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1868
+    }
+  ],
+  "links": [
+    {
+      "source": "bok51-126",
+      "target": "bok11-75",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok51-126",
+      "target": "bok1-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-28",
+      "target": "bok51-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-28",
+      "target": "bok20-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-28",
+      "target": "bok15-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-28",
+      "target": "bok64-170",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-28",
+      "target": "bok51-48",
+      "type": "parent_of"
+    }
+  ]
+}

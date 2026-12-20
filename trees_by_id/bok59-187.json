@@ -1,0 +1,38 @@
+{
+  "root_id": "bok59-187",
+  "nodes": [
+    {
+      "id": "bok59-187",
+      "label": "Sigríður Tómasdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok67-26",
+      "label": "Tómas Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok23-172",
+      "label": "Guðrún Tómasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1831
+    }
+  ],
+  "links": [
+    {
+      "source": "bok67-26",
+      "target": "bok59-187",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok67-26",
+      "target": "bok23-172",
+      "type": "parent_of"
+    }
+  ]
+}

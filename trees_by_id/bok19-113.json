@@ -1,0 +1,89 @@
+{
+  "root_id": "bok19-113",
+  "nodes": [
+    {
+      "id": "bok19-113",
+      "label": "Guðrún Bessadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok7-63",
+      "label": "Bessi Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok70-283",
+      "label": "Þórlaug Gunnarsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok70-282",
+      "label": "Þórlaug Bessadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok26-9",
+      "label": "Hallfríður Bessadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok37-92",
+      "label": "Jón Bessason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1802
+    }
+  ],
+  "links": [
+    {
+      "source": "bok7-63",
+      "target": "bok19-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-283",
+      "target": "bok19-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-63",
+      "target": "bok70-282",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-63",
+      "target": "bok26-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-63",
+      "target": "bok37-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-283",
+      "target": "bok70-282",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-283",
+      "target": "bok26-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-283",
+      "target": "bok37-92",
+      "type": "parent_of"
+    }
+  ]
+}

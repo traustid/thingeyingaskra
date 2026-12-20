@@ -1,0 +1,74 @@
+{
+  "root_id": "bok52-56",
+  "nodes": [
+    {
+      "id": "bok52-56",
+      "label": "María Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok23-163",
+      "label": "Guðrún Tómasdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1734
+    },
+    {
+      "id": "bok20-110",
+      "label": "Guðrún Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok26-84",
+      "label": "Hallgrímur Hallgrímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok72-42",
+      "label": "Þuríður Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok4-71",
+      "label": "Árni Hallgrímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1774
+    }
+  ],
+  "links": [
+    {
+      "source": "bok23-163",
+      "target": "bok52-56",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-163",
+      "target": "bok20-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-163",
+      "target": "bok26-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-163",
+      "target": "bok72-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-163",
+      "target": "bok4-71",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok32-277",
+  "nodes": [
+    {
+      "id": "bok32-277",
+      "label": "Ingveldur Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok16-125",
+      "label": "Guðmundur Andrésson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok61-86",
+      "label": "Sigurður Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok13-30",
+      "label": "Finnbogi Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1797
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-277",
+      "target": "bok16-125",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok32-277",
+      "target": "bok61-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-277",
+      "target": "bok13-30",
+      "type": "parent_of"
+    }
+  ]
+}

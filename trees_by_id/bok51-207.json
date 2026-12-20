@@ -1,0 +1,50 @@
+{
+  "root_id": "bok51-207",
+  "nodes": [
+    {
+      "id": "bok51-207",
+      "label": "Margrét Þorgrímsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok19-32",
+      "label": "Guðríður Pétursdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok6-203",
+      "label": "Benedikt Pétur Þorgrímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok3-29",
+      "label": "Anna Sigríður Þorgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1845
+    }
+  ],
+  "links": [
+    {
+      "source": "bok19-32",
+      "target": "bok51-207",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-32",
+      "target": "bok6-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-32",
+      "target": "bok3-29",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "root_id": "bok60-8",
+  "nodes": [
+    {
+      "id": "bok60-8",
+      "label": "Sigtryggur Ágústsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok24-63",
+      "label": "Guðrún Þorsteinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok66-77",
+      "label": "Svava Ágústsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok64-122",
+      "label": "Skúli Ágústsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok71-117",
+      "label": "Þorsteinn Sæmundsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok22-36",
+      "label": "Guðrún Jóhannesdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok36-67",
+      "label": "Jóhannes Halldórsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1781
+    }
+  ],
+  "links": [
+    {
+      "source": "bok24-63",
+      "target": "bok60-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-63",
+      "target": "bok66-77",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-63",
+      "target": "bok64-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-117",
+      "target": "bok24-63",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-36",
+      "target": "bok24-63",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-67",
+      "target": "bok22-36",
+      "type": "parent_of"
+    }
+  ]
+}

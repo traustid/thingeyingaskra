@@ -1,0 +1,62 @@
+{
+  "root_id": "bok62-166",
+  "nodes": [
+    {
+      "id": "bok62-166",
+      "label": "Sigurður Sigurjónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok27-42",
+      "label": "Helga Salóme Davíðsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok51-184",
+      "label": "Margrét Regína Sigurjónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": null
+    },
+    {
+      "id": "bok10-66",
+      "label": "Davíð Salómonsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok63-193",
+      "label": "Sigurlaug Indriðadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1807
+    }
+  ],
+  "links": [
+    {
+      "source": "bok27-42",
+      "target": "bok62-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-42",
+      "target": "bok51-184",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-66",
+      "target": "bok27-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-193",
+      "target": "bok27-42",
+      "type": "parent_of"
+    }
+  ]
+}

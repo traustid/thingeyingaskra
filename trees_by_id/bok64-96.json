@@ -1,0 +1,74 @@
+{
+  "root_id": "bok64-96",
+  "nodes": [
+    {
+      "id": "bok64-96",
+      "label": "Kristinn Sigurvin Edilsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1877
+    },
+    {
+      "id": "bok10-113",
+      "label": "Edilon Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok21-197",
+      "label": "Guðrún Lovísa Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok59-211",
+      "label": "Sigríður Þorkelsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok70-105",
+      "label": "Þorkell Magnússon",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok48-215",
+      "label": "Kristján Þorkelsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1833
+    }
+  ],
+  "links": [
+    {
+      "source": "bok10-113",
+      "target": "bok64-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-197",
+      "target": "bok64-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-211",
+      "target": "bok10-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-105",
+      "target": "bok59-211",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-105",
+      "target": "bok48-215",
+      "type": "parent_of"
+    }
+  ]
+}

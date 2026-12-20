@@ -1,0 +1,188 @@
+{
+  "root_id": "bok64-258",
+  "nodes": [
+    {
+      "id": "bok64-258",
+      "label": "Sólveig Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok4-173",
+      "label": "Árni Stefánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok2-8",
+      "label": "Anna Árnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok4-43",
+      "label": "Árni Eyjólfsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok58-163",
+      "label": "Sigríður Hallgrímsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok26-60",
+      "label": "Hallgrímur Björnsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok32-278",
+      "label": "Ingveldur Þórarinsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok26-86",
+      "label": "Hallgrímur Hallgrímsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok20-106",
+      "label": "Guðrún Hallgrímsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok25-284",
+      "label": "Hálfdán Hallgrímsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok69-192",
+      "label": "Þórarinn Hallgrímsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok42-70",
+      "label": "Jónas Hallgrímsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok32-262",
+      "label": "Ingveldur Hallgrímsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1803
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-173",
+      "target": "bok64-258",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-8",
+      "target": "bok64-258",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-43",
+      "target": "bok2-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-163",
+      "target": "bok2-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-60",
+      "target": "bok58-163",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-278",
+      "target": "bok58-163",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-60",
+      "target": "bok26-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-60",
+      "target": "bok20-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-60",
+      "target": "bok25-284",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-60",
+      "target": "bok69-192",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-60",
+      "target": "bok42-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-60",
+      "target": "bok32-262",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-278",
+      "target": "bok26-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-278",
+      "target": "bok20-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-278",
+      "target": "bok25-284",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-278",
+      "target": "bok69-192",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-278",
+      "target": "bok42-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-278",
+      "target": "bok32-262",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "root_id": "bok1-167",
+  "nodes": [
+    {
+      "id": "bok1-167",
+      "label": "Ágúst Jónasson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok42-42",
+      "label": "Jónas Egilsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok12-31",
+      "label": "Elín Guðmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok43-199",
+      "label": "Júlíana Jónasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1857
+    }
+  ],
+  "links": [
+    {
+      "source": "bok42-42",
+      "target": "bok1-167",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-31",
+      "target": "bok1-167",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-42",
+      "target": "bok43-199",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-31",
+      "target": "bok43-199",
+      "type": "parent_of"
+    }
+  ]
+}

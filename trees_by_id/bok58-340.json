@@ -1,0 +1,55 @@
+{
+  "root_id": "bok58-340",
+  "nodes": [
+    {
+      "id": "bok58-340",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok39-188",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok54-184",
+      "label": "Ólöf Þorsteinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok44-256",
+      "label": "Kristbjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1858
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-188",
+      "target": "bok58-340",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-184",
+      "target": "bok58-340",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-188",
+      "target": "bok44-256",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-184",
+      "target": "bok44-256",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "root_id": "bok68-20",
+  "nodes": [
+    {
+      "id": "bok68-20",
+      "label": "Valgerður Kristjánsdóttir Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok68-248",
+      "label": "Vilhjálmur Þorsteinsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok11-17",
+      "label": "Einar Ásmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok24-90",
+      "label": "Gunnar Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok24-188",
+      "label": "Guttormur Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok5-91",
+      "label": "Ásmundur Gíslason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok19-142",
+      "label": "Guðrún Björnsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok14-67",
+      "label": "Gísli Ásmundsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1750
+    },
+    {
+      "id": "bok25-214",
+      "label": "Halldóra Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok19-227",
+      "label": "Guðrún Engilbertsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok42-22",
+      "label": "Jóna Vilhjálmsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1881
+    },
+    {
+      "id": "bok33-148",
+      "label": "Jakobína Vilhjálmsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1884
+    },
+    {
+      "id": "bok11-130",
+      "label": "Einar Vilhjálmsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok71-123",
+      "label": "Þorsteinn Vilhjálmsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1894
+    }
+  ],
+  "links": [
+    {
+      "source": "bok68-20",
+      "target": "bok68-248",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-17",
+      "target": "bok68-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-17",
+      "target": "bok24-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-17",
+      "target": "bok24-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-91",
+      "target": "bok11-17",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-142",
+      "target": "bok11-17",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-67",
+      "target": "bok5-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-214",
+      "target": "bok5-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-227",
+      "target": "bok19-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-20",
+      "target": "bok42-22",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-20",
+      "target": "bok33-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-20",
+      "target": "bok11-130",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-20",
+      "target": "bok71-123",
+      "type": "parent_of"
+    }
+  ]
+}

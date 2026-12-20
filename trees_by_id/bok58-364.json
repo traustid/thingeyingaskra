@@ -1,0 +1,62 @@
+{
+  "root_id": "bok58-364",
+  "nodes": [
+    {
+      "id": "bok58-364",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1898
+    },
+    {
+      "id": "bok65-189",
+      "label": "Stefanía Stefánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok8-77",
+      "label": "Björg Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok1-137",
+      "label": "Jónína Aðalheiður Vilborg Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok58-365",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1900
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-189",
+      "target": "bok58-364",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-189",
+      "target": "bok8-77",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-189",
+      "target": "bok1-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-189",
+      "target": "bok58-365",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "root_id": "bok12-111",
+  "nodes": [
+    {
+      "id": "bok12-111",
+      "label": "Kristín Elína Helgadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1882
+    },
+    {
+      "id": "bok28-130",
+      "label": "Helgi Benediktsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok59-22",
+      "label": "Sigríður Kristjánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok19-17",
+      "label": "Guðríður Helgadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1879
+    },
+    {
+      "id": "bok26-157",
+      "label": "Hallur Helgason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1884
+    },
+    {
+      "id": "bok46-160",
+      "label": "Kristján Björnsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok52-99",
+      "label": "María Kristjánsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1826
+    }
+  ],
+  "links": [
+    {
+      "source": "bok28-130",
+      "target": "bok12-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-22",
+      "target": "bok12-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-130",
+      "target": "bok19-17",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-130",
+      "target": "bok26-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-22",
+      "target": "bok19-17",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-22",
+      "target": "bok26-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-160",
+      "target": "bok59-22",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-99",
+      "target": "bok59-22",
+      "type": "parent_of"
+    }
+  ]
+}

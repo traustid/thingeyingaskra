@@ -1,0 +1,134 @@
+{
+  "root_id": "bok16-181",
+  "nodes": [
+    {
+      "id": "bok16-181",
+      "label": "Guðmundur Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok19-161",
+      "label": "Guðrún Björnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok17-104",
+      "label": "Guðmundur Pétursson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok68-139",
+      "label": "Vigfús Guðmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok15-53",
+      "label": "Guðbjörg Guðmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok55-177",
+      "label": "Pétur Eiríksson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1728
+    },
+    {
+      "id": "bok31-149",
+      "label": "Ingibjörg Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok27-198",
+      "label": "Helga Kristjánsa Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok17-156",
+      "label": "Guðni Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok72-37",
+      "label": "Þuríður Guðnadóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok30-133",
+      "label": "Hólmfríður Kristjana Guðnadóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1865
+    }
+  ],
+  "links": [
+    {
+      "source": "bok16-181",
+      "target": "bok19-161",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok17-104",
+      "target": "bok16-181",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-104",
+      "target": "bok68-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-104",
+      "target": "bok15-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-177",
+      "target": "bok17-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-181",
+      "target": "bok31-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-181",
+      "target": "bok27-198",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-181",
+      "target": "bok17-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-156",
+      "target": "bok72-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-156",
+      "target": "bok30-133",
+      "type": "parent_of"
+    }
+  ]
+}

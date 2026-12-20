@@ -1,0 +1,67 @@
+{
+  "root_id": "bok71-27",
+  "nodes": [
+    {
+      "id": "bok71-27",
+      "label": "Þorsteinn Eiríksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok11-171",
+      "label": "Eiríkur Þorsteinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok18-142",
+      "label": "Guðný Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok11-140",
+      "label": "Eiríkur Eiríksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok65-161",
+      "label": "Stefán Þorsteinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1852
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-171",
+      "target": "bok71-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-142",
+      "target": "bok71-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-171",
+      "target": "bok11-140",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-142",
+      "target": "bok11-140",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-27",
+      "target": "bok65-161",
+      "type": "parent_of"
+    }
+  ]
+}

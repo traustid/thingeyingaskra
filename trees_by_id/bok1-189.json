@@ -1,0 +1,38 @@
+{
+  "root_id": "bok1-189",
+  "nodes": [
+    {
+      "id": "bok1-189",
+      "label": "Albert Sigursteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok64-41",
+      "label": "Sigursteinn Halldórsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok58-311",
+      "label": "Sigríður Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1834
+    }
+  ],
+  "links": [
+    {
+      "source": "bok64-41",
+      "target": "bok1-189",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-311",
+      "target": "bok1-189",
+      "type": "parent_of"
+    }
+  ]
+}

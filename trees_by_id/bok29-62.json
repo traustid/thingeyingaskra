@@ -1,0 +1,38 @@
+{
+  "root_id": "bok29-62",
+  "nodes": [
+    {
+      "id": "bok29-62",
+      "label": "Hermann Hermannsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok12-114",
+      "label": "Elína Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok61-123",
+      "label": "Sigurður Hermannsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1803
+    }
+  ],
+  "links": [
+    {
+      "source": "bok29-62",
+      "target": "bok12-114",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok29-62",
+      "target": "bok61-123",
+      "type": "parent_of"
+    }
+  ]
+}

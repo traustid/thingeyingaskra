@@ -1,0 +1,62 @@
+{
+  "root_id": "bok22-132",
+  "nodes": [
+    {
+      "id": "bok22-132",
+      "label": "Guðrún Oddsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok53-101",
+      "label": "Oddur Ólafsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok20-69",
+      "label": "Guðrún Guðnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok53-197",
+      "label": "Ólafur Ólafsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok22-136",
+      "label": "Guðrún Oddsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1769
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-101",
+      "target": "bok22-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-69",
+      "target": "bok22-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-197",
+      "target": "bok53-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-136",
+      "target": "bok53-101",
+      "type": "parent_of"
+    }
+  ]
+}

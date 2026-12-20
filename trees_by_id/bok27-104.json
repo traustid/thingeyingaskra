@@ -1,0 +1,62 @@
+{
+  "root_id": "bok27-104",
+  "nodes": [
+    {
+      "id": "bok27-104",
+      "label": "Helga Jóhanna Daníelsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1897
+    },
+    {
+      "id": "bok1-105",
+      "label": "Aðalbjörg Þórðardóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok69-101",
+      "label": "Þóra Daníelsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1892
+    },
+    {
+      "id": "bok37-128",
+      "label": "Jón Daníelsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok37-131",
+      "label": "Jón Daníelsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok1-105",
+      "target": "bok27-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-105",
+      "target": "bok69-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-105",
+      "target": "bok37-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-105",
+      "target": "bok37-131",
+      "type": "parent_of"
+    }
+  ]
+}

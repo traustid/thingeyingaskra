@@ -1,0 +1,38 @@
+{
+  "root_id": "bok37-59",
+  "nodes": [
+    {
+      "id": "bok37-59",
+      "label": "Jón Ásmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1731
+    },
+    {
+      "id": "bok59-183",
+      "label": "Sigríður Tómasdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1734
+    },
+    {
+      "id": "bok67-24",
+      "label": "Tómas Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1770
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-59",
+      "target": "bok59-183",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok37-59",
+      "target": "bok67-24",
+      "type": "parent_of"
+    }
+  ]
+}

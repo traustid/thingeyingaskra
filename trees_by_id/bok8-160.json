@@ -1,0 +1,38 @@
+{
+  "root_id": "bok8-160",
+  "nodes": [
+    {
+      "id": "bok8-160",
+      "label": "Björn Björnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok50-27",
+      "label": "Magnús Björnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok8-162",
+      "label": "Björn Björnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1897
+    }
+  ],
+  "links": [
+    {
+      "source": "bok8-160",
+      "target": "bok50-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-160",
+      "target": "bok8-162",
+      "type": "parent_of"
+    }
+  ]
+}

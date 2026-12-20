@@ -1,0 +1,62 @@
+{
+  "root_id": "bok1-187",
+  "nodes": [
+    {
+      "id": "bok1-187",
+      "label": "Albert Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok21-159",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok69-143",
+      "label": "Þóra Septína Kristjánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok70-271",
+      "label": "Þórir Albertsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok36-11",
+      "label": "Jóhannes Guðni Albertsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1897
+    }
+  ],
+  "links": [
+    {
+      "source": "bok21-159",
+      "target": "bok1-187",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-159",
+      "target": "bok69-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-187",
+      "target": "bok70-271",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-187",
+      "target": "bok36-11",
+      "type": "parent_of"
+    }
+  ]
+}

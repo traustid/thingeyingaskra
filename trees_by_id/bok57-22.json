@@ -1,0 +1,38 @@
+{
+  "root_id": "bok57-22",
+  "nodes": [
+    {
+      "id": "bok57-22",
+      "label": "Salvör Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1751
+    },
+    {
+      "id": "bok50-11",
+      "label": "Magnús Arngrímsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1747
+    },
+    {
+      "id": "bok41-58",
+      "label": "Jón Magnússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1782
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-22",
+      "target": "bok50-11",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok57-22",
+      "target": "bok41-58",
+      "type": "parent_of"
+    }
+  ]
+}

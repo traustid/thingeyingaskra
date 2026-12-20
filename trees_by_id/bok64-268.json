@@ -1,0 +1,38 @@
+{
+  "root_id": "bok64-268",
+  "nodes": [
+    {
+      "id": "bok64-268",
+      "label": "Sólveig Brynjólfsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok67-80",
+      "label": "Ásgeir Tryggvi Jónasson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok65-76",
+      "label": "Stefán Jónasson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    }
+  ],
+  "links": [
+    {
+      "source": "bok64-268",
+      "target": "bok67-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-268",
+      "target": "bok65-76",
+      "type": "parent_of"
+    }
+  ]
+}

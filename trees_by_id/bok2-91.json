@@ -1,0 +1,98 @@
+{
+  "root_id": "bok2-91",
+  "nodes": [
+    {
+      "id": "bok2-91",
+      "label": "Anna Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok37-133",
+      "label": "Jón Davíðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok15-14",
+      "label": "Gróa Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok69-237",
+      "label": "Þórdís Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok15-161",
+      "label": "Guðfinna Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok68-120",
+      "label": "Vigdís Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok41-345",
+      "label": "Jón Þorvarðsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1755
+    },
+    {
+      "id": "bok20-41",
+      "label": "Guðrún Guðlaugsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1759
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-133",
+      "target": "bok2-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-14",
+      "target": "bok2-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-133",
+      "target": "bok69-237",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-133",
+      "target": "bok15-161",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-133",
+      "target": "bok68-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-345",
+      "target": "bok15-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-41",
+      "target": "bok15-14",
+      "type": "parent_of"
+    }
+  ]
+}

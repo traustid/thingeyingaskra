@@ -1,0 +1,38 @@
+{
+  "root_id": "bok46-183",
+  "nodes": [
+    {
+      "id": "bok46-183",
+      "label": "Kristján Friðbjörnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok47-152",
+      "label": "Kristjana Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok42-178",
+      "label": "Jónas Sigurður Kristjánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-183",
+      "target": "bok47-152",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok46-183",
+      "target": "bok42-178",
+      "type": "parent_of"
+    }
+  ]
+}

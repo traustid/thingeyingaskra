@@ -1,0 +1,38 @@
+{
+  "root_id": "bok28-186",
+  "nodes": [
+    {
+      "id": "bok28-186",
+      "label": "Helgi Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok12-21",
+      "label": "Elín Eggertsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok65-174",
+      "label": "Stefanía Guðrún Helgadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1878
+    }
+  ],
+  "links": [
+    {
+      "source": "bok28-186",
+      "target": "bok12-21",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok28-186",
+      "target": "bok65-174",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "root_id": "bok58-94",
+  "nodes": [
+    {
+      "id": "bok58-94",
+      "label": "Sigríður Finnbogadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok12-212",
+      "label": "Erlendur Gottskálksson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok13-27",
+      "label": "Finnbogi Finnbogason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok57-246",
+      "label": "Signý Sigfúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok13-28",
+      "label": "Finnbogi Finnbogason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok69-189",
+      "label": "Þórarinn Finnbogason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok2-31",
+      "label": "Anna Finnbogadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok13-37",
+      "label": "Finnbogi Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok57-145",
+      "label": "Sigfús Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok56-60",
+      "label": "Randíður Einarsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1762
+    },
+    {
+      "id": "bok19-92",
+      "label": "Guðrún Ásmundsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok51-119",
+      "label": "Margrét Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1775
+    }
+  ],
+  "links": [
+    {
+      "source": "bok58-94",
+      "target": "bok12-212",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok13-27",
+      "target": "bok58-94",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-246",
+      "target": "bok58-94",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-27",
+      "target": "bok13-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-27",
+      "target": "bok69-189",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-27",
+      "target": "bok2-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-246",
+      "target": "bok13-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-246",
+      "target": "bok69-189",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-246",
+      "target": "bok2-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-37",
+      "target": "bok13-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-145",
+      "target": "bok57-246",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-60",
+      "target": "bok57-246",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-92",
+      "target": "bok13-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-92",
+      "target": "bok51-119",
+      "type": "parent_of"
+    }
+  ]
+}

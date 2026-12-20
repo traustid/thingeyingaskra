@@ -1,0 +1,62 @@
+{
+  "root_id": "bok7-83",
+  "nodes": [
+    {
+      "id": "bok7-83",
+      "label": "Bjarni Áskelsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1900
+    },
+    {
+      "id": "bok5-62",
+      "label": "Áskell Hannesson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok26-173",
+      "label": "Hannes Friðriksson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok30-16",
+      "label": "Hólmfríður Árnadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok72-86",
+      "label": "Þuríður Kristjánsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1802
+    }
+  ],
+  "links": [
+    {
+      "source": "bok5-62",
+      "target": "bok7-83",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-173",
+      "target": "bok5-62",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-16",
+      "target": "bok5-62",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-86",
+      "target": "bok26-173",
+      "type": "parent_of"
+    }
+  ]
+}

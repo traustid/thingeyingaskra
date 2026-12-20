@@ -1,0 +1,38 @@
+{
+  "root_id": "bok17-107",
+  "nodes": [
+    {
+      "id": "bok17-107",
+      "label": "Guðmundur Sæmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok68-35",
+      "label": "Valgerður Jóhannesdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok59-256",
+      "label": "Sigrún Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1897
+    }
+  ],
+  "links": [
+    {
+      "source": "bok17-107",
+      "target": "bok68-35",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok17-107",
+      "target": "bok59-256",
+      "type": "parent_of"
+    }
+  ]
+}

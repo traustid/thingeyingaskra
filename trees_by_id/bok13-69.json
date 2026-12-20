@@ -1,0 +1,38 @@
+{
+  "root_id": "bok13-69",
+  "nodes": [
+    {
+      "id": "bok13-69",
+      "label": "Friðbjörg Grímsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok50-173",
+      "label": "Málfríður Benediktsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": null
+    },
+    {
+      "id": "bok10-37",
+      "label": "Davíð Grímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1818
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-173",
+      "target": "bok13-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-173",
+      "target": "bok10-37",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok51-59",
+  "nodes": [
+    {
+      "id": "bok51-59",
+      "label": "Margrét Guttormsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok11-17",
+      "label": "Einar Ásmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok24-90",
+      "label": "Gunnar Einarsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok24-188",
+      "label": "Guttormur Einarsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok11-56",
+      "label": "Einar Gunnarsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1874
+    }
+  ],
+  "links": [
+    {
+      "source": "bok51-59",
+      "target": "bok11-17",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok51-59",
+      "target": "bok24-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-59",
+      "target": "bok24-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-90",
+      "target": "bok11-56",
+      "type": "parent_of"
+    }
+  ]
+}

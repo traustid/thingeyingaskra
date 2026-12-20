@@ -1,0 +1,50 @@
+{
+  "root_id": "bok7-45",
+  "nodes": [
+    {
+      "id": "bok7-45",
+      "label": "Bergur Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok4-105",
+      "label": "Árni Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok11-12",
+      "label": "Einar Árnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok32-294",
+      "label": "Ívar Árnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1793
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-105",
+      "target": "bok7-45",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-105",
+      "target": "bok11-12",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-105",
+      "target": "bok32-294",
+      "type": "parent_of"
+    }
+  ]
+}

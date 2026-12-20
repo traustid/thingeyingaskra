@@ -1,0 +1,38 @@
+{
+  "root_id": "bok43-142",
+  "nodes": [
+    {
+      "id": "bok43-142",
+      "label": "Jórunn Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok27-135",
+      "label": "Helga Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok63-215",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1796
+    }
+  ],
+  "links": [
+    {
+      "source": "bok43-142",
+      "target": "bok27-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok43-142",
+      "target": "bok63-215",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok4-177",
+  "nodes": [
+    {
+      "id": "bok4-177",
+      "label": "Árni Sveinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok15-163",
+      "label": "Guðfinna Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok44-31",
+      "label": "Karl Árnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1884
+    },
+    {
+      "id": "bok67-114",
+      "label": "Unnur Árnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1889
+    },
+    {
+      "id": "bok68-99",
+      "label": "Vésteinn Árnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1891
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-177",
+      "target": "bok15-163",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok4-177",
+      "target": "bok44-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-177",
+      "target": "bok67-114",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-177",
+      "target": "bok68-99",
+      "type": "parent_of"
+    }
+  ]
+}

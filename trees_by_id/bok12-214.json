@@ -1,0 +1,98 @@
+{
+  "root_id": "bok12-214",
+  "nodes": [
+    {
+      "id": "bok12-214",
+      "label": "Erlendur Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok59-171",
+      "label": "Sigríður Sveinsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok61-67",
+      "label": "Sigurður Erlendsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok15-143",
+      "label": "Guðfinna Erlendsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok5-116",
+      "label": "Ásmundur Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok14-134",
+      "label": "Gísli Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok62-144",
+      "label": "Sigurður Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok3-33",
+      "label": "Anna Sigurðardóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1844
+    }
+  ],
+  "links": [
+    {
+      "source": "bok12-214",
+      "target": "bok59-171",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok12-214",
+      "target": "bok61-67",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-214",
+      "target": "bok15-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-67",
+      "target": "bok5-116",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-67",
+      "target": "bok14-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-67",
+      "target": "bok62-144",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-67",
+      "target": "bok3-33",
+      "type": "parent_of"
+    }
+  ]
+}

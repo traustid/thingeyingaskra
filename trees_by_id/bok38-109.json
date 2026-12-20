@@ -1,0 +1,91 @@
+{
+  "root_id": "bok38-109",
+  "nodes": [
+    {
+      "id": "bok38-109",
+      "label": "Jón Hallgrímsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok64-251",
+      "label": "Sólrún Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok64-252",
+      "label": "Sólrún Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok21-117",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok21-122",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok21-123",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok64-253",
+      "label": "Sólrún Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1835
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-109",
+      "target": "bok64-251",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok38-109",
+      "target": "bok64-252",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok38-109",
+      "target": "bok21-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-109",
+      "target": "bok21-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-109",
+      "target": "bok21-123",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-117",
+      "target": "bok64-253",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-123",
+      "target": "bok64-253",
+      "type": "parent_of"
+    }
+  ]
+}

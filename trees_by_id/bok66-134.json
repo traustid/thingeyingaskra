@@ -1,0 +1,79 @@
+{
+  "root_id": "bok66-134",
+  "nodes": [
+    {
+      "id": "bok66-134",
+      "label": "Sveinn Gunnarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1881
+    },
+    {
+      "id": "bok24-121",
+      "label": "Gunnar Kristjánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok58-89",
+      "label": "Sigríður Elíasdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok11-180",
+      "label": "Elías Gunnarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok46-227",
+      "label": "Kristján Hallsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok56-174",
+      "label": "Rósa Indriðadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1814
+    }
+  ],
+  "links": [
+    {
+      "source": "bok24-121",
+      "target": "bok66-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-89",
+      "target": "bok66-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-121",
+      "target": "bok11-180",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-89",
+      "target": "bok11-180",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-227",
+      "target": "bok24-121",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-174",
+      "target": "bok24-121",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "root_id": "bok25-83",
+  "nodes": [
+    {
+      "id": "bok25-83",
+      "label": "Halldór Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok23-47",
+      "label": "Guðrún Reinaldsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok1-203",
+      "label": "Aldís Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok6-150",
+      "label": "Benedikt Halldórsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok29-98",
+      "label": "Hildur Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok51-60",
+      "label": "Margrét Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1844
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-83",
+      "target": "bok23-47",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok25-83",
+      "target": "bok1-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-83",
+      "target": "bok6-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-83",
+      "target": "bok29-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-83",
+      "target": "bok51-60",
+      "type": "parent_of"
+    }
+  ]
+}

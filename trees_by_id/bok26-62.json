@@ -1,0 +1,50 @@
+{
+  "root_id": "bok26-62",
+  "nodes": [
+    {
+      "id": "bok26-62",
+      "label": "Hallgrímur Björnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok65-177",
+      "label": "Stefanía Kristveig Jónatansdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok2-15",
+      "label": "Anna Baldvinía Hallgrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1885
+    },
+    {
+      "id": "bok46-99",
+      "label": "Kristinn Hallgrímsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1889
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-62",
+      "target": "bok65-177",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok26-62",
+      "target": "bok2-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-62",
+      "target": "bok46-99",
+      "type": "parent_of"
+    }
+  ]
+}

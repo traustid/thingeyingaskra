@@ -1,0 +1,50 @@
+{
+  "root_id": "bok62-31",
+  "nodes": [
+    {
+      "id": "bok62-31",
+      "label": "Sigurður Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok24-20",
+      "label": "Guðrún Vigfúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok68-141",
+      "label": "Vigfús Halldórsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok19-98",
+      "label": "Guðrún Bárðardóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1760
+    }
+  ],
+  "links": [
+    {
+      "source": "bok24-20",
+      "target": "bok62-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-141",
+      "target": "bok24-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-98",
+      "target": "bok24-20",
+      "type": "parent_of"
+    }
+  ]
+}

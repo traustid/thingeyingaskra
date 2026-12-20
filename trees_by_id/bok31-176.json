@@ -1,0 +1,50 @@
+{
+  "root_id": "bok31-176",
+  "nodes": [
+    {
+      "id": "bok31-176",
+      "label": "Ingibjörg Hallsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok55-177",
+      "label": "Pétur Eiríksson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1728
+    },
+    {
+      "id": "bok6-258",
+      "label": "Benjamín Jónsson \"sterki\"",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok54-6",
+      "label": "Ólífer Pétursson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1798
+    }
+  ],
+  "links": [
+    {
+      "source": "bok31-176",
+      "target": "bok55-177",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok31-176",
+      "target": "bok6-258",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-176",
+      "target": "bok54-6",
+      "type": "parent_of"
+    }
+  ]
+}

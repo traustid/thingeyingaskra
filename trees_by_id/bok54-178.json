@@ -1,0 +1,74 @@
+{
+  "root_id": "bok54-178",
+  "nodes": [
+    {
+      "id": "bok54-178",
+      "label": "Ólöf Vigfúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok11-92",
+      "label": "Einar Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok25-149",
+      "label": "Halldóra Einarsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok37-151",
+      "label": "Jón Einarsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok4-63",
+      "label": "Árni Halldórsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok30-56",
+      "label": "Hólmfríður Halldórsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1851
+    }
+  ],
+  "links": [
+    {
+      "source": "bok54-178",
+      "target": "bok11-92",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok54-178",
+      "target": "bok25-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-178",
+      "target": "bok37-151",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-149",
+      "target": "bok4-63",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-149",
+      "target": "bok30-56",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "root_id": "bok18-184",
+  "nodes": [
+    {
+      "id": "bok18-184",
+      "label": "Guðný Ólafsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok71-66",
+      "label": "Þorsteinn Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1747
+    },
+    {
+      "id": "bok46-80",
+      "label": "Kristín Þorsteinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok18-203",
+      "label": "Guðný Sigurðardóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok48-159",
+      "label": "Kristján Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok3-138",
+      "label": "Arnfríður Sigurðardóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1829
+    }
+  ],
+  "links": [
+    {
+      "source": "bok18-184",
+      "target": "bok71-66",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok18-184",
+      "target": "bok46-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-80",
+      "target": "bok18-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-80",
+      "target": "bok48-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-80",
+      "target": "bok3-138",
+      "type": "parent_of"
+    }
+  ]
+}

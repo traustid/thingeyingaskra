@@ -1,0 +1,62 @@
+{
+  "root_id": "bok12-94",
+  "nodes": [
+    {
+      "id": "bok12-94",
+      "label": "Elína Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok48-112",
+      "label": "Kristján Kristjánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok30-136",
+      "label": "Hólmfríður Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok4-139",
+      "label": "Árni Kristjánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok47-110",
+      "label": "Kristjana Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1844
+    }
+  ],
+  "links": [
+    {
+      "source": "bok12-94",
+      "target": "bok48-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-94",
+      "target": "bok30-136",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-94",
+      "target": "bok4-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-94",
+      "target": "bok47-110",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "root_id": "bok7-141",
+  "nodes": [
+    {
+      "id": "bok7-141",
+      "label": "Bjarni Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok70-281",
+      "label": "Þórlaug Árnadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok44-23",
+      "label": "Karítas Pétursdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok21-55",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok25-213",
+      "label": "Halldóra Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok61-41",
+      "label": "Sigurður Bjarnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok1-23",
+      "label": "Aðalbjörg Bjarnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok70-23",
+      "label": "Þorgerður Bjarnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1839
+    }
+  ],
+  "links": [
+    {
+      "source": "bok7-141",
+      "target": "bok70-281",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok44-23",
+      "target": "bok7-141",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-23",
+      "target": "bok21-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-23",
+      "target": "bok25-213",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-141",
+      "target": "bok61-41",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-141",
+      "target": "bok1-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-141",
+      "target": "bok70-23",
+      "type": "parent_of"
+    }
+  ]
+}

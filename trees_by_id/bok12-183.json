@@ -1,0 +1,74 @@
+{
+  "root_id": "bok12-183",
+  "nodes": [
+    {
+      "id": "bok12-183",
+      "label": "Elísabet Þórðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok71-12",
+      "label": "Þorsteinn Bárðarson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1754
+    },
+    {
+      "id": "bok32-163",
+      "label": "Ingibjörg Þorsteinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok70-221",
+      "label": "Þórður Þorsteinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok6-85",
+      "label": "Bárður Þorsteinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok70-185",
+      "label": "Þórður Jónasson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1820
+    }
+  ],
+  "links": [
+    {
+      "source": "bok12-183",
+      "target": "bok71-12",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok12-183",
+      "target": "bok32-163",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-183",
+      "target": "bok70-221",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-183",
+      "target": "bok6-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-163",
+      "target": "bok70-185",
+      "type": "parent_of"
+    }
+  ]
+}

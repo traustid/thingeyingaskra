@@ -1,0 +1,26 @@
+{
+  "root_id": "bok10-142",
+  "nodes": [
+    {
+      "id": "bok10-142",
+      "label": "Egill Ásmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1749
+    },
+    {
+      "id": "bok11-26",
+      "label": "Einar Egilsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1792
+    }
+  ],
+  "links": [
+    {
+      "source": "bok10-142",
+      "target": "bok11-26",
+      "type": "parent_of"
+    }
+  ]
+}

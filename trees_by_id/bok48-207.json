@@ -1,0 +1,62 @@
+{
+  "root_id": "bok48-207",
+  "nodes": [
+    {
+      "id": "bok48-207",
+      "label": "Kristján Sigurður Rögnvaldsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1897
+    },
+    {
+      "id": "bok56-146",
+      "label": "Rögnvaldur Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok17-106",
+      "label": "Guðmundur Rögnvaldsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1891
+    },
+    {
+      "id": "bok45-295",
+      "label": "Kristín Guðrún Rögnvaldsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok69-149",
+      "label": "Þóra Sólveig Rögnvaldsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok56-146",
+      "target": "bok48-207",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-146",
+      "target": "bok17-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-146",
+      "target": "bok45-295",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-146",
+      "target": "bok69-149",
+      "type": "parent_of"
+    }
+  ]
+}

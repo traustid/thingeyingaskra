@@ -1,0 +1,38 @@
+{
+  "root_id": "bok31-35",
+  "nodes": [
+    {
+      "id": "bok31-35",
+      "label": "Indriði Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok4-11",
+      "label": "Árni Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok37-24",
+      "label": "Jón Ármann Árnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1863
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-11",
+      "target": "bok31-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-11",
+      "target": "bok37-24",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "root_id": "bok24-160",
+  "nodes": [
+    {
+      "id": "bok24-160",
+      "label": "Gunnlaugur Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok45-251",
+      "label": "Kristín Kristjánsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok46-233",
+      "label": "Kristján Helgason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok68-182",
+      "label": "Vilborg Pétursdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok12-131",
+      "label": "Elínborg Kristjánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok18-169",
+      "label": "Guðný Kristjánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok43-164",
+      "label": "Jósef Gunnlaugsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok57-52",
+      "label": "Sesselja Gunnlaugsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok45-117",
+      "label": "Kristín Gunnlaugsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok3-98",
+      "label": "Arnbjörg Gunnlaugsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok25-173",
+      "label": "Halldóra Halldórsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok45-125",
+      "label": "Kristín Halldórsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok38-84",
+      "label": "Jón Halldórsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok12-101",
+      "label": "Elína Halldórsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1875
+    }
+  ],
+  "links": [
+    {
+      "source": "bok24-160",
+      "target": "bok45-251",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok46-233",
+      "target": "bok24-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-182",
+      "target": "bok24-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-233",
+      "target": "bok12-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-233",
+      "target": "bok18-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-182",
+      "target": "bok12-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-182",
+      "target": "bok18-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-160",
+      "target": "bok43-164",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-160",
+      "target": "bok57-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-160",
+      "target": "bok45-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-160",
+      "target": "bok3-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-52",
+      "target": "bok25-173",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-52",
+      "target": "bok45-125",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-52",
+      "target": "bok38-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-52",
+      "target": "bok12-101",
+      "type": "parent_of"
+    }
+  ]
+}

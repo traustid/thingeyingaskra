@@ -1,0 +1,96 @@
+{
+  "root_id": "bok4-53",
+  "nodes": [
+    {
+      "id": "bok4-53",
+      "label": "Árni Gíslason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok14-107",
+      "label": "Gísli Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok56-149",
+      "label": "Rósa Árnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok14-89",
+      "label": "Gísli Gíslason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok7-109",
+      "label": "Bjarni Gíslason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok41-84",
+      "label": "Jón Ólafsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1742
+    },
+    {
+      "id": "bok25-219",
+      "label": "Halldóra Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1771
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-107",
+      "target": "bok4-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-149",
+      "target": "bok4-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-107",
+      "target": "bok14-89",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-107",
+      "target": "bok7-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-149",
+      "target": "bok14-89",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-149",
+      "target": "bok7-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-84",
+      "target": "bok14-107",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-219",
+      "target": "bok14-107",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "root_id": "bok55-46",
+  "nodes": [
+    {
+      "id": "bok55-46",
+      "label": "Páll Bjarnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok58-125",
+      "label": "Sigríður Guðbrandsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok7-160",
+      "label": "Bjarni Pálsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok8-96",
+      "label": "Björg Pálsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok28-35",
+      "label": "Helga Pálsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok41-106",
+      "label": "Jón Pálsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok37-99",
+      "label": "Jón Bjarnason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1770
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-46",
+      "target": "bok58-125",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok55-46",
+      "target": "bok7-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-46",
+      "target": "bok8-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-46",
+      "target": "bok28-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-46",
+      "target": "bok41-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-35",
+      "target": "bok37-99",
+      "type": "parent_of"
+    }
+  ]
+}

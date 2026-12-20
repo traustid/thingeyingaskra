@@ -1,0 +1,38 @@
+{
+  "root_id": "bok45-221",
+  "nodes": [
+    {
+      "id": "bok45-221",
+      "label": "Kristín Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok14-137",
+      "label": "Gísli Þorkelsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok6-42",
+      "label": "Baldvin Gíslason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1864
+    }
+  ],
+  "links": [
+    {
+      "source": "bok45-221",
+      "target": "bok14-137",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok45-221",
+      "target": "bok6-42",
+      "type": "parent_of"
+    }
+  ]
+}

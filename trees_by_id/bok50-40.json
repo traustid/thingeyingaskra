@@ -1,0 +1,38 @@
+{
+  "root_id": "bok50-40",
+  "nodes": [
+    {
+      "id": "bok50-40",
+      "label": "Magnús Friðfinnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok8-75",
+      "label": "Björg Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok43-117",
+      "label": "Jónída Sigríður Magnúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1878
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-40",
+      "target": "bok8-75",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok50-40",
+      "target": "bok43-117",
+      "type": "parent_of"
+    }
+  ]
+}

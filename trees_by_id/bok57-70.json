@@ -1,0 +1,38 @@
+{
+  "root_id": "bok57-70",
+  "nodes": [
+    {
+      "id": "bok57-70",
+      "label": "Sesselja Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok39-87",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1741
+    },
+    {
+      "id": "bok32-159",
+      "label": "Ingibjörg Þorkelsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1748
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-87",
+      "target": "bok57-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-159",
+      "target": "bok57-70",
+      "type": "parent_of"
+    }
+  ]
+}

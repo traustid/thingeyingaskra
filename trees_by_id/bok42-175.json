@@ -1,0 +1,38 @@
+{
+  "root_id": "bok42-175",
+  "nodes": [
+    {
+      "id": "bok42-175",
+      "label": "Jónas Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok64-148",
+      "label": "Snjólaug Björnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok8-180",
+      "label": "Björn Guðmundsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1775
+    }
+  ],
+  "links": [
+    {
+      "source": "bok64-148",
+      "target": "bok42-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-180",
+      "target": "bok64-148",
+      "type": "parent_of"
+    }
+  ]
+}

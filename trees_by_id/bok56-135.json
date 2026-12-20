@@ -1,0 +1,168 @@
+{
+  "root_id": "bok56-135",
+  "nodes": [
+    {
+      "id": "bok56-135",
+      "label": "Rebekka Þorláksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok70-156",
+      "label": "Þorlákur Þorsteinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok16-18",
+      "label": "Guðlaug Bjarnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok42-304",
+      "label": "Jónatan Þorláksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok47-163",
+      "label": "Kristjana Þorláksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok71-36",
+      "label": "Þorsteinn Grímsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1750
+    },
+    {
+      "id": "bok1-216",
+      "label": "Aldís Þorláksdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1755
+    },
+    {
+      "id": "bok7-138",
+      "label": "Bjarni Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok43-144",
+      "label": "Jórunn Oddsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok41-129",
+      "label": "Jón Pétursson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1720
+    },
+    {
+      "id": "bok30-210",
+      "label": "Hróðný Grímsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1728
+    },
+    {
+      "id": "bok25-85",
+      "label": "Halldór Jónsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1756
+    },
+    {
+      "id": "bok39-98",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1757
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-156",
+      "target": "bok56-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-18",
+      "target": "bok56-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-156",
+      "target": "bok42-304",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-156",
+      "target": "bok47-163",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-18",
+      "target": "bok42-304",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-18",
+      "target": "bok47-163",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-36",
+      "target": "bok70-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-216",
+      "target": "bok70-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-138",
+      "target": "bok16-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok43-144",
+      "target": "bok16-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-129",
+      "target": "bok7-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-210",
+      "target": "bok43-144",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-129",
+      "target": "bok25-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-129",
+      "target": "bok39-98",
+      "type": "parent_of"
+    }
+  ]
+}

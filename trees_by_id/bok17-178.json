@@ -1,0 +1,86 @@
+{
+  "root_id": "bok17-178",
+  "nodes": [
+    {
+      "id": "bok17-178",
+      "label": "Guðni Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok3-52",
+      "label": "Anna Þorkelsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok56-79",
+      "label": "Rannveig Guðnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok64-35",
+      "label": "Sigurrósa Guðnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok24-100",
+      "label": "Gunnar Guðnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok8-35",
+      "label": "Björg Guðnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok70-98",
+      "label": "Þorkell Guðnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1877
+    }
+  ],
+  "links": [
+    {
+      "source": "bok17-178",
+      "target": "bok3-52",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok17-178",
+      "target": "bok56-79",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-178",
+      "target": "bok64-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-178",
+      "target": "bok24-100",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-178",
+      "target": "bok8-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-178",
+      "target": "bok70-98",
+      "type": "parent_of"
+    }
+  ]
+}

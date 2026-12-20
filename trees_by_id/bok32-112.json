@@ -1,0 +1,38 @@
+{
+  "root_id": "bok32-112",
+  "nodes": [
+    {
+      "id": "bok32-112",
+      "label": "Ingibjörg Ólafsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1747
+    },
+    {
+      "id": "bok17-109",
+      "label": "Guðmundur Sigurðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1744
+    },
+    {
+      "id": "bok38-47",
+      "label": "Jón Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1790
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-112",
+      "target": "bok17-109",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok32-112",
+      "target": "bok38-47",
+      "type": "parent_of"
+    }
+  ]
+}

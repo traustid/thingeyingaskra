@@ -1,0 +1,62 @@
+{
+  "root_id": "bok23-159",
+  "nodes": [
+    {
+      "id": "bok23-159",
+      "label": "Guðrún Sörensdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok3-34",
+      "label": "Anna Sigurðardóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok12-190",
+      "label": "Elser Sörensdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok11-117",
+      "label": "Einar Sörensson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok22-113",
+      "label": "Guðrún Magnúsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1738
+    }
+  ],
+  "links": [
+    {
+      "source": "bok3-34",
+      "target": "bok23-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-34",
+      "target": "bok12-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-34",
+      "target": "bok11-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-113",
+      "target": "bok3-34",
+      "type": "parent_of"
+    }
+  ]
+}

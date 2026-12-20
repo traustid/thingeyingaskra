@@ -1,0 +1,113 @@
+{
+  "root_id": "bok50-22",
+  "nodes": [
+    {
+      "id": "bok50-22",
+      "label": "Magnús Björnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok9-108",
+      "label": "Björn Þorgeirsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok63-164",
+      "label": "Sigurlaug Arngrímsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok3-158",
+      "label": "Arngrímur Björnsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok19-159",
+      "label": "Guðrún Björnsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok8-153",
+      "label": "Björn Björnsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok9-45",
+      "label": "Björn Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok64-224",
+      "label": "Soffía Magnúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1842
+    }
+  ],
+  "links": [
+    {
+      "source": "bok9-108",
+      "target": "bok50-22",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-164",
+      "target": "bok50-22",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-108",
+      "target": "bok3-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-108",
+      "target": "bok19-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-108",
+      "target": "bok8-153",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-164",
+      "target": "bok3-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-164",
+      "target": "bok19-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-164",
+      "target": "bok8-153",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-164",
+      "target": "bok9-45",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-22",
+      "target": "bok64-224",
+      "type": "parent_of"
+    }
+  ]
+}

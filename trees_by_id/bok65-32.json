@@ -1,0 +1,50 @@
+{
+  "root_id": "bok65-32",
+  "nodes": [
+    {
+      "id": "bok65-32",
+      "label": "Stefán Kristján Eiríksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok11-139",
+      "label": "Eiríkur Davíðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok45-47",
+      "label": "Kristín Bjarnadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok47-220",
+      "label": "Kristrún Magnúsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1767
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-139",
+      "target": "bok65-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-47",
+      "target": "bok11-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-220",
+      "target": "bok45-47",
+      "type": "parent_of"
+    }
+  ]
+}

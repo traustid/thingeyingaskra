@@ -1,0 +1,62 @@
+{
+  "root_id": "bok22-21",
+  "nodes": [
+    {
+      "id": "bok22-21",
+      "label": "Guðrún Jóakimsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok15-155",
+      "label": "Guðfinna Helga Friðriksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok37-202",
+      "label": "Jón Friðriksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok63-21",
+      "label": "Sigurgeir Friðriksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1881
+    },
+    {
+      "id": "bok52-38",
+      "label": "María Friðriksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1883
+    }
+  ],
+  "links": [
+    {
+      "source": "bok22-21",
+      "target": "bok15-155",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-21",
+      "target": "bok37-202",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-21",
+      "target": "bok63-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-21",
+      "target": "bok52-38",
+      "type": "parent_of"
+    }
+  ]
+}

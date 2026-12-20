@@ -1,0 +1,38 @@
+{
+  "root_id": "bok56-44",
+  "nodes": [
+    {
+      "id": "bok56-44",
+      "label": "Ragnhildur Ólafsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok53-200",
+      "label": "Ólafur Ólafsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok9-81",
+      "label": "Björn Ólafsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1823
+    }
+  ],
+  "links": [
+    {
+      "source": "bok56-44",
+      "target": "bok53-200",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok56-44",
+      "target": "bok9-81",
+      "type": "parent_of"
+    }
+  ]
+}

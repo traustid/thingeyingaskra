@@ -1,0 +1,55 @@
+{
+  "root_id": "bok54-75",
+  "nodes": [
+    {
+      "id": "bok54-75",
+      "label": "Ólöf Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok11-59",
+      "label": "Einar Hallgrímsson Thorlacius",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok51-123",
+      "label": "Margrét Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok27-46",
+      "label": "Helga Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1817
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-59",
+      "target": "bok54-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-123",
+      "target": "bok54-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-59",
+      "target": "bok27-46",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-123",
+      "target": "bok27-46",
+      "type": "parent_of"
+    }
+  ]
+}

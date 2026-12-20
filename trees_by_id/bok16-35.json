@@ -1,0 +1,38 @@
+{
+  "root_id": "bok16-35",
+  "nodes": [
+    {
+      "id": "bok16-35",
+      "label": "Guðlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1723
+    },
+    {
+      "id": "bok66-125",
+      "label": "Sveinn Eyjólfsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1734
+    },
+    {
+      "id": "bok66-144",
+      "label": "Sveinn Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1742
+    }
+  ],
+  "links": [
+    {
+      "source": "bok16-35",
+      "target": "bok66-125",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok16-35",
+      "target": "bok66-144",
+      "type": "spouse_of"
+    }
+  ]
+}

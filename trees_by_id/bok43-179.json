@@ -1,0 +1,137 @@
+{
+  "root_id": "bok43-179",
+  "nodes": [
+    {
+      "id": "bok43-179",
+      "label": "Jósef Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1887
+    },
+    {
+      "id": "bok46-218",
+      "label": "Kristján Vilhjálmur Guðnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok22-10",
+      "label": "Guðrún Björg Kristjánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1882
+    },
+    {
+      "id": "bok17-194",
+      "label": "Guðni Sigurðsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok8-28",
+      "label": "Björg Grímsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok61-83",
+      "label": "Sigurður Guðmundsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok51-164",
+      "label": "Margrét Pálsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok16-95",
+      "label": "Guðlaugur Sigurðsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok35-146",
+      "label": "Jóhanna Sigurðardóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok48-158",
+      "label": "Kristján Sigurðsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1808
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-218",
+      "target": "bok43-179",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-218",
+      "target": "bok22-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-194",
+      "target": "bok46-218",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-28",
+      "target": "bok46-218",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-83",
+      "target": "bok17-194",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-164",
+      "target": "bok17-194",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-83",
+      "target": "bok16-95",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-83",
+      "target": "bok35-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-83",
+      "target": "bok48-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-164",
+      "target": "bok16-95",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-164",
+      "target": "bok35-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-164",
+      "target": "bok48-158",
+      "type": "parent_of"
+    }
+  ]
+}

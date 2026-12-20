@@ -1,0 +1,79 @@
+{
+  "root_id": "bok56-12",
+  "nodes": [
+    {
+      "id": "bok56-12",
+      "label": "Rafn Ólafsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok53-167",
+      "label": "Ólafur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok59-86",
+      "label": "Sigríður Rafnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok62-109",
+      "label": "Sigurður Ólafsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok56-9",
+      "label": "Rafn Hallsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1743
+    },
+    {
+      "id": "bok2-41",
+      "label": "Anna Gísladóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1744
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-167",
+      "target": "bok56-12",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-86",
+      "target": "bok56-12",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-167",
+      "target": "bok62-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-86",
+      "target": "bok62-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-9",
+      "target": "bok59-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-41",
+      "target": "bok59-86",
+      "type": "parent_of"
+    }
+  ]
+}

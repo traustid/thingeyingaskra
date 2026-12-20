@@ -1,0 +1,62 @@
+{
+  "root_id": "bok71-31",
+  "nodes": [
+    {
+      "id": "bok71-31",
+      "label": "Þorsteinn Flóventsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok58-267",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok54-173",
+      "label": "Ólöf Sölvadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1739
+    },
+    {
+      "id": "bok19-239",
+      "label": "Guðrún Flóventsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok57-46",
+      "label": "Sesselja Flóventsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1782
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-31",
+      "target": "bok58-267",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok54-173",
+      "target": "bok71-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-173",
+      "target": "bok19-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-173",
+      "target": "bok57-46",
+      "type": "parent_of"
+    }
+  ]
+}

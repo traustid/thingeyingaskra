@@ -1,0 +1,38 @@
+{
+  "root_id": "bok60-173",
+  "nodes": [
+    {
+      "id": "bok60-173",
+      "label": "Sigurbjörg Sigurbjörnsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok48-99",
+      "label": "Kristján Kristjánsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok30-23",
+      "label": "Hólmfríður Björg Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1897
+    }
+  ],
+  "links": [
+    {
+      "source": "bok60-173",
+      "target": "bok48-99",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok60-173",
+      "target": "bok30-23",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok37-89",
+  "nodes": [
+    {
+      "id": "bok37-89",
+      "label": "Jón Bergsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1746
+    },
+    {
+      "id": "bok45-137",
+      "label": "Kristín Hinriksdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok7-48",
+      "label": "Bergur Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1801
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-89",
+      "target": "bok45-137",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok37-89",
+      "target": "bok7-48",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok6-93",
+  "nodes": [
+    {
+      "id": "bok6-93",
+      "label": "Benedikt Andrésson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok27-62",
+      "label": "Helga Gísladóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok46-153",
+      "label": "Kristján Benediktsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-93",
+      "target": "bok27-62",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok6-93",
+      "target": "bok46-153",
+      "type": "parent_of"
+    }
+  ]
+}

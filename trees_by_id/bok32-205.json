@@ -1,0 +1,74 @@
+{
+  "root_id": "bok32-205",
+  "nodes": [
+    {
+      "id": "bok32-205",
+      "label": "Ingjaldur Jónasson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok51-97",
+      "label": "Margrét Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok58-189",
+      "label": "Sigríður Ingjaldsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok11-78",
+      "label": "Einar Jónasson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok11-69",
+      "label": "Einar Ingjaldsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok11-71",
+      "label": "Einar Ingjaldsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1875
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-205",
+      "target": "bok51-97",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok58-189",
+      "target": "bok32-205",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-189",
+      "target": "bok11-78",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-205",
+      "target": "bok11-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-205",
+      "target": "bok11-71",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok71-155",
+  "nodes": [
+    {
+      "id": "bok71-155",
+      "label": "Þórunn Guðrún Benjamínsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok14-126",
+      "label": "Gísli Magnússon",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok6-254",
+      "label": "Benjamín Jón Gíslason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1889
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-155",
+      "target": "bok14-126",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok71-155",
+      "target": "bok6-254",
+      "type": "parent_of"
+    }
+  ]
+}

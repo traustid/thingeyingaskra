@@ -1,0 +1,89 @@
+{
+  "root_id": "bok18-147",
+  "nodes": [
+    {
+      "id": "bok18-147",
+      "label": "Guðný Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok38-44",
+      "label": "Jón Guðmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok8-93",
+      "label": "Björg Oddsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok21-26",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok5-47",
+      "label": "Ásgerður Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok1-76",
+      "label": "Aðalbjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1821
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-44",
+      "target": "bok18-147",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-93",
+      "target": "bok18-147",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-44",
+      "target": "bok21-26",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-44",
+      "target": "bok5-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-44",
+      "target": "bok1-76",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-93",
+      "target": "bok21-26",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-93",
+      "target": "bok5-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-93",
+      "target": "bok1-76",
+      "type": "parent_of"
+    }
+  ]
+}

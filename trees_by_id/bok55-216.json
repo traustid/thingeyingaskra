@@ -1,0 +1,98 @@
+{
+  "root_id": "bok55-216",
+  "nodes": [
+    {
+      "id": "bok55-216",
+      "label": "Pétur Magnússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok28-27",
+      "label": "Helga Ögmundsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok69-64",
+      "label": "Þorbjörg Pétursdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok11-108",
+      "label": "Einar Pétursson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok71-101",
+      "label": "Þorsteinn Pétursson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok10-38",
+      "label": "Davíð Guðlaugsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok20-39",
+      "label": "Guðrún Guðlaugsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok46-199",
+      "label": "Kristján Guðlaugsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1829
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-216",
+      "target": "bok28-27",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok55-216",
+      "target": "bok69-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-216",
+      "target": "bok11-108",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-216",
+      "target": "bok71-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-64",
+      "target": "bok10-38",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-64",
+      "target": "bok20-39",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-64",
+      "target": "bok46-199",
+      "type": "parent_of"
+    }
+  ]
+}

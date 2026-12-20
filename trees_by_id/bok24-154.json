@@ -1,0 +1,55 @@
+{
+  "root_id": "bok24-154",
+  "nodes": [
+    {
+      "id": "bok24-154",
+      "label": "Gunnlaugur Halldór Jón Þorsteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok71-75",
+      "label": "Þorsteinn Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok31-140",
+      "label": "Ingibjörg Elísabet Gunnlaugsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok41-296",
+      "label": "Jón Ólafur Þorsteinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1853
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-75",
+      "target": "bok24-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-140",
+      "target": "bok24-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-75",
+      "target": "bok41-296",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-140",
+      "target": "bok41-296",
+      "type": "parent_of"
+    }
+  ]
+}

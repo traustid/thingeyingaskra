@@ -1,0 +1,62 @@
+{
+  "root_id": "bok19-30",
+  "nodes": [
+    {
+      "id": "bok19-30",
+      "label": "Guðríður Ólafsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok37-20",
+      "label": "Jón Arason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok53-183",
+      "label": "Ólafur Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1889
+    },
+    {
+      "id": "bok44-16",
+      "label": "Karítas Halldóra Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok44-110",
+      "label": "Katrín Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok19-30",
+      "target": "bok37-20",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok19-30",
+      "target": "bok53-183",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-30",
+      "target": "bok44-16",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-30",
+      "target": "bok44-110",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "root_id": "bok14-25",
+  "nodes": [
+    {
+      "id": "bok14-25",
+      "label": "Geir Jónasson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok29-49",
+      "label": "Herdís Ólafsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok53-161",
+      "label": "Ólafur Jónasson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok33-32",
+      "label": "Jakob Jónasson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok9-31",
+      "label": "Björn Jónasson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok48-31",
+      "label": "Kristján Jónasson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1848
+    }
+  ],
+  "links": [
+    {
+      "source": "bok29-49",
+      "target": "bok14-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-49",
+      "target": "bok53-161",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-49",
+      "target": "bok33-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-49",
+      "target": "bok9-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-49",
+      "target": "bok48-31",
+      "type": "parent_of"
+    }
+  ]
+}

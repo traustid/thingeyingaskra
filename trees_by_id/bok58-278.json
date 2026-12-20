@@ -1,0 +1,67 @@
+{
+  "root_id": "bok58-278",
+  "nodes": [
+    {
+      "id": "bok58-278",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok41-242",
+      "label": "Jón Stefánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok58-250",
+      "label": "Sigríður Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok58-282",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok25-269",
+      "label": "Halldóra Sæmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1823
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-242",
+      "target": "bok58-278",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-250",
+      "target": "bok58-278",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-242",
+      "target": "bok58-282",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-250",
+      "target": "bok58-282",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-278",
+      "target": "bok25-269",
+      "type": "parent_of"
+    }
+  ]
+}

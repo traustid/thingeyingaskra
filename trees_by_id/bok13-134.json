@@ -1,0 +1,89 @@
+{
+  "root_id": "bok13-134",
+  "nodes": [
+    {
+      "id": "bok13-134",
+      "label": "Friðfinnur Eiríksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok11-136",
+      "label": "Eiríkur Bárðarson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok16-44",
+      "label": "Guðlaug Kolbeinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok50-36",
+      "label": "Magnús Eiríksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok31-134",
+      "label": "Ingibjörg Eiríksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok52-192",
+      "label": "Matthildur Eiríksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-136",
+      "target": "bok13-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-44",
+      "target": "bok13-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-136",
+      "target": "bok50-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-136",
+      "target": "bok31-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-136",
+      "target": "bok52-192",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-44",
+      "target": "bok50-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-44",
+      "target": "bok31-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-44",
+      "target": "bok52-192",
+      "type": "parent_of"
+    }
+  ]
+}

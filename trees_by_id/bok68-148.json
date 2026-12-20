@@ -1,0 +1,38 @@
+{
+  "root_id": "bok68-148",
+  "nodes": [
+    {
+      "id": "bok68-148",
+      "label": "Vigfús Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok38-139",
+      "label": "Jón Höskuldsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok54-140",
+      "label": "Ólöf Magnúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1753
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-139",
+      "target": "bok68-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-140",
+      "target": "bok68-148",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "root_id": "bok44-139",
+  "nodes": [
+    {
+      "id": "bok44-139",
+      "label": "Ketill Indriðason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok35-19",
+      "label": "Jóhanna Hólmfríður Björnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1899
+    },
+    {
+      "id": "bok31-69",
+      "label": "Indriði Þorkelsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok45-88",
+      "label": "Kristín Sigurlaug Friðlaugsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok70-97",
+      "label": "Þorkell Guðmundsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok54-102",
+      "label": "Ólöf Indriðadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok13-169",
+      "label": "Friðlaugur Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok63-247",
+      "label": "Sigurlaug Jósefsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok17-119",
+      "label": "Guðmundur Stefánsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok24-37",
+      "label": "Guðrún Þorkelsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok36-47",
+      "label": "Jóhannes Guðmundsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok64-55",
+      "label": "Sigurveig Guðmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok65-48",
+      "label": "Stefán Guðmundsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1838
+    }
+  ],
+  "links": [
+    {
+      "source": "bok44-139",
+      "target": "bok35-19",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok31-69",
+      "target": "bok44-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-88",
+      "target": "bok44-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-97",
+      "target": "bok31-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-102",
+      "target": "bok31-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-169",
+      "target": "bok45-88",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-247",
+      "target": "bok45-88",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-119",
+      "target": "bok70-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-37",
+      "target": "bok70-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-119",
+      "target": "bok36-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-119",
+      "target": "bok64-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-119",
+      "target": "bok65-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-37",
+      "target": "bok36-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-37",
+      "target": "bok64-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-37",
+      "target": "bok65-48",
+      "type": "parent_of"
+    }
+  ]
+}

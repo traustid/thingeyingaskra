@@ -1,0 +1,50 @@
+{
+  "root_id": "bok70-172",
+  "nodes": [
+    {
+      "id": "bok70-172",
+      "label": "Þórður Björnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok9-133",
+      "label": "Bóthildur Guðbrandsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok26-143",
+      "label": "Hallgrímur Þórðarson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok59-239",
+      "label": "Sigríður Þórðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1803
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-172",
+      "target": "bok9-133",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok70-172",
+      "target": "bok26-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-172",
+      "target": "bok59-239",
+      "type": "parent_of"
+    }
+  ]
+}

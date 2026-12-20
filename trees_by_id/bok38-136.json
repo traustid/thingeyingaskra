@@ -1,0 +1,89 @@
+{
+  "root_id": "bok38-136",
+  "nodes": [
+    {
+      "id": "bok38-136",
+      "label": "Jón Hjaltason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok29-140",
+      "label": "Hjalti Illugason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok1-29",
+      "label": "Aðalbjörg Einarsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok11-65",
+      "label": "Einar Hjaltason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok3-123",
+      "label": "Arnfríður Hjaltadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok44-233",
+      "label": "Kristbjörg Hjaltadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1825
+    }
+  ],
+  "links": [
+    {
+      "source": "bok29-140",
+      "target": "bok38-136",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-29",
+      "target": "bok38-136",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-140",
+      "target": "bok11-65",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-140",
+      "target": "bok3-123",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-140",
+      "target": "bok44-233",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-29",
+      "target": "bok11-65",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-29",
+      "target": "bok3-123",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-29",
+      "target": "bok44-233",
+      "type": "parent_of"
+    }
+  ]
+}

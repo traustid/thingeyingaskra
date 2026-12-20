@@ -1,0 +1,50 @@
+{
+  "root_id": "bok65-208",
+  "nodes": [
+    {
+      "id": "bok65-208",
+      "label": "Steinn Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1785
+    },
+    {
+      "id": "bok48-198",
+      "label": "Kristján Steinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok6-59",
+      "label": "Baldvin Kristjánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok45-267",
+      "label": "Kristín Jakóbína Kristjánsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1856
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-208",
+      "target": "bok48-198",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-198",
+      "target": "bok6-59",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-198",
+      "target": "bok45-267",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok41-317",
+  "nodes": [
+    {
+      "id": "bok41-317",
+      "label": "Jón Vigfússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok68-142",
+      "label": "Vigfús Halldórsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1758
+    },
+    {
+      "id": "bok3-22",
+      "label": "Anna Rafnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok56-9",
+      "label": "Rafn Hallsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1743
+    },
+    {
+      "id": "bok2-41",
+      "label": "Anna Gísladóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1744
+    }
+  ],
+  "links": [
+    {
+      "source": "bok68-142",
+      "target": "bok41-317",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-22",
+      "target": "bok41-317",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-9",
+      "target": "bok3-22",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-41",
+      "target": "bok3-22",
+      "type": "parent_of"
+    }
+  ]
+}

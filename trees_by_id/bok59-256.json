@@ -1,0 +1,200 @@
+{
+  "root_id": "bok59-256",
+  "nodes": [
+    {
+      "id": "bok59-256",
+      "label": "Sigrún Guðmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1897
+    },
+    {
+      "id": "bok17-107",
+      "label": "Guðmundur Sæmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok68-35",
+      "label": "Valgerður Jóhannesdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok36-122",
+      "label": "Jóhannes Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok20-154",
+      "label": "Guðrún Sigríður Hallgrímsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok58-291",
+      "label": "Sigríður Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok26-124",
+      "label": "Hallgrímur Ólafsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok32-255",
+      "label": "Ingveldur Árnadóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok25-283",
+      "label": "Hálfdán Hallgrímsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok53-152",
+      "label": "Ólafur Níels Hallgrímsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok4-72",
+      "label": "Árni Hallgrímsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok26-81",
+      "label": "Hallgrímur Hallgrímsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok57-227",
+      "label": "Signý Hallgrímsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok54-12",
+      "label": "Óli Hallgrímsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1859
+    }
+  ],
+  "links": [
+    {
+      "source": "bok17-107",
+      "target": "bok59-256",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-35",
+      "target": "bok59-256",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-122",
+      "target": "bok68-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-154",
+      "target": "bok68-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-291",
+      "target": "bok36-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-124",
+      "target": "bok20-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-255",
+      "target": "bok20-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-124",
+      "target": "bok25-283",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-124",
+      "target": "bok53-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-124",
+      "target": "bok4-72",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-124",
+      "target": "bok26-81",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-124",
+      "target": "bok57-227",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-124",
+      "target": "bok54-12",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-255",
+      "target": "bok25-283",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-255",
+      "target": "bok53-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-255",
+      "target": "bok4-72",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-255",
+      "target": "bok26-81",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-255",
+      "target": "bok57-227",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-255",
+      "target": "bok54-12",
+      "type": "parent_of"
+    }
+  ]
+}

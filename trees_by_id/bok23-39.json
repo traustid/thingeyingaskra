@@ -1,0 +1,38 @@
+{
+  "root_id": "bok23-39",
+  "nodes": [
+    {
+      "id": "bok23-39",
+      "label": "Guðrún Pétursdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok20-86",
+      "label": "Guðrún Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok57-221",
+      "label": "Signý Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1797
+    }
+  ],
+  "links": [
+    {
+      "source": "bok23-39",
+      "target": "bok20-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-39",
+      "target": "bok57-221",
+      "type": "parent_of"
+    }
+  ]
+}

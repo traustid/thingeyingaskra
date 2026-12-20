@@ -1,0 +1,74 @@
+{
+  "root_id": "bok1-93",
+  "nodes": [
+    {
+      "id": "bok1-93",
+      "label": "Aðalbjörg Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok62-138",
+      "label": "Sigurður Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok23-80",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok46-10",
+      "label": "Kristín Sigurðardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok47-155",
+      "label": "Kristjana Guðrún Sigurðardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok44-297",
+      "label": "Kristbjörg Sigurðardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1862
+    }
+  ],
+  "links": [
+    {
+      "source": "bok62-138",
+      "target": "bok1-93",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-138",
+      "target": "bok23-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-138",
+      "target": "bok46-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-138",
+      "target": "bok47-155",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-138",
+      "target": "bok44-297",
+      "type": "parent_of"
+    }
+  ]
+}

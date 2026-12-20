@@ -1,0 +1,38 @@
+{
+  "root_id": "bok70-48",
+  "nodes": [
+    {
+      "id": "bok70-48",
+      "label": "Þorgerður Pálsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok55-125",
+      "label": "Páll Pálsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok55-31",
+      "label": "Pálína Bergvina Pálsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1864
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-125",
+      "target": "bok70-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-125",
+      "target": "bok55-31",
+      "type": "parent_of"
+    }
+  ]
+}

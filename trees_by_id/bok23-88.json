@@ -1,0 +1,38 @@
+{
+  "root_id": "bok23-88",
+  "nodes": [
+    {
+      "id": "bok23-88",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1741
+    },
+    {
+      "id": "bok25-146",
+      "label": "Halldóra Björnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1782
+    },
+    {
+      "id": "bok65-243",
+      "label": "Steinunn Björnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1787
+    }
+  ],
+  "links": [
+    {
+      "source": "bok23-88",
+      "target": "bok25-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-88",
+      "target": "bok65-243",
+      "type": "parent_of"
+    }
+  ]
+}

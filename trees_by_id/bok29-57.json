@@ -1,0 +1,74 @@
+{
+  "root_id": "bok29-57",
+  "nodes": [
+    {
+      "id": "bok29-57",
+      "label": "Herdís Þorkelsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok70-19",
+      "label": "Þorgeir Stefánsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1717
+    },
+    {
+      "id": "bok32-157",
+      "label": "Ingibjörg Þorgeirsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok24-27",
+      "label": "Guðrún Þorgeirsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok1-54",
+      "label": "Aðalbjörg Jóhannesdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok11-75",
+      "label": "Einar Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1800
+    }
+  ],
+  "links": [
+    {
+      "source": "bok29-57",
+      "target": "bok70-19",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok29-57",
+      "target": "bok32-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-57",
+      "target": "bok24-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-157",
+      "target": "bok1-54",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-157",
+      "target": "bok11-75",
+      "type": "parent_of"
+    }
+  ]
+}

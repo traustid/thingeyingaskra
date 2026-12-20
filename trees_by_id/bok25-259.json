@@ -1,0 +1,74 @@
+{
+  "root_id": "bok25-259",
+  "nodes": [
+    {
+      "id": "bok25-259",
+      "label": "Halldóra Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok40-50",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok5-172",
+      "label": "Auður Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1892
+    },
+    {
+      "id": "bok40-60",
+      "label": "Jón Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok52-93",
+      "label": "María Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok58-363",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1897
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-259",
+      "target": "bok40-50",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok25-259",
+      "target": "bok5-172",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-259",
+      "target": "bok40-60",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-259",
+      "target": "bok52-93",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-259",
+      "target": "bok58-363",
+      "type": "parent_of"
+    }
+  ]
+}

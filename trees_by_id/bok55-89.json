@@ -1,0 +1,38 @@
+{
+  "root_id": "bok55-89",
+  "nodes": [
+    {
+      "id": "bok55-89",
+      "label": "Páll Jónasson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok56-196",
+      "label": "Rósa Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok68-236",
+      "label": "Vilhjálmur Jónasson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1869
+    }
+  ],
+  "links": [
+    {
+      "source": "bok56-196",
+      "target": "bok55-89",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-196",
+      "target": "bok68-236",
+      "type": "parent_of"
+    }
+  ]
+}

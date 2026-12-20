@@ -1,0 +1,62 @@
+{
+  "root_id": "bok23-147",
+  "nodes": [
+    {
+      "id": "bok23-147",
+      "label": "Guðrún Stefánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok50-145",
+      "label": "Malena Pálína Þorsteinsdóttir / Metúsalemsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok43-148",
+      "label": "Jóreiður Stefánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1880
+    },
+    {
+      "id": "bok66-114",
+      "label": "Sveinbjörn Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1882
+    },
+    {
+      "id": "bok65-156",
+      "label": "Stefán Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1884
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-145",
+      "target": "bok23-147",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-145",
+      "target": "bok43-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-145",
+      "target": "bok66-114",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-145",
+      "target": "bok65-156",
+      "type": "parent_of"
+    }
+  ]
+}

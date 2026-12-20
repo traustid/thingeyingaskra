@@ -1,0 +1,38 @@
+{
+  "root_id": "bok18-59",
+  "nodes": [
+    {
+      "id": "bok18-59",
+      "label": "Guðný Finnsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok13-45",
+      "label": "Finnur Þorsteinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok54-77",
+      "label": "Ólöf Einarsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1829
+    }
+  ],
+  "links": [
+    {
+      "source": "bok13-45",
+      "target": "bok18-59",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-77",
+      "target": "bok18-59",
+      "type": "parent_of"
+    }
+  ]
+}

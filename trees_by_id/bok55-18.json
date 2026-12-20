@@ -1,0 +1,50 @@
+{
+  "root_id": "bok55-18",
+  "nodes": [
+    {
+      "id": "bok55-18",
+      "label": "Pálína Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok48-79",
+      "label": "Kristján Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok1-111",
+      "label": "Aðalbjörn Hólm Kristjánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok18-225",
+      "label": "Guðný Þorbjörg Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1894
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-18",
+      "target": "bok48-79",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok55-18",
+      "target": "bok1-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-18",
+      "target": "bok18-225",
+      "type": "parent_of"
+    }
+  ]
+}

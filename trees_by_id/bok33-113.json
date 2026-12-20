@@ -1,0 +1,62 @@
+{
+  "root_id": "bok33-113",
+  "nodes": [
+    {
+      "id": "bok33-113",
+      "label": "Ingibjörg Jakobína Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok40-40",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok40-101",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok28-176",
+      "label": "Helgi Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1880
+    },
+    {
+      "id": "bok64-162",
+      "label": "Snjólaug Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1888
+    }
+  ],
+  "links": [
+    {
+      "source": "bok40-40",
+      "target": "bok33-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok40-40",
+      "target": "bok40-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok40-40",
+      "target": "bok28-176",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok40-40",
+      "target": "bok64-162",
+      "type": "parent_of"
+    }
+  ]
+}

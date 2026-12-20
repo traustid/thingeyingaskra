@@ -1,0 +1,175 @@
+{
+  "root_id": "bok1-28",
+  "nodes": [
+    {
+      "id": "bok1-28",
+      "label": "Aðalbjörg Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok17-116",
+      "label": "Guðmundur Snorrason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok11-75",
+      "label": "Einar Jóhannesson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok51-126",
+      "label": "Margrét Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok36-127",
+      "label": "Jóhannes Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok32-157",
+      "label": "Ingibjörg Þorgeirsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok70-19",
+      "label": "Þorgeir Stefánsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1717
+    },
+    {
+      "id": "bok29-57",
+      "label": "Herdís Þorkelsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok24-27",
+      "label": "Guðrún Þorgeirsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok51-57",
+      "label": "Margrét Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok20-47",
+      "label": "Guðrún Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok15-149",
+      "label": "Guðfinna Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok64-170",
+      "label": "Snorri Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok51-48",
+      "label": "Margrét Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1868
+    }
+  ],
+  "links": [
+    {
+      "source": "bok1-28",
+      "target": "bok17-116",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-75",
+      "target": "bok1-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-126",
+      "target": "bok1-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-127",
+      "target": "bok11-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-157",
+      "target": "bok11-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-19",
+      "target": "bok32-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-57",
+      "target": "bok32-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-19",
+      "target": "bok24-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-57",
+      "target": "bok24-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-28",
+      "target": "bok51-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-28",
+      "target": "bok20-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-28",
+      "target": "bok15-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-28",
+      "target": "bok64-170",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-28",
+      "target": "bok51-48",
+      "type": "parent_of"
+    }
+  ]
+}

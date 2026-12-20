@@ -1,0 +1,163 @@
+{
+  "root_id": "bok53-135",
+  "nodes": [
+    {
+      "id": "bok53-135",
+      "label": "Ólafur Gabríelsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok64-274",
+      "label": "Sólveig Eiríksdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok14-10",
+      "label": "Gabríel Ketilsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok54-99",
+      "label": "Ólöf Illugadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok54-86",
+      "label": "Ólöf Gabríelsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok56-29",
+      "label": "Ragnhildur Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok14-8",
+      "label": "Gabríel Hallgrímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok17-13",
+      "label": "Guðmundur Hallgrímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok44-142",
+      "label": "Ketill Tómasson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1737
+    },
+    {
+      "id": "bok25-261",
+      "label": "Halldóra Sigurðardóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1735
+    },
+    {
+      "id": "bok68-95",
+      "label": "Vernharður Ólafsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok54-149",
+      "label": "Ólöf Ólafsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok17-93",
+      "label": "Guðmundur Ólafsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1856
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-135",
+      "target": "bok64-274",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok14-10",
+      "target": "bok53-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-99",
+      "target": "bok53-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-10",
+      "target": "bok54-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-99",
+      "target": "bok54-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-99",
+      "target": "bok56-29",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-99",
+      "target": "bok14-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-99",
+      "target": "bok17-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-142",
+      "target": "bok14-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-261",
+      "target": "bok14-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-135",
+      "target": "bok68-95",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-135",
+      "target": "bok54-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-135",
+      "target": "bok17-93",
+      "type": "parent_of"
+    }
+  ]
+}

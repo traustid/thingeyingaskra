@@ -1,0 +1,50 @@
+{
+  "root_id": "bok45-280",
+  "nodes": [
+    {
+      "id": "bok45-280",
+      "label": "Kristín Matthíasdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1892
+    },
+    {
+      "id": "bok18-75",
+      "label": "Guðný Guðmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok12-200",
+      "label": "Emilía Guðrún Matthíasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok21-170",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1839
+    }
+  ],
+  "links": [
+    {
+      "source": "bok18-75",
+      "target": "bok45-280",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-75",
+      "target": "bok12-200",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-170",
+      "target": "bok18-75",
+      "type": "parent_of"
+    }
+  ]
+}

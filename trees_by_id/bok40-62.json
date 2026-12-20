@@ -1,0 +1,50 @@
+{
+  "root_id": "bok40-62",
+  "nodes": [
+    {
+      "id": "bok40-62",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok64-322",
+      "label": "Sólveig Sveinsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok43-84",
+      "label": "Jónína Sigríður Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok67-148",
+      "label": "Valdimar Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1860
+    }
+  ],
+  "links": [
+    {
+      "source": "bok40-62",
+      "target": "bok64-322",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok40-62",
+      "target": "bok43-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok40-62",
+      "target": "bok67-148",
+      "type": "parent_of"
+    }
+  ]
+}

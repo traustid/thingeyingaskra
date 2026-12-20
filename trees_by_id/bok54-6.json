@@ -1,0 +1,74 @@
+{
+  "root_id": "bok54-6",
+  "nodes": [
+    {
+      "id": "bok54-6",
+      "label": "Ólífer Pétursson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok55-177",
+      "label": "Pétur Eiríksson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1728
+    },
+    {
+      "id": "bok31-176",
+      "label": "Ingibjörg Hallsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok31-18",
+      "label": "Illugi Pétursson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1762
+    },
+    {
+      "id": "bok17-104",
+      "label": "Guðmundur Pétursson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok6-258",
+      "label": "Benjamín Jónsson \"sterki\"",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1777
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-177",
+      "target": "bok54-6",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-176",
+      "target": "bok54-6",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-177",
+      "target": "bok31-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-177",
+      "target": "bok17-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-176",
+      "target": "bok6-258",
+      "type": "parent_of"
+    }
+  ]
+}

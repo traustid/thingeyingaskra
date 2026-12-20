@@ -1,0 +1,38 @@
+{
+  "root_id": "bok34-36",
+  "nodes": [
+    {
+      "id": "bok34-36",
+      "label": "Johan Henrik Biering",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1779
+    },
+    {
+      "id": "bok52-210",
+      "label": "Mekkin Sigfúsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok53-26",
+      "label": "Níels Bjering",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1815
+    }
+  ],
+  "links": [
+    {
+      "source": "bok34-36",
+      "target": "bok52-210",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok34-36",
+      "target": "bok53-26",
+      "type": "parent_of"
+    }
+  ]
+}

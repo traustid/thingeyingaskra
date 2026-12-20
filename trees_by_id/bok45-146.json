@@ -1,0 +1,86 @@
+{
+  "root_id": "bok45-146",
+  "nodes": [
+    {
+      "id": "bok45-146",
+      "label": "Kristín Ívarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok41-202",
+      "label": "Jón Sigurðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok63-237",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok2-96",
+      "label": "Anna Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok68-241",
+      "label": "Jónas Vilhjálmur Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok25-82",
+      "label": "Halldór Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok2-127",
+      "label": "Anna Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1871
+    }
+  ],
+  "links": [
+    {
+      "source": "bok45-146",
+      "target": "bok41-202",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-202",
+      "target": "bok63-237",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-202",
+      "target": "bok2-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-202",
+      "target": "bok68-241",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-202",
+      "target": "bok25-82",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-202",
+      "target": "bok2-127",
+      "type": "parent_of"
+    }
+  ]
+}

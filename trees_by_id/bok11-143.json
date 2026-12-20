@@ -1,0 +1,89 @@
+{
+  "root_id": "bok11-143",
+  "nodes": [
+    {
+      "id": "bok11-143",
+      "label": "Eiríkur Eiríksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok11-133",
+      "label": "Eiríkur Andrésson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1752
+    },
+    {
+      "id": "bok25-174",
+      "label": "Halldóra Halldórsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok9-145",
+      "label": "Brandur Eiríksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok1-233",
+      "label": "Andrés Eiríksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok37-168",
+      "label": "Jón Eiríksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-133",
+      "target": "bok11-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-174",
+      "target": "bok11-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-133",
+      "target": "bok9-145",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-133",
+      "target": "bok1-233",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-133",
+      "target": "bok37-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-174",
+      "target": "bok9-145",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-174",
+      "target": "bok1-233",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-174",
+      "target": "bok37-168",
+      "type": "parent_of"
+    }
+  ]
+}

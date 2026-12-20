@@ -1,0 +1,86 @@
+{
+  "root_id": "bok71-171",
+  "nodes": [
+    {
+      "id": "bok71-171",
+      "label": "Þórunn Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok8-181",
+      "label": "Björn Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok61-96",
+      "label": "Sigurður Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok16-185",
+      "label": "Guðmundur Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok51-55",
+      "label": "Margrét Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok43-92",
+      "label": "Jónína Margrét Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok47-105",
+      "label": "Kristjana Þórunn Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1859
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-171",
+      "target": "bok8-181",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-171",
+      "target": "bok61-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-171",
+      "target": "bok16-185",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-171",
+      "target": "bok51-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-55",
+      "target": "bok43-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-55",
+      "target": "bok47-105",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "root_id": "bok32-245",
+  "nodes": [
+    {
+      "id": "bok32-245",
+      "label": "Ingunn Steinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok65-202",
+      "label": "Steinn Gíslason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok68-105",
+      "label": "Vigdís Einarsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok70-212",
+      "label": "Þórður Steinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1796
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-202",
+      "target": "bok32-245",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-105",
+      "target": "bok32-245",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-202",
+      "target": "bok70-212",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-105",
+      "target": "bok70-212",
+      "type": "parent_of"
+    }
+  ]
+}

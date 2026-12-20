@@ -1,0 +1,38 @@
+{
+  "root_id": "bok26-54",
+  "nodes": [
+    {
+      "id": "bok26-54",
+      "label": "Hallgrímur Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok19-214",
+      "label": "Guðrún Eiríksdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok44-230",
+      "label": "Kristbjörg Hallgrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1833
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-54",
+      "target": "bok19-214",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok26-54",
+      "target": "bok44-230",
+      "type": "parent_of"
+    }
+  ]
+}

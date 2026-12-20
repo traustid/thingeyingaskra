@@ -1,0 +1,224 @@
+{
+  "root_id": "bok48-182",
+  "nodes": [
+    {
+      "id": "bok48-182",
+      "label": "Kristján Sigurgeirsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok72-21",
+      "label": "Þuríður Björnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok63-60",
+      "label": "Sigurgeir Stefánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok35-130",
+      "label": "Jóhanna Pálína Pálsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok6-218",
+      "label": "Benedikt Sigurgeirsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1877
+    },
+    {
+      "id": "bok30-156",
+      "label": "Petrína Hólmfríður Sigurgeirsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1879
+    },
+    {
+      "id": "bok65-23",
+      "label": "Stefán Björnsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok8-168",
+      "label": "Björn Einarsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok69-126",
+      "label": "Þóra Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1785
+    },
+    {
+      "id": "bok6-124",
+      "label": "Benedikt Björnsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok11-23",
+      "label": "Einar Björnsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok8-166",
+      "label": "Björn Björnsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok25-281",
+      "label": "Hálfdán Björnsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok9-64",
+      "label": "Björn Kristjánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1898
+    },
+    {
+      "id": "bok44-134",
+      "label": "Kári Kristjánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1900
+    },
+    {
+      "id": "bok4-202",
+      "label": "Arnór Kristjánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1900
+    }
+  ],
+  "links": [
+    {
+      "source": "bok48-182",
+      "target": "bok72-21",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok63-60",
+      "target": "bok48-182",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-130",
+      "target": "bok48-182",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-60",
+      "target": "bok6-218",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-60",
+      "target": "bok30-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-130",
+      "target": "bok6-218",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-130",
+      "target": "bok30-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-23",
+      "target": "bok63-60",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-168",
+      "target": "bok65-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-126",
+      "target": "bok65-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-168",
+      "target": "bok6-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-168",
+      "target": "bok11-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-168",
+      "target": "bok8-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-168",
+      "target": "bok25-281",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-126",
+      "target": "bok6-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-126",
+      "target": "bok11-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-126",
+      "target": "bok8-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-126",
+      "target": "bok25-281",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-182",
+      "target": "bok9-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-182",
+      "target": "bok44-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-182",
+      "target": "bok4-202",
+      "type": "parent_of"
+    }
+  ]
+}

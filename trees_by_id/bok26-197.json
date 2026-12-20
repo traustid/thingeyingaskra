@@ -1,0 +1,142 @@
+{
+  "root_id": "bok26-197",
+  "nodes": [
+    {
+      "id": "bok26-197",
+      "label": "Hans Friðrik Ferdinand Hansson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok26-206",
+      "label": "Hans Jakob Hansson Bjering",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok13-236",
+      "label": "Friðrika Sesselja Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok44-103",
+      "label": "Jónína Katrín Hansdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok50-154",
+      "label": "Málfríður Anna Hansdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok32-169",
+      "label": "Ingibjörg Vigfúsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok68-139",
+      "label": "Vigfús Guðmundsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok45-12",
+      "label": "Kristín Andrésdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok28-107",
+      "label": "Helga Vigfúsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok48-210",
+      "label": "Kristján Vigfússon",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1826
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-206",
+      "target": "bok26-197",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-236",
+      "target": "bok26-197",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-206",
+      "target": "bok44-103",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-206",
+      "target": "bok50-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-236",
+      "target": "bok44-103",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-236",
+      "target": "bok50-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-169",
+      "target": "bok26-206",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-139",
+      "target": "bok32-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-12",
+      "target": "bok32-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-139",
+      "target": "bok28-107",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-139",
+      "target": "bok48-210",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-12",
+      "target": "bok28-107",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-12",
+      "target": "bok48-210",
+      "type": "parent_of"
+    }
+  ]
+}

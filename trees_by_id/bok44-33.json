@@ -1,0 +1,176 @@
+{
+  "root_id": "bok44-33",
+  "nodes": [
+    {
+      "id": "bok44-33",
+      "label": "Karl Friðrik Baldvinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok6-49",
+      "label": "Baldvin Jónatansson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok42-246",
+      "label": "Jónatan Baldvinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok42-262",
+      "label": "Jónatan Gíslason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok14-130",
+      "label": "Gísli Rafnsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok1-209",
+      "label": "Aldís Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok44-72",
+      "label": "Karólína Soffía Gísladóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok38-6",
+      "label": "Jón Gíslason",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok2-40",
+      "label": "Anna Gísladóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok20-16",
+      "label": "Guðrún Gísladóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok26-66",
+      "label": "Hallgrímur Gíslason",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok50-44",
+      "label": "Magnús Gíslason",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1830
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-49",
+      "target": "bok44-33",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-49",
+      "target": "bok42-246",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-262",
+      "target": "bok6-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-130",
+      "target": "bok42-262",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-209",
+      "target": "bok42-262",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-130",
+      "target": "bok44-72",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-130",
+      "target": "bok38-6",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-130",
+      "target": "bok2-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-130",
+      "target": "bok20-16",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-130",
+      "target": "bok26-66",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-130",
+      "target": "bok50-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-209",
+      "target": "bok44-72",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-209",
+      "target": "bok38-6",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-209",
+      "target": "bok2-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-209",
+      "target": "bok20-16",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-209",
+      "target": "bok26-66",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-209",
+      "target": "bok50-44",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok10-148",
+  "nodes": [
+    {
+      "id": "bok10-148",
+      "label": "Egill Hallgrímsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok26-53",
+      "label": "Hallgrímur Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1752
+    },
+    {
+      "id": "bok31-172",
+      "label": "Ingibjörg Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok32-239",
+      "label": "Ingunn Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok24-70",
+      "label": "Guðrún Þórarinsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1725
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-53",
+      "target": "bok10-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-53",
+      "target": "bok31-172",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-53",
+      "target": "bok32-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-70",
+      "target": "bok26-53",
+      "type": "parent_of"
+    }
+  ]
+}

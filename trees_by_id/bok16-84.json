@@ -1,0 +1,98 @@
+{
+  "root_id": "bok16-84",
+  "nodes": [
+    {
+      "id": "bok16-84",
+      "label": "Guðlaugur Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1888
+    },
+    {
+      "id": "bok37-113",
+      "label": "Jón Björnsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok60-75",
+      "label": "Sigurbjörg Davíðsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok12-52",
+      "label": "Elín Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok15-228",
+      "label": "Guðjón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok40-53",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok9-107",
+      "label": "Björn Þórðarson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok44-181",
+      "label": "Konráð Benjamín Gíslason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1859
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-113",
+      "target": "bok16-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-75",
+      "target": "bok16-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-113",
+      "target": "bok12-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-113",
+      "target": "bok15-228",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-113",
+      "target": "bok40-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-107",
+      "target": "bok37-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-84",
+      "target": "bok44-181",
+      "type": "parent_of"
+    }
+  ]
+}

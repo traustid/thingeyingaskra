@@ -1,0 +1,74 @@
+{
+  "root_id": "bok24-82",
+  "nodes": [
+    {
+      "id": "bok24-82",
+      "label": "Guðvarður Björnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok8-56",
+      "label": "Björg Hrólfsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok38-69",
+      "label": "Jón Guðvarðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok58-135",
+      "label": "Sigríður Guðvarðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok44-315",
+      "label": "Kristbjörn Guðvarðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok33-174",
+      "label": "Kristján Jens Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1849
+    }
+  ],
+  "links": [
+    {
+      "source": "bok24-82",
+      "target": "bok8-56",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok24-82",
+      "target": "bok38-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-82",
+      "target": "bok58-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-82",
+      "target": "bok44-315",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-69",
+      "target": "bok33-174",
+      "type": "parent_of"
+    }
+  ]
+}

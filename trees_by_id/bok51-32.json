@@ -1,0 +1,113 @@
+{
+  "root_id": "bok51-32",
+  "nodes": [
+    {
+      "id": "bok51-32",
+      "label": "Margrét Ebenesersdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok10-108",
+      "label": "Ebeneser Helgason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok50-166",
+      "label": "Málfríður Oddsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok30-30",
+      "label": "Hólmfríður Ebenezersdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok53-92",
+      "label": "Oddur Ebenesersson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok58-74",
+      "label": "Sigríður Ebenesersdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok28-181",
+      "label": "Helgi Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1730
+    },
+    {
+      "id": "bok57-232",
+      "label": "Signý Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1732
+    }
+  ],
+  "links": [
+    {
+      "source": "bok10-108",
+      "target": "bok51-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-166",
+      "target": "bok51-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-108",
+      "target": "bok30-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-108",
+      "target": "bok53-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-108",
+      "target": "bok58-74",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-166",
+      "target": "bok30-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-166",
+      "target": "bok53-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-166",
+      "target": "bok58-74",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-181",
+      "target": "bok10-108",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-232",
+      "target": "bok10-108",
+      "type": "parent_of"
+    }
+  ]
+}

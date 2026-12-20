@@ -1,0 +1,38 @@
+{
+  "root_id": "bok1-247",
+  "nodes": [
+    {
+      "id": "bok1-247",
+      "label": "Andrés Jónasson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok31-189",
+      "label": "Ingibjörg Jakobína Andrésdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok42-27",
+      "label": "Jónas Andrésson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok1-247",
+      "target": "bok31-189",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-247",
+      "target": "bok42-27",
+      "type": "parent_of"
+    }
+  ]
+}

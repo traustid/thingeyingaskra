@@ -1,0 +1,91 @@
+{
+  "root_id": "bok57-77",
+  "nodes": [
+    {
+      "id": "bok57-77",
+      "label": "Ólöf Sesselja Kristjánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok46-129",
+      "label": "Kristján Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok63-229",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok19-175",
+      "label": "Guðrún Davíðsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok10-36",
+      "label": "Davíð Grímsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok23-126",
+      "label": "Guðrún Skúladóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok57-37",
+      "label": "Sesselja Davíðsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1801
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-129",
+      "target": "bok57-77",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-229",
+      "target": "bok57-77",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-175",
+      "target": "bok63-229",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-36",
+      "target": "bok19-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-126",
+      "target": "bok19-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-36",
+      "target": "bok57-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-126",
+      "target": "bok57-37",
+      "type": "parent_of"
+    }
+  ]
+}

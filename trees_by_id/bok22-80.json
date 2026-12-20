@@ -1,0 +1,67 @@
+{
+  "root_id": "bok22-80",
+  "nodes": [
+    {
+      "id": "bok22-80",
+      "label": "Guðrún Jósefsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1884
+    },
+    {
+      "id": "bok25-126",
+      "label": "Halldór Þorgrímsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1883
+    },
+    {
+      "id": "bok43-180",
+      "label": "Jósef Kristjánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok6-11",
+      "label": "Baldína Hallgrímsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok58-367",
+      "label": "Sigríður Jósefsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1881
+    }
+  ],
+  "links": [
+    {
+      "source": "bok22-80",
+      "target": "bok25-126",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok43-180",
+      "target": "bok22-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-11",
+      "target": "bok22-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok43-180",
+      "target": "bok58-367",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-11",
+      "target": "bok58-367",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok5-7",
+  "nodes": [
+    {
+      "id": "bok5-7",
+      "label": "Ása Ásgrímsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok5-54",
+      "label": "Ásgrímur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok18-26",
+      "label": "Guðný Ásgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok69-172",
+      "label": "Þóranna Ásgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok57-214",
+      "label": "Signý Ásgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1820
+    }
+  ],
+  "links": [
+    {
+      "source": "bok5-54",
+      "target": "bok5-7",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-54",
+      "target": "bok18-26",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-54",
+      "target": "bok69-172",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-54",
+      "target": "bok57-214",
+      "type": "parent_of"
+    }
+  ]
+}

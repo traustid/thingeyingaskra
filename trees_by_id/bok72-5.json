@@ -1,0 +1,50 @@
+{
+  "root_id": "bok72-5",
+  "nodes": [
+    {
+      "id": "bok72-5",
+      "label": "Þuríður Andrésdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1785
+    },
+    {
+      "id": "bok27-86",
+      "label": "Helga Hallsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1745
+    },
+    {
+      "id": "bok51-9",
+      "label": "Margrét Andrésdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok45-12",
+      "label": "Kristín Andrésdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1778
+    }
+  ],
+  "links": [
+    {
+      "source": "bok27-86",
+      "target": "bok72-5",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-86",
+      "target": "bok51-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-86",
+      "target": "bok45-12",
+      "type": "parent_of"
+    }
+  ]
+}

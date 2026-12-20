@@ -1,0 +1,180 @@
+{
+  "root_id": "bok23-114",
+  "nodes": [
+    {
+      "id": "bok23-114",
+      "label": "Guðrún Sigurhanna Pétursdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1897
+    },
+    {
+      "id": "bok55-211",
+      "label": "Pétur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok30-169",
+      "label": "Hólmfríður Sigurlaug Eiríksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok37-152",
+      "label": "Jón Einarsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok63-230",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok21-126",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok41-55",
+      "label": "Jón Magnússon",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok69-31",
+      "label": "Þorbjörg Einarsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok19-188",
+      "label": "Guðrún Einarsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok8-169",
+      "label": "Björn Einarsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok69-102",
+      "label": "Þóra Einarsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok11-30",
+      "label": "Einar Einarsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok3-81",
+      "label": "Ari Jónsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok34-105",
+      "label": "Jóhann Jónsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1840
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-211",
+      "target": "bok23-114",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-169",
+      "target": "bok23-114",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-152",
+      "target": "bok55-211",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-230",
+      "target": "bok55-211",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-126",
+      "target": "bok37-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-55",
+      "target": "bok63-230",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-31",
+      "target": "bok63-230",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-126",
+      "target": "bok19-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-126",
+      "target": "bok8-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-126",
+      "target": "bok69-102",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-126",
+      "target": "bok11-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-55",
+      "target": "bok3-81",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-55",
+      "target": "bok34-105",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-31",
+      "target": "bok3-81",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-31",
+      "target": "bok34-105",
+      "type": "parent_of"
+    }
+  ]
+}

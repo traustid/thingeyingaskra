@@ -1,0 +1,96 @@
+{
+  "root_id": "bok31-99",
+  "nodes": [
+    {
+      "id": "bok31-99",
+      "label": "Ingibjörg Ásta Benediktsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok6-108",
+      "label": "Benedikt Benediktsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok51-96",
+      "label": "Margrét Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok37-83",
+      "label": "Jón Benediktsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok13-91",
+      "label": "Friðbjörn Benediktsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok41-111",
+      "label": "Jón Pálsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok32-114",
+      "label": "Ingibjörg Ólafsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1761
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-108",
+      "target": "bok31-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-96",
+      "target": "bok31-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-108",
+      "target": "bok37-83",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-108",
+      "target": "bok13-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-96",
+      "target": "bok37-83",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-96",
+      "target": "bok13-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-111",
+      "target": "bok51-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-114",
+      "target": "bok51-96",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "root_id": "bok60-112",
+  "nodes": [
+    {
+      "id": "bok60-112",
+      "label": "Sigurbjörg Halldórsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok25-36",
+      "label": "Halldór Eiríksson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok54-120",
+      "label": "Ósk Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok52-55",
+      "label": "María Halldórsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok11-148",
+      "label": "Eiríkur Halldórsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok28-18",
+      "label": "Helga Magnúsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok37-37",
+      "label": "Jón Árnason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1744
+    },
+    {
+      "id": "bok70-32",
+      "label": "Þorgerður Indriðadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1744
+    },
+    {
+      "id": "bok50-63",
+      "label": "Magnús Gunnlaugsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok33-75",
+      "label": "Jakobína Magnea Magnúsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1881
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-36",
+      "target": "bok60-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-120",
+      "target": "bok60-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-36",
+      "target": "bok52-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-120",
+      "target": "bok52-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-148",
+      "target": "bok25-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-18",
+      "target": "bok25-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-37",
+      "target": "bok54-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-32",
+      "target": "bok54-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-112",
+      "target": "bok50-63",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-63",
+      "target": "bok33-75",
+      "type": "parent_of"
+    }
+  ]
+}

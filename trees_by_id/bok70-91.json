@@ -1,0 +1,50 @@
+{
+  "root_id": "bok70-91",
+  "nodes": [
+    {
+      "id": "bok70-91",
+      "label": "Þorkell Ásmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok21-62",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1740
+    },
+    {
+      "id": "bok16-69",
+      "label": "Guðlaugur Ásmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok37-61",
+      "label": "Jón Ásmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1789
+    }
+  ],
+  "links": [
+    {
+      "source": "bok21-62",
+      "target": "bok70-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-62",
+      "target": "bok16-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-62",
+      "target": "bok37-61",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok31-48",
+  "nodes": [
+    {
+      "id": "bok31-48",
+      "label": "Indriði Indriðason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok31-49",
+      "label": "Indriði Indriðason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok58-184",
+      "label": "Sigríður Indriðadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1867
+    }
+  ],
+  "links": [
+    {
+      "source": "bok31-49",
+      "target": "bok31-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-49",
+      "target": "bok58-184",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok46-102",
+  "nodes": [
+    {
+      "id": "bok46-102",
+      "label": "Kristinn Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok37-196",
+      "label": "Jón Friðbjörnsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok13-103",
+      "label": "Friðbjörn Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1898
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-196",
+      "target": "bok46-102",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-196",
+      "target": "bok13-103",
+      "type": "parent_of"
+    }
+  ]
+}

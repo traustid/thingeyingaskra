@@ -1,0 +1,98 @@
+{
+  "root_id": "bok32-276",
+  "nodes": [
+    {
+      "id": "bok32-276",
+      "label": "Ingveldur Sæmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok7-145",
+      "label": "Bjarni Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok18-13",
+      "label": "Guðný Aradóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok24-175",
+      "label": "Gunnlaugur Sæmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok50-131",
+      "label": "Magnús Sæmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok3-80",
+      "label": "Ari Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1730
+    },
+    {
+      "id": "bok27-11",
+      "label": "Helga Árnadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok15-210",
+      "label": "Guðjón Bjarnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1836
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-276",
+      "target": "bok7-145",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok18-13",
+      "target": "bok32-276",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-13",
+      "target": "bok24-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-13",
+      "target": "bok50-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-80",
+      "target": "bok18-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-11",
+      "target": "bok18-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-276",
+      "target": "bok15-210",
+      "type": "parent_of"
+    }
+  ]
+}

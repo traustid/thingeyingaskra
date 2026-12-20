@@ -1,0 +1,50 @@
+{
+  "root_id": "bok58-267",
+  "nodes": [
+    {
+      "id": "bok58-267",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok71-31",
+      "label": "Þorsteinn Flóventsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok41-288",
+      "label": "Jón Þorsteinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1751
+    },
+    {
+      "id": "bok66-32",
+      "label": "Steinvör Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1791
+    }
+  ],
+  "links": [
+    {
+      "source": "bok58-267",
+      "target": "bok71-31",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok41-288",
+      "target": "bok58-267",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-288",
+      "target": "bok66-32",
+      "type": "parent_of"
+    }
+  ]
+}

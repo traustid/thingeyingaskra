@@ -1,0 +1,50 @@
+{
+  "root_id": "bok58-89",
+  "nodes": [
+    {
+      "id": "bok58-89",
+      "label": "Sigríður Elíasdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok24-121",
+      "label": "Gunnar Kristjánsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok11-180",
+      "label": "Elías Gunnarsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok66-134",
+      "label": "Sveinn Gunnarsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1881
+    }
+  ],
+  "links": [
+    {
+      "source": "bok58-89",
+      "target": "bok24-121",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok58-89",
+      "target": "bok11-180",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-89",
+      "target": "bok66-134",
+      "type": "parent_of"
+    }
+  ]
+}

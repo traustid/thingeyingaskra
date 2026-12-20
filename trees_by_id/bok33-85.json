@@ -1,0 +1,62 @@
+{
+  "root_id": "bok33-85",
+  "nodes": [
+    {
+      "id": "bok33-85",
+      "label": "Jakobína Guðmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok53-122",
+      "label": "Ólafur Sigurjón Bjarnason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok42-184",
+      "label": "Jónas Björn Ólafsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok29-148",
+      "label": "Hjörtur Júlíus Ólafsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1883
+    },
+    {
+      "id": "bok43-190",
+      "label": "Hjörtur Júlíus Ólafsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1883
+    }
+  ],
+  "links": [
+    {
+      "source": "bok33-85",
+      "target": "bok53-122",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok33-85",
+      "target": "bok42-184",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-85",
+      "target": "bok29-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-85",
+      "target": "bok43-190",
+      "type": "parent_of"
+    }
+  ]
+}

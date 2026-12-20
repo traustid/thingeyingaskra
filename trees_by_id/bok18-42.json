@@ -1,0 +1,50 @@
+{
+  "root_id": "bok18-42",
+  "nodes": [
+    {
+      "id": "bok18-42",
+      "label": "Guðný Björnsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok13-179",
+      "label": "Friðrik Árnason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok60-223",
+      "label": "Sigurbjörn Friðriksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok13-175",
+      "label": "Friðný Friðriksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1834
+    }
+  ],
+  "links": [
+    {
+      "source": "bok18-42",
+      "target": "bok13-179",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok18-42",
+      "target": "bok60-223",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-42",
+      "target": "bok13-175",
+      "type": "parent_of"
+    }
+  ]
+}

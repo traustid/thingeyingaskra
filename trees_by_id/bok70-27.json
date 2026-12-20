@@ -1,0 +1,89 @@
+{
+  "root_id": "bok70-27",
+  "nodes": [
+    {
+      "id": "bok70-27",
+      "label": "Þorgerður Guðrún Gunnarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok24-95",
+      "label": "Gunnar Grímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok35-5",
+      "label": "Jóhanna Andrésdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok8-36",
+      "label": "Björg Gunnarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok31-166",
+      "label": "Ingibjörg Gunnarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok14-154",
+      "label": "Grímur Andrés Gunnarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1866
+    }
+  ],
+  "links": [
+    {
+      "source": "bok24-95",
+      "target": "bok70-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-5",
+      "target": "bok70-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-95",
+      "target": "bok8-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-95",
+      "target": "bok31-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-95",
+      "target": "bok14-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-5",
+      "target": "bok8-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-5",
+      "target": "bok31-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-5",
+      "target": "bok14-154",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "root_id": "bok8-148",
+  "nodes": [
+    {
+      "id": "bok8-148",
+      "label": "Björn Björnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok9-84",
+      "label": "Björn Pálsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok1-45",
+      "label": "Aðalbjörg Helgadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok56-122",
+      "label": "Rebekka Björnsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok30-25",
+      "label": "Hólmfríður Björnsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok18-41",
+      "label": "Guðný Björnsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok1-24",
+      "label": "Aðalbjörg Björnsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok28-129",
+      "label": "Helgi Benediktsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1765
+    }
+  ],
+  "links": [
+    {
+      "source": "bok9-84",
+      "target": "bok8-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-45",
+      "target": "bok8-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-84",
+      "target": "bok56-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-84",
+      "target": "bok30-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-84",
+      "target": "bok18-41",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-84",
+      "target": "bok1-24",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-45",
+      "target": "bok56-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-45",
+      "target": "bok30-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-45",
+      "target": "bok18-41",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-45",
+      "target": "bok1-24",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-129",
+      "target": "bok1-45",
+      "type": "parent_of"
+    }
+  ]
+}

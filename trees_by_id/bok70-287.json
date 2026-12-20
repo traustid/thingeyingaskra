@@ -1,0 +1,50 @@
+{
+  "root_id": "bok70-287",
+  "nodes": [
+    {
+      "id": "bok70-287",
+      "label": "Þórlaug Oddsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1742
+    },
+    {
+      "id": "bok8-92",
+      "label": "Björg Nikulásdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1711
+    },
+    {
+      "id": "bok4-37",
+      "label": "Árni Dínusson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok8-22",
+      "label": "Björg Dínusdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1774
+    }
+  ],
+  "links": [
+    {
+      "source": "bok8-92",
+      "target": "bok70-287",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-287",
+      "target": "bok4-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-287",
+      "target": "bok8-22",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok53-176",
+  "nodes": [
+    {
+      "id": "bok53-176",
+      "label": "Ólafur Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok51-130",
+      "label": "Margrét Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok51-136",
+      "label": "Margrét Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok17-90",
+      "label": "Guðmundur Ólafsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-176",
+      "target": "bok51-130",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok53-176",
+      "target": "bok51-136",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok53-176",
+      "target": "bok17-90",
+      "type": "parent_of"
+    }
+  ]
+}

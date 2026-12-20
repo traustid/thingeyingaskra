@@ -1,0 +1,176 @@
+{
+  "root_id": "bok64-24",
+  "nodes": [
+    {
+      "id": "bok64-24",
+      "label": "Sigurpáll Jóhannsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok34-62",
+      "label": "Jóhann Friðbergsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok58-70",
+      "label": "Sigríður Davíðsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok8-7",
+      "label": "Björg Ágústa Jóhannsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok26-98",
+      "label": "Sigurjón Hallgrímur Jóhannsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1877
+    },
+    {
+      "id": "bok24-191",
+      "label": "Gyða Finnbogadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok13-33",
+      "label": "Finnbogi Hjálmarsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1783
+    },
+    {
+      "id": "bok66-38",
+      "label": "Steinvör Sigmundsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok54-84",
+      "label": "Ólöf Finnbogadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok45-82",
+      "label": "Kristín Finnbogadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok71-30",
+      "label": "Þorsteinn Finnbogason",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok29-120",
+      "label": "Hjálmar Finnbogason",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1823
+    }
+  ],
+  "links": [
+    {
+      "source": "bok34-62",
+      "target": "bok64-24",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-70",
+      "target": "bok64-24",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-62",
+      "target": "bok8-7",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-62",
+      "target": "bok26-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-70",
+      "target": "bok8-7",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-70",
+      "target": "bok26-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-191",
+      "target": "bok58-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-33",
+      "target": "bok24-191",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-38",
+      "target": "bok24-191",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-33",
+      "target": "bok54-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-33",
+      "target": "bok45-82",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-33",
+      "target": "bok71-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-33",
+      "target": "bok29-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-38",
+      "target": "bok54-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-38",
+      "target": "bok45-82",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-38",
+      "target": "bok71-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-38",
+      "target": "bok29-120",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok15-92",
+  "nodes": [
+    {
+      "id": "bok15-92",
+      "label": "Guðbjörg Jörundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1890
+    },
+    {
+      "id": "bok2-81",
+      "label": "Anna Jónasdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok6-13",
+      "label": "Baldrún Jörundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1886
+    },
+    {
+      "id": "bok60-247",
+      "label": "Sigurbjörn Jörundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1888
+    },
+    {
+      "id": "bok12-203",
+      "label": "Emilía Jörundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1892
+    }
+  ],
+  "links": [
+    {
+      "source": "bok2-81",
+      "target": "bok15-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-81",
+      "target": "bok6-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-81",
+      "target": "bok60-247",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-81",
+      "target": "bok12-203",
+      "type": "parent_of"
+    }
+  ]
+}

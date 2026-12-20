@@ -1,0 +1,207 @@
+{
+  "root_id": "bok24-15",
+  "nodes": [
+    {
+      "id": "bok24-15",
+      "label": "Guðrún Sesselja Þorleifsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok70-162",
+      "label": "Þorleifur Ólafsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok45-34",
+      "label": "Kristín Benediktsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok59-222",
+      "label": "Sigríður Þorleifsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok6-81",
+      "label": "Baldvin Þorleifsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok53-232",
+      "label": "Ólafur Þorleifsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok70-166",
+      "label": "Þorleifur Þorleifsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok53-231",
+      "label": "Ólafur Þorleifsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok6-236",
+      "label": "Benedikt Þormóðsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok46-75",
+      "label": "Kristín Þorláksdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok70-130",
+      "label": "Þorlákur Jónsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1741
+    },
+    {
+      "id": "bok57-91",
+      "label": "Sesselja Oddsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok54-182",
+      "label": "Ólöf Þorláksdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok13-200",
+      "label": "Friðrik Kristinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1885
+    },
+    {
+      "id": "bok6-58",
+      "label": "Baldvin Kristinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1887
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-162",
+      "target": "bok24-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-34",
+      "target": "bok24-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-162",
+      "target": "bok59-222",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-162",
+      "target": "bok6-81",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-162",
+      "target": "bok53-232",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-162",
+      "target": "bok70-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-34",
+      "target": "bok59-222",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-34",
+      "target": "bok6-81",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-34",
+      "target": "bok53-232",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-34",
+      "target": "bok70-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-231",
+      "target": "bok70-162",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-236",
+      "target": "bok45-34",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-75",
+      "target": "bok45-34",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-130",
+      "target": "bok46-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-91",
+      "target": "bok46-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-130",
+      "target": "bok54-182",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-91",
+      "target": "bok54-182",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-15",
+      "target": "bok13-200",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-15",
+      "target": "bok6-58",
+      "type": "parent_of"
+    }
+  ]
+}

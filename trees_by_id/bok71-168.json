@@ -1,0 +1,86 @@
+{
+  "root_id": "bok71-168",
+  "nodes": [
+    {
+      "id": "bok71-168",
+      "label": "Þórunn Guðmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok57-118",
+      "label": "Sigfinnur Jósafat Sigurjónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok52-62",
+      "label": "María Jóhannesdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok36-164",
+      "label": "Jóhannes Nikulásson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok71-194",
+      "label": "Þórunn Jósefsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok36-185",
+      "label": "Jóhannes Sigfinnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok44-155",
+      "label": "Kjartan Sigfinnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1900
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-168",
+      "target": "bok57-118",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok52-62",
+      "target": "bok71-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-164",
+      "target": "bok52-62",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-194",
+      "target": "bok52-62",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-168",
+      "target": "bok36-185",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-168",
+      "target": "bok44-155",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok26-90",
+  "nodes": [
+    {
+      "id": "bok26-90",
+      "label": "Hallgrímur Hannes Sigurðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok23-76",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok4-18",
+      "label": "Árni Árnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok16-129",
+      "label": "Guðmundur Árnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok63-190",
+      "label": "Sigurlaug Hallgrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1893
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-90",
+      "target": "bok23-76",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok26-90",
+      "target": "bok4-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-90",
+      "target": "bok16-129",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-90",
+      "target": "bok63-190",
+      "type": "parent_of"
+    }
+  ]
+}

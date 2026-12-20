@@ -1,0 +1,38 @@
+{
+  "root_id": "bok22-11",
+  "nodes": [
+    {
+      "id": "bok22-11",
+      "label": "Guðrún Björg Nikulásdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1900
+    },
+    {
+      "id": "bok14-7",
+      "label": "Geirdís Árnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1879
+    },
+    {
+      "id": "bok5-180",
+      "label": "Axel Nikulásson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1898
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-7",
+      "target": "bok22-11",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-7",
+      "target": "bok5-180",
+      "type": "parent_of"
+    }
+  ]
+}

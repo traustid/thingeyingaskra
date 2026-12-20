@@ -1,0 +1,38 @@
+{
+  "root_id": "bok35-135",
+  "nodes": [
+    {
+      "id": "bok35-135",
+      "label": "Jóhanna Pétursdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok35-12",
+      "label": "Jóhanna Bjarnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok7-162",
+      "label": "Bjarni Pétursson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1808
+    }
+  ],
+  "links": [
+    {
+      "source": "bok35-12",
+      "target": "bok35-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-12",
+      "target": "bok7-162",
+      "type": "parent_of"
+    }
+  ]
+}

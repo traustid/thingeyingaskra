@@ -1,0 +1,62 @@
+{
+  "root_id": "bok68-143",
+  "nodes": [
+    {
+      "id": "bok68-143",
+      "label": "Vigfús Hallsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": null
+    },
+    {
+      "id": "bok12-28",
+      "label": "Elín Guðlaugsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok56-228",
+      "label": "Rósa Vigfúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok54-179",
+      "label": "Ólöf Vigfúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok3-152",
+      "label": "Arnfríður Vigfúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1871
+    }
+  ],
+  "links": [
+    {
+      "source": "bok68-143",
+      "target": "bok12-28",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok68-143",
+      "target": "bok56-228",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-143",
+      "target": "bok54-179",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-143",
+      "target": "bok3-152",
+      "type": "parent_of"
+    }
+  ]
+}

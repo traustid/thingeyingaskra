@@ -1,0 +1,108 @@
+{
+  "root_id": "bok60-144",
+  "nodes": [
+    {
+      "id": "bok60-144",
+      "label": "Sigurbjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok42-34",
+      "label": "Jónas Benediktsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok41-111",
+      "label": "Jón Pálsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok32-114",
+      "label": "Ingibjörg Ólafsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok51-96",
+      "label": "Margrét Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok32-21",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok6-173",
+      "label": "Benedikt Jónasson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok47-17",
+      "label": "Kristjana Benediktsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1869
+    }
+  ],
+  "links": [
+    {
+      "source": "bok60-144",
+      "target": "bok42-34",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok41-111",
+      "target": "bok60-144",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-114",
+      "target": "bok60-144",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-111",
+      "target": "bok51-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-111",
+      "target": "bok32-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-114",
+      "target": "bok51-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-114",
+      "target": "bok32-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-144",
+      "target": "bok6-173",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-173",
+      "target": "bok47-17",
+      "type": "parent_of"
+    }
+  ]
+}

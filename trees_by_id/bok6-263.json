@@ -1,0 +1,79 @@
+{
+  "root_id": "bok6-263",
+  "nodes": [
+    {
+      "id": "bok6-263",
+      "label": "Benjamín Magnússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok50-46",
+      "label": "Magnús Grímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok9-148",
+      "label": "Bríet Rafnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok32-291",
+      "label": "Ísleifur Magnússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok14-157",
+      "label": "Grímur Björnsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1716
+    },
+    {
+      "id": "bok26-16",
+      "label": "Hallfríður Einarsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1733
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-46",
+      "target": "bok6-263",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-148",
+      "target": "bok6-263",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-46",
+      "target": "bok32-291",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-148",
+      "target": "bok32-291",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-157",
+      "target": "bok50-46",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-16",
+      "target": "bok50-46",
+      "type": "parent_of"
+    }
+  ]
+}

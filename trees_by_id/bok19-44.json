@@ -1,0 +1,38 @@
+{
+  "root_id": "bok19-44",
+  "nodes": [
+    {
+      "id": "bok19-44",
+      "label": "Guðrún",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok41-82",
+      "label": "Jón Ólafsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1877
+    },
+    {
+      "id": "bok41-92",
+      "label": "Jón Ólafsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1810
+    }
+  ],
+  "links": [
+    {
+      "source": "bok19-44",
+      "target": "bok41-82",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok19-44",
+      "target": "bok41-92",
+      "type": "spouse_of"
+    }
+  ]
+}

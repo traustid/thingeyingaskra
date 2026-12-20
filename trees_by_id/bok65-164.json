@@ -1,0 +1,38 @@
+{
+  "root_id": "bok65-164",
+  "nodes": [
+    {
+      "id": "bok65-164",
+      "label": "Stefán Þórðarson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok56-46",
+      "label": "Ragnhildur Ólafsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok65-188",
+      "label": "Stefanía Stefánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1851
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-164",
+      "target": "bok56-46",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok65-164",
+      "target": "bok65-188",
+      "type": "parent_of"
+    }
+  ]
+}

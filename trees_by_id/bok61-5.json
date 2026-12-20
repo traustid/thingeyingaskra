@@ -1,0 +1,113 @@
+{
+  "root_id": "bok61-5",
+  "nodes": [
+    {
+      "id": "bok61-5",
+      "label": "Sigurður Alexandersson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok18-26",
+      "label": "Guðný Ásgrímsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok1-218",
+      "label": "Alexander Þorvarðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok32-41",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok45-9",
+      "label": "Kristín Alexandersdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok31-86",
+      "label": "Ingibjörg Alexandersdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok19-50",
+      "label": "Guðrún Alexandersdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok45-129",
+      "label": "Kristín Halldórsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1742
+    }
+  ],
+  "links": [
+    {
+      "source": "bok61-5",
+      "target": "bok18-26",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok1-218",
+      "target": "bok61-5",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-41",
+      "target": "bok61-5",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-218",
+      "target": "bok45-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-218",
+      "target": "bok31-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-218",
+      "target": "bok19-50",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-41",
+      "target": "bok45-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-41",
+      "target": "bok31-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-41",
+      "target": "bok19-50",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-129",
+      "target": "bok32-41",
+      "type": "parent_of"
+    }
+  ]
+}

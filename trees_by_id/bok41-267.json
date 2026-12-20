@@ -1,0 +1,62 @@
+{
+  "root_id": "bok41-267",
+  "nodes": [
+    {
+      "id": "bok41-267",
+      "label": "Jón Sveinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok44-254",
+      "label": "Kristbjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok60-176",
+      "label": "Sigurbjörg Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok40-123",
+      "label": "Jón Valdimar Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok15-70",
+      "label": "Guðbjörg Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1864
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-267",
+      "target": "bok44-254",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok41-267",
+      "target": "bok60-176",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok41-267",
+      "target": "bok40-123",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-267",
+      "target": "bok15-70",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "root_id": "bok37-134",
+  "nodes": [
+    {
+      "id": "bok37-134",
+      "label": "Jón Davíðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok10-66",
+      "label": "Davíð Salómonsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok54-90",
+      "label": "Ólöf Guðmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok31-42",
+      "label": "Indriði Davíðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok56-155",
+      "label": "Rósa Davíðsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok27-42",
+      "label": "Helga Salóme Davíðsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok46-169",
+      "label": "Kristján Davíðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok32-261",
+      "label": "Ingveldur Guðmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1772
+    }
+  ],
+  "links": [
+    {
+      "source": "bok10-66",
+      "target": "bok37-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-90",
+      "target": "bok37-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-66",
+      "target": "bok31-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-66",
+      "target": "bok56-155",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-66",
+      "target": "bok27-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-66",
+      "target": "bok46-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-90",
+      "target": "bok46-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-261",
+      "target": "bok54-90",
+      "type": "parent_of"
+    }
+  ]
+}

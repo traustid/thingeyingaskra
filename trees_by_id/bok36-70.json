@@ -1,0 +1,72 @@
+{
+  "root_id": "bok36-70",
+  "nodes": [
+    {
+      "id": "bok36-70",
+      "label": "Jóhannes Hallsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok26-162",
+      "label": "Hallur Sturluson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok20-32",
+      "label": "Guðrún Grímsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok34-79",
+      "label": "Jóhann Hallsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok38-113",
+      "label": "Jón Hallsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1806
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-162",
+      "target": "bok36-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-32",
+      "target": "bok36-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-162",
+      "target": "bok34-79",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-162",
+      "target": "bok38-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-32",
+      "target": "bok34-79",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-32",
+      "target": "bok38-113",
+      "type": "parent_of"
+    }
+  ]
+}

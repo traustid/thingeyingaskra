@@ -1,0 +1,62 @@
+{
+  "root_id": "bok43-93",
+  "nodes": [
+    {
+      "id": "bok43-93",
+      "label": "Jónína Kristbjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok14-168",
+      "label": "Grímur Grímsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok58-123",
+      "label": "Sigríður Ingibjörg Grímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok43-25",
+      "label": "Jónína Kristbjörg Grímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok35-32",
+      "label": "Jóhanna Guðrún Grímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1874
+    }
+  ],
+  "links": [
+    {
+      "source": "bok43-93",
+      "target": "bok14-168",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok43-93",
+      "target": "bok58-123",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok43-93",
+      "target": "bok43-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok43-93",
+      "target": "bok35-32",
+      "type": "parent_of"
+    }
+  ]
+}

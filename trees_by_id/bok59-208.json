@@ -1,0 +1,120 @@
+{
+  "root_id": "bok59-208",
+  "nodes": [
+    {
+      "id": "bok59-208",
+      "label": "Sigríður Þorgrímsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok70-76",
+      "label": "Þorgrímur Þorgrímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok32-249",
+      "label": "Ingunn Þorsteinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok52-134",
+      "label": "María Þorgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok46-70",
+      "label": "Kristín Þorgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok24-28",
+      "label": "Guðrún Þorgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok17-199",
+      "label": "Guðni Þorgrímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok70-75",
+      "label": "Þorgrímur Þorgrímsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1750
+    },
+    {
+      "id": "bok25-138",
+      "label": "Halldóra Benediktsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1753
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-76",
+      "target": "bok59-208",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-249",
+      "target": "bok59-208",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-76",
+      "target": "bok52-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-76",
+      "target": "bok46-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-76",
+      "target": "bok24-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-76",
+      "target": "bok17-199",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-249",
+      "target": "bok46-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-249",
+      "target": "bok24-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-75",
+      "target": "bok70-76",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-138",
+      "target": "bok70-76",
+      "type": "parent_of"
+    }
+  ]
+}

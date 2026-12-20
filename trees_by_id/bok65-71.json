@@ -1,0 +1,50 @@
+{
+  "root_id": "bok65-71",
+  "nodes": [
+    {
+      "id": "bok65-71",
+      "label": "Stefán Jóhannesson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok13-82",
+      "label": "Friðbjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok9-104",
+      "label": "Björn Stefánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok41-234",
+      "label": "Jón Stefánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1880
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-71",
+      "target": "bok13-82",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok65-71",
+      "target": "bok9-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-71",
+      "target": "bok41-234",
+      "type": "parent_of"
+    }
+  ]
+}

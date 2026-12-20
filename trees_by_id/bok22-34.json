@@ -1,0 +1,110 @@
+{
+  "root_id": "bok22-34",
+  "nodes": [
+    {
+      "id": "bok22-34",
+      "label": "Guðrún Jóhannesdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok55-53",
+      "label": "Páll Finnbogason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok65-311",
+      "label": "Steinunn Pálsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok19-251",
+      "label": "Guðrún Davíðsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok58-71",
+      "label": "Sigríður Davíðsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok55-8",
+      "label": "Pálína Davíðsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok36-29",
+      "label": "Jóhannes Davíðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok6-127",
+      "label": "Benedikt Davíðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok46-166",
+      "label": "Kristján Davíðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1865
+    }
+  ],
+  "links": [
+    {
+      "source": "bok22-34",
+      "target": "bok55-53",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok22-34",
+      "target": "bok65-311",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-311",
+      "target": "bok19-251",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-311",
+      "target": "bok58-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-311",
+      "target": "bok55-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-311",
+      "target": "bok36-29",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-311",
+      "target": "bok6-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-311",
+      "target": "bok46-166",
+      "type": "parent_of"
+    }
+  ]
+}

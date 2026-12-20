@@ -1,0 +1,62 @@
+{
+  "root_id": "bok63-147",
+  "nodes": [
+    {
+      "id": "bok63-147",
+      "label": "Sigurjón Sveinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok64-234",
+      "label": "Soffía Skúladóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok55-143",
+      "label": "Páll Sveinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok72-110",
+      "label": "Þuríður Sveinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok64-135",
+      "label": "Skúli Tómasson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1775
+    }
+  ],
+  "links": [
+    {
+      "source": "bok64-234",
+      "target": "bok63-147",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-234",
+      "target": "bok55-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-234",
+      "target": "bok72-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-135",
+      "target": "bok64-234",
+      "type": "parent_of"
+    }
+  ]
+}

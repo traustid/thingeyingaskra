@@ -1,0 +1,79 @@
+{
+  "root_id": "bok29-64",
+  "nodes": [
+    {
+      "id": "bok29-64",
+      "label": "Hermann Jakobsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok33-52",
+      "label": "Jakob Magnússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok58-98",
+      "label": "Sigríður Friðbjörnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok60-128",
+      "label": "Sigurbjörg Jakobsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1899
+    },
+    {
+      "id": "bok13-110",
+      "label": "Friðbjörn Magnússon",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok64-29",
+      "label": "Sigurrós Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1831
+    }
+  ],
+  "links": [
+    {
+      "source": "bok33-52",
+      "target": "bok29-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-98",
+      "target": "bok29-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-52",
+      "target": "bok60-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-98",
+      "target": "bok60-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-110",
+      "target": "bok58-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-29",
+      "target": "bok58-98",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "root_id": "bok66-45",
+  "nodes": [
+    {
+      "id": "bok66-45",
+      "label": "Sturla Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok41-251",
+      "label": "Jón Sturluson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok15-58",
+      "label": "Guðbjörg Helgadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok21-23",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok66-44",
+      "label": "Sturla Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1746
+    },
+    {
+      "id": "bok19-232",
+      "label": "Guðrún Erlendsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1749
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-251",
+      "target": "bok66-45",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-58",
+      "target": "bok66-45",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-251",
+      "target": "bok21-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-58",
+      "target": "bok21-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-44",
+      "target": "bok41-251",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-232",
+      "target": "bok41-251",
+      "type": "parent_of"
+    }
+  ]
+}

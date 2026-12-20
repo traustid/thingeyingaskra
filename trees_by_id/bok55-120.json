@@ -1,0 +1,154 @@
+{
+  "root_id": "bok55-120",
+  "nodes": [
+    {
+      "id": "bok55-120",
+      "label": "Páll Pálsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok21-138",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok55-46",
+      "label": "Páll Bjarnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok58-125",
+      "label": "Sigríður Guðbrandsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok7-160",
+      "label": "Bjarni Pálsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok8-96",
+      "label": "Björg Pálsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok28-35",
+      "label": "Helga Pálsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok41-106",
+      "label": "Jón Pálsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok55-28",
+      "label": "Pálína Pálsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok56-132",
+      "label": "Herdís Rebekka Pálsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok48-147",
+      "label": "Kristján Pétursson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1862
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-120",
+      "target": "bok21-138",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok55-46",
+      "target": "bok55-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-125",
+      "target": "bok55-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-46",
+      "target": "bok7-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-46",
+      "target": "bok8-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-46",
+      "target": "bok28-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-46",
+      "target": "bok41-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-125",
+      "target": "bok7-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-125",
+      "target": "bok8-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-125",
+      "target": "bok28-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-125",
+      "target": "bok41-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-120",
+      "target": "bok55-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-120",
+      "target": "bok56-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-120",
+      "target": "bok48-147",
+      "type": "parent_of"
+    }
+  ]
+}

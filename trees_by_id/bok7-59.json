@@ -1,0 +1,67 @@
+{
+  "root_id": "bok7-59",
+  "nodes": [
+    {
+      "id": "bok7-59",
+      "label": "Bessi Egilsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1785
+    },
+    {
+      "id": "bok10-144",
+      "label": "Egill Bessason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok54-116",
+      "label": "Ólöf Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1749
+    },
+    {
+      "id": "bok65-249",
+      "label": "Steinunn Egilsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok65-241",
+      "label": "Steinunn Bessadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1811
+    }
+  ],
+  "links": [
+    {
+      "source": "bok10-144",
+      "target": "bok7-59",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-116",
+      "target": "bok7-59",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-144",
+      "target": "bok65-249",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-116",
+      "target": "bok65-249",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-59",
+      "target": "bok65-241",
+      "type": "parent_of"
+    }
+  ]
+}

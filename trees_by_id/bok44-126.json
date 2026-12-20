@@ -1,0 +1,38 @@
+{
+  "root_id": "bok44-126",
+  "nodes": [
+    {
+      "id": "bok44-126",
+      "label": "Katrín Skúladóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1750
+    },
+    {
+      "id": "bok64-132",
+      "label": "Skúli Ólafsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1723
+    },
+    {
+      "id": "bok57-252",
+      "label": "Signý Skúladóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1754
+    }
+  ],
+  "links": [
+    {
+      "source": "bok64-132",
+      "target": "bok44-126",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-132",
+      "target": "bok57-252",
+      "type": "parent_of"
+    }
+  ]
+}

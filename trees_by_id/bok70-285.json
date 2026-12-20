@@ -1,0 +1,62 @@
+{
+  "root_id": "bok70-285",
+  "nodes": [
+    {
+      "id": "bok70-285",
+      "label": "Þórlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1727
+    },
+    {
+      "id": "bok28-139",
+      "label": "Helgi Grímsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok58-176",
+      "label": "Sigríður Helgadóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok69-230",
+      "label": "Þórdís Helgadóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok1-239",
+      "label": "Andrés Helgason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1800
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-285",
+      "target": "bok28-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-139",
+      "target": "bok58-176",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-139",
+      "target": "bok69-230",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-139",
+      "target": "bok1-239",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok18-182",
+  "nodes": [
+    {
+      "id": "bok18-182",
+      "label": "Guðný Margrét Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok38-71",
+      "label": "Jón Tryggvi Guðmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok4-86",
+      "label": "Árni Jakobsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1891
+    },
+    {
+      "id": "bok52-206",
+      "label": "Mundiana Steinlaug Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1895
+    }
+  ],
+  "links": [
+    {
+      "source": "bok18-182",
+      "target": "bok38-71",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok18-182",
+      "target": "bok4-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-182",
+      "target": "bok52-206",
+      "type": "parent_of"
+    }
+  ]
+}

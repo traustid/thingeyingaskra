@@ -1,0 +1,91 @@
+{
+  "root_id": "bok52-175",
+  "nodes": [
+    {
+      "id": "bok52-175",
+      "label": "Marteinn Halldórsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok2-158",
+      "label": "Anna Pálína Benediktsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok45-124",
+      "label": "Kristín Halldórsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1892
+    },
+    {
+      "id": "bok6-162",
+      "label": "Benedikt Jakobsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok33-26",
+      "label": "Jakob Hallgrímsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok27-164",
+      "label": "Helga Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok42-83",
+      "label": "Jónas Jakobsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1825
+    }
+  ],
+  "links": [
+    {
+      "source": "bok2-158",
+      "target": "bok52-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-158",
+      "target": "bok45-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-162",
+      "target": "bok2-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-26",
+      "target": "bok6-162",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-164",
+      "target": "bok6-162",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-26",
+      "target": "bok42-83",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-164",
+      "target": "bok42-83",
+      "type": "parent_of"
+    }
+  ]
+}

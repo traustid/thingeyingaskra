@@ -1,0 +1,38 @@
+{
+  "root_id": "bok44-230",
+  "nodes": [
+    {
+      "id": "bok44-230",
+      "label": "Kristbjörg Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok26-54",
+      "label": "Hallgrímur Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok19-214",
+      "label": "Guðrún Eiríksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1792
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-54",
+      "target": "bok44-230",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-214",
+      "target": "bok44-230",
+      "type": "parent_of"
+    }
+  ]
+}

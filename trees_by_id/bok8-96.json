@@ -1,0 +1,101 @@
+{
+  "root_id": "bok8-96",
+  "nodes": [
+    {
+      "id": "bok8-96",
+      "label": "Björg Pálsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok4-181",
+      "label": "Árni Þórðarson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok55-46",
+      "label": "Páll Bjarnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok58-125",
+      "label": "Sigríður Guðbrandsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok7-160",
+      "label": "Bjarni Pálsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok28-35",
+      "label": "Helga Pálsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok41-106",
+      "label": "Jón Pálsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1820
+    }
+  ],
+  "links": [
+    {
+      "source": "bok8-96",
+      "target": "bok4-181",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok55-46",
+      "target": "bok8-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-125",
+      "target": "bok8-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-46",
+      "target": "bok7-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-46",
+      "target": "bok28-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-46",
+      "target": "bok41-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-125",
+      "target": "bok7-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-125",
+      "target": "bok28-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-125",
+      "target": "bok41-106",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok19-92",
+  "nodes": [
+    {
+      "id": "bok19-92",
+      "label": "Guðrún Ásmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok13-37",
+      "label": "Finnbogi Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok51-119",
+      "label": "Margrét Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok13-27",
+      "label": "Finnbogi Finnbogason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok2-32",
+      "label": "Anna Finnbogadóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1799
+    }
+  ],
+  "links": [
+    {
+      "source": "bok19-92",
+      "target": "bok13-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-92",
+      "target": "bok51-119",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-37",
+      "target": "bok13-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-37",
+      "target": "bok2-32",
+      "type": "parent_of"
+    }
+  ]
+}

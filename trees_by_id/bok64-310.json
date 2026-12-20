@@ -1,0 +1,38 @@
+{
+  "root_id": "bok64-310",
+  "nodes": [
+    {
+      "id": "bok64-310",
+      "label": "Sólveig Pétursdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok11-55",
+      "label": "Einar Guðnason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok15-59",
+      "label": "Guðbjörg Einarsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1868
+    }
+  ],
+  "links": [
+    {
+      "source": "bok64-310",
+      "target": "bok11-55",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok64-310",
+      "target": "bok15-59",
+      "type": "parent_of"
+    }
+  ]
+}

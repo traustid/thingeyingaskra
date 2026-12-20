@@ -1,0 +1,62 @@
+{
+  "root_id": "bok71-174",
+  "nodes": [
+    {
+      "id": "bok71-174",
+      "label": "Þórunn Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": null
+    },
+    {
+      "id": "bok68-43",
+      "label": "Valgerður Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok36-120",
+      "label": "Jóhannes Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok71-189",
+      "label": "Þórunn Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok43-103",
+      "label": "Jónína Valgerður Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1856
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-174",
+      "target": "bok68-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-43",
+      "target": "bok36-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-43",
+      "target": "bok71-189",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-43",
+      "target": "bok43-103",
+      "type": "parent_of"
+    }
+  ]
+}

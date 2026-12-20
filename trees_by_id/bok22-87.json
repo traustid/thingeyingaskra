@@ -1,0 +1,62 @@
+{
+  "root_id": "bok22-87",
+  "nodes": [
+    {
+      "id": "bok22-87",
+      "label": "Guðrún Kristjánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok46-225",
+      "label": "Kristján Hallgrímsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok12-168",
+      "label": "Elísabet Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok47-113",
+      "label": "Kristjana Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok34-123",
+      "label": "Jóhann Kristján Kristjánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1839
+    }
+  ],
+  "links": [
+    {
+      "source": "bok22-87",
+      "target": "bok46-225",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok22-87",
+      "target": "bok12-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-87",
+      "target": "bok47-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-87",
+      "target": "bok34-123",
+      "type": "parent_of"
+    }
+  ]
+}

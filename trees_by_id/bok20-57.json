@@ -1,0 +1,50 @@
+{
+  "root_id": "bok20-57",
+  "nodes": [
+    {
+      "id": "bok20-57",
+      "label": "Guðrún Guðmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok26-83",
+      "label": "Hallgrímur Hallgrímsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok69-118",
+      "label": "Þóra Hallgrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok17-14",
+      "label": "Guðmundur Hallgrímsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1803
+    }
+  ],
+  "links": [
+    {
+      "source": "bok20-57",
+      "target": "bok26-83",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok20-57",
+      "target": "bok69-118",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-57",
+      "target": "bok17-14",
+      "type": "parent_of"
+    }
+  ]
+}

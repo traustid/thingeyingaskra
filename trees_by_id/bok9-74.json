@@ -1,0 +1,38 @@
+{
+  "root_id": "bok9-74",
+  "nodes": [
+    {
+      "id": "bok9-74",
+      "label": "Björn Magnússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok64-316",
+      "label": "Sólveig Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok6-121",
+      "label": "Benedikt Björnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1879
+    }
+  ],
+  "links": [
+    {
+      "source": "bok9-74",
+      "target": "bok64-316",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok9-74",
+      "target": "bok6-121",
+      "type": "parent_of"
+    }
+  ]
+}

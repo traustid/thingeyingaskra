@@ -1,0 +1,38 @@
+{
+  "root_id": "bok33-12",
+  "nodes": [
+    {
+      "id": "bok33-12",
+      "label": "Jakob Björnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok59-178",
+      "label": "Sigríður Sveinsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok67-6",
+      "label": "Theódór Jakobsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1891
+    }
+  ],
+  "links": [
+    {
+      "source": "bok33-12",
+      "target": "bok59-178",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok33-12",
+      "target": "bok67-6",
+      "type": "parent_of"
+    }
+  ]
+}

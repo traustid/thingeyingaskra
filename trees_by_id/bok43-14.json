@@ -1,0 +1,38 @@
+{
+  "root_id": "bok43-14",
+  "nodes": [
+    {
+      "id": "bok43-14",
+      "label": "Jónína Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok18-45",
+      "label": "Guðný Brynjólfsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok34-56",
+      "label": "Jóhann Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1851
+    }
+  ],
+  "links": [
+    {
+      "source": "bok18-45",
+      "target": "bok43-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-45",
+      "target": "bok34-56",
+      "type": "parent_of"
+    }
+  ]
+}

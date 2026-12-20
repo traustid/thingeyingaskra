@@ -1,0 +1,38 @@
+{
+  "root_id": "bok52-67",
+  "nodes": [
+    {
+      "id": "bok52-67",
+      "label": "María Jónasdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok39-138",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok71-77",
+      "label": "Þorsteinn Halldór Guðmundur Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1841
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-138",
+      "target": "bok52-67",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-138",
+      "target": "bok71-77",
+      "type": "parent_of"
+    }
+  ]
+}

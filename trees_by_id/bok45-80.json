@@ -1,0 +1,144 @@
+{
+  "root_id": "bok45-80",
+  "nodes": [
+    {
+      "id": "bok45-80",
+      "label": "Kristín Eyjólfsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok12-234",
+      "label": "Eyjólfur Benjamínsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok63-259",
+      "label": "Sigurlaug Magnúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok13-238",
+      "label": "Friðrika Sigríður Eyjólfsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok30-35",
+      "label": "Hólmfríður Eyjólfsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok6-246",
+      "label": "Benjamín Ásmundsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok53-6",
+      "label": "Naemí Eyjólfsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok4-207",
+      "label": "Arnþrúður Finnbogadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok5-120",
+      "label": "Ásmundur Sölvason",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1745
+    },
+    {
+      "id": "bok4-212",
+      "label": "Arnþrúður Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok19-234",
+      "label": "Guðrún Finnbogadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1798
+    }
+  ],
+  "links": [
+    {
+      "source": "bok12-234",
+      "target": "bok45-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-259",
+      "target": "bok45-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-234",
+      "target": "bok13-238",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-234",
+      "target": "bok30-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-259",
+      "target": "bok13-238",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-259",
+      "target": "bok30-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-246",
+      "target": "bok12-234",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-6",
+      "target": "bok12-234",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-207",
+      "target": "bok63-259",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-120",
+      "target": "bok6-246",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-212",
+      "target": "bok4-207",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-212",
+      "target": "bok19-234",
+      "type": "parent_of"
+    }
+  ]
+}

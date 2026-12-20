@@ -1,0 +1,38 @@
+{
+  "root_id": "bok64-296",
+  "nodes": [
+    {
+      "id": "bok64-296",
+      "label": "Sólveig Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok11-161",
+      "label": "Eiríkur Ólafsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok51-34",
+      "label": "Margrét Eiríksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1879
+    }
+  ],
+  "links": [
+    {
+      "source": "bok64-296",
+      "target": "bok11-161",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok64-296",
+      "target": "bok51-34",
+      "type": "parent_of"
+    }
+  ]
+}

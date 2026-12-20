@@ -1,4 +1,4 @@
-import { Link, NavLink, useParams } from "react-router";
+import { Link, NavLink, useNavigate, useParams } from "react-router";
 import { Fragment, useEffect, useRef, useState } from "react";
 import _ from "underscore";
 
@@ -10,6 +10,7 @@ import TabContainer from '../components/TabContainer.jsx';
 import Panel from "../components/Panel.jsx";
 import Label from '../components/Label.jsx';
 import ResidenceHistoryItem from "../components/ResidenceHistoryItem.jsx";
+import FamilyTreeGraph from '../components/FamilyTreeGraph.jsx';
 
 import config from '../config.js';
 
@@ -109,6 +110,40 @@ function ChildrenList(props) {
 	</div>
 }
 
+function FamilyTree(props) {
+	const [data, setData] = useState();
+	const navigate = useNavigate();
+
+	useEffect(() => {
+		fetch('/trees_by_id/'+props.personId+'.json')
+			.then(res => res.json())
+			.then(json => {
+				setData(json);
+
+				if (props.onResults) {
+					props.onResults(false);
+				}
+			})
+			.catch(error => {
+				if (props.onResults) {
+					props.onResults(true);
+				}
+				setData(null);
+			});
+	}, [props.personId]);
+
+	return data && <div className={'grow '+(props.className ? ' '+props.className : '')}>
+		<div className="bg-gray-100 border border-gray-200 p-3 mb-4 rounded-md">
+			<div className="text-gray-600 text-sm">Athugið að listi yfir börn er byggður á einstaklingum þar sem nöfn foreldra passa við þennan einstakling og nafn maka hans. Því geta önnur nöfn slæðst með ef fleiri einstaklingar eiga foreldra með sama nafni.</div>
+		</div>
+		{
+			data && <FamilyTreeGraph data={data} onClick={(event) => {
+				navigate('/einstaklingar/'+event);
+			}} />
+		}
+	</div>
+}
+
 export default function Person() {
 	const { personId } = useParams();
 
@@ -118,6 +153,7 @@ export default function Person() {
 
 	const [hideSpouse, setHideSpouse] = useState(true);
 	const [hideChildren, setHideChildren] = useState(true);
+	const [hideFamilyTree, setHideFamilyTree] = useState(true);
 	const [hideParents, setHideParents] = useState(true);
 
 	const mapRef = useRef();
@@ -306,6 +342,7 @@ export default function Person() {
 				<TabContainer personId={personId} tabs={[
 					{
 						title: 'Búsetusaga',
+						tabName: 'buseta',
 						element: <Fragment>
 							{
 								data.residence_history && data.residence_history.length > 0 && <div className="pb-4">
@@ -345,9 +382,18 @@ export default function Person() {
 					},
 					{
 						title: 'Börn',
+						tabName: 'born',
 						hidden: hideChildren,
 						element: <Fragment>
 							<ChildrenList personId={personId} onResults={(res) => setHideChildren(res.results.length == 0)} />
+						</Fragment>
+					},
+					{
+						title: 'Ættartré',
+						tabName: 'aett',
+						hidden: hideFamilyTree,
+						element: <Fragment>
+							<FamilyTree personId={personId} onResults={(res) => setHideFamilyTree(res)} />
 						</Fragment>
 					}
 				]} />

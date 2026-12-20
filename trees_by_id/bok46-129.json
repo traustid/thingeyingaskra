@@ -1,0 +1,50 @@
+{
+  "root_id": "bok46-129",
+  "nodes": [
+    {
+      "id": "bok46-129",
+      "label": "Kristján Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok63-229",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok63-238",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok57-77",
+      "label": "Ólöf Sesselja Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-129",
+      "target": "bok63-229",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok46-129",
+      "target": "bok63-238",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok46-129",
+      "target": "bok57-77",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok53-173",
+  "nodes": [
+    {
+      "id": "bok53-173",
+      "label": "Ólafur Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok42-181",
+      "label": "Jónas Ólafsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok22-157",
+      "label": "Guðrún Ólafsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok55-112",
+      "label": "Páll Ólafsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok53-209",
+      "label": "Ólafur Ólafsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1862
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-173",
+      "target": "bok42-181",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-173",
+      "target": "bok22-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-173",
+      "target": "bok55-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-173",
+      "target": "bok53-209",
+      "type": "parent_of"
+    }
+  ]
+}

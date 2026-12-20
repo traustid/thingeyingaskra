@@ -1,0 +1,62 @@
+{
+  "root_id": "bok15-208",
+  "nodes": [
+    {
+      "id": "bok15-208",
+      "label": "Guðjón Arnbjörn Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1881
+    },
+    {
+      "id": "bok64-90",
+      "label": "Sigurveig Stefánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok65-96",
+      "label": "Stefán Árni Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1882
+    },
+    {
+      "id": "bok65-66",
+      "label": "Stefán Illugason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok60-266",
+      "label": "Sigurborg Halldórsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1824
+    }
+  ],
+  "links": [
+    {
+      "source": "bok64-90",
+      "target": "bok15-208",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-90",
+      "target": "bok65-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-66",
+      "target": "bok64-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-266",
+      "target": "bok64-90",
+      "type": "parent_of"
+    }
+  ]
+}

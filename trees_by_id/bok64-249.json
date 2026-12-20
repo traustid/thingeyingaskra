@@ -1,0 +1,50 @@
+{
+  "root_id": "bok64-249",
+  "nodes": [
+    {
+      "id": "bok64-249",
+      "label": "Sólborg Tómasdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok67-12",
+      "label": "Tómas Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok45-137",
+      "label": "Kristín Hinriksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok7-48",
+      "label": "Bergur Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    }
+  ],
+  "links": [
+    {
+      "source": "bok67-12",
+      "target": "bok64-249",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-137",
+      "target": "bok64-249",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-137",
+      "target": "bok7-48",
+      "type": "parent_of"
+    }
+  ]
+}

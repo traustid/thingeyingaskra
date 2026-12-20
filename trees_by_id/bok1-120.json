@@ -1,0 +1,38 @@
+{
+  "root_id": "bok1-120",
+  "nodes": [
+    {
+      "id": "bok1-120",
+      "label": "Aðalgeir Davíðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok26-37",
+      "label": "Hallfríður Ólafsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok37-140",
+      "label": "Jón Davíðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1867
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-37",
+      "target": "bok1-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-37",
+      "target": "bok37-140",
+      "type": "parent_of"
+    }
+  ]
+}

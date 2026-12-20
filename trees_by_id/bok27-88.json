@@ -1,0 +1,86 @@
+{
+  "root_id": "bok27-88",
+  "nodes": [
+    {
+      "id": "bok27-88",
+      "label": "Helga Helgadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok50-131",
+      "label": "Magnús Sæmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok51-10",
+      "label": "Margrét Aradóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok3-80",
+      "label": "Ari Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1730
+    },
+    {
+      "id": "bok27-11",
+      "label": "Helga Árnadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok51-155",
+      "label": "Margrét Magnúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok1-230",
+      "label": "Andrés Arngrímsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1871
+    }
+  ],
+  "links": [
+    {
+      "source": "bok27-88",
+      "target": "bok50-131",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok51-10",
+      "target": "bok27-88",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-80",
+      "target": "bok51-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-11",
+      "target": "bok51-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-88",
+      "target": "bok51-155",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-155",
+      "target": "bok1-230",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok6-90",
+  "nodes": [
+    {
+      "id": "bok6-90",
+      "label": "Petrine Emilie Baron",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok6-88",
+      "label": "L. Ch. Baron",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok6-89",
+      "label": "Lovise Baron",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": null
+    },
+    {
+      "id": "bok6-87",
+      "label": "Jens E. J. Baron",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1835
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-88",
+      "target": "bok6-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-88",
+      "target": "bok6-89",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-88",
+      "target": "bok6-87",
+      "type": "parent_of"
+    }
+  ]
+}

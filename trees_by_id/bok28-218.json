@@ -1,0 +1,86 @@
+{
+  "root_id": "bok28-218",
+  "nodes": [
+    {
+      "id": "bok28-218",
+      "label": "Helgi Þorsteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1729
+    },
+    {
+      "id": "bok25-152",
+      "label": "Halldóra Eiríksdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1731
+    },
+    {
+      "id": "bok71-50",
+      "label": "Þorsteinn Helgason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok25-275",
+      "label": "Halldóra Þorsteinsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1783
+    },
+    {
+      "id": "bok26-213",
+      "label": "Hans Þorsteinsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok69-86",
+      "label": "Þorbjörg Þorsteinsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok24-54",
+      "label": "Guðrún Þorsteinsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1799
+    }
+  ],
+  "links": [
+    {
+      "source": "bok28-218",
+      "target": "bok25-152",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok28-218",
+      "target": "bok71-50",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-50",
+      "target": "bok25-275",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-50",
+      "target": "bok26-213",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-50",
+      "target": "bok69-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-50",
+      "target": "bok24-54",
+      "type": "parent_of"
+    }
+  ]
+}

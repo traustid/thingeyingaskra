@@ -1,0 +1,62 @@
+{
+  "root_id": "bok10-91",
+  "nodes": [
+    {
+      "id": "bok10-91",
+      "label": "Dortía Friðrika Loftsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok20-17",
+      "label": "Guðrún Gísladóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok41-50",
+      "label": "Jón (Gísli) Loftsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok66-65",
+      "label": "Svanhildur Guðrún Loftsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok57-153",
+      "label": "Sigfús Kristinn Loftsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1849
+    }
+  ],
+  "links": [
+    {
+      "source": "bok20-17",
+      "target": "bok10-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-17",
+      "target": "bok41-50",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-17",
+      "target": "bok66-65",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-17",
+      "target": "bok57-153",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok37-38",
+  "nodes": [
+    {
+      "id": "bok37-38",
+      "label": "Jón Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok3-53",
+      "label": "Anna Þorvaldsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok27-173",
+      "label": "Helga Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1822
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-38",
+      "target": "bok3-53",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok37-38",
+      "target": "bok27-173",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "root_id": "bok10-88",
+  "nodes": [
+    {
+      "id": "bok10-88",
+      "label": "Dóróthea Nikulásdóttir Buch",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok53-42",
+      "label": "Nikulás Buch",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1754
+    },
+    {
+      "id": "bok55-218",
+      "label": "Pétur Nikulásson Buch",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1784
+    },
+    {
+      "id": "bok9-75",
+      "label": "Björn (Nikulásson) Buch",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok52-147",
+      "label": "Marcus Wöldike Buch Nikulásson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok47-182",
+      "label": "Kristófer Nikulásson Buch",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok64-200",
+      "label": "Soffía Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1816
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-42",
+      "target": "bok10-88",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-42",
+      "target": "bok55-218",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-42",
+      "target": "bok9-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-42",
+      "target": "bok52-147",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-42",
+      "target": "bok47-182",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-88",
+      "target": "bok64-200",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok7-34",
+  "nodes": [
+    {
+      "id": "bok7-34",
+      "label": "Bergþóra Fanny Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok4-174",
+      "label": "Árni Stefánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok54-60",
+      "label": "Ólöf Baldvinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok65-10",
+      "label": "Stefán Árnason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1807
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-174",
+      "target": "bok7-34",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-60",
+      "target": "bok7-34",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-10",
+      "target": "bok4-174",
+      "type": "parent_of"
+    }
+  ]
+}

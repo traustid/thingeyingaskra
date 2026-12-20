@@ -1,0 +1,38 @@
+{
+  "root_id": "bok32-229",
+  "nodes": [
+    {
+      "id": "bok32-229",
+      "label": "Ingólfur Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1884
+    },
+    {
+      "id": "bok46-237",
+      "label": "Kristján Indriðason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok15-136",
+      "label": "Guðfinna Ástríður Jóhannesdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1865
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-237",
+      "target": "bok32-229",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-136",
+      "target": "bok32-229",
+      "type": "parent_of"
+    }
+  ]
+}

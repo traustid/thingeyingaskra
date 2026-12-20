@@ -1,0 +1,74 @@
+{
+  "root_id": "bok53-70",
+  "nodes": [
+    {
+      "id": "bok53-70",
+      "label": "Oddný Guðmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok36-111",
+      "label": "Jóhannes Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok38-175",
+      "label": "Jón Jóhannesson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok36-120",
+      "label": "Jóhannes Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok71-189",
+      "label": "Þórunn Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok43-103",
+      "label": "Jónína Valgerður Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1856
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-70",
+      "target": "bok36-111",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok53-70",
+      "target": "bok38-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-175",
+      "target": "bok36-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-175",
+      "target": "bok71-189",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-175",
+      "target": "bok43-103",
+      "type": "parent_of"
+    }
+  ]
+}

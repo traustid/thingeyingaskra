@@ -1,0 +1,50 @@
+{
+  "root_id": "bok56-28",
+  "nodes": [
+    {
+      "id": "bok56-28",
+      "label": "Ragnhildur Eyjólfsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok14-46",
+      "label": "Geirríður Eiríksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1736
+    },
+    {
+      "id": "bok27-57",
+      "label": "Helga Eyjólfsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok3-118",
+      "label": "Arnfríður Eyjólfsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1772
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-46",
+      "target": "bok56-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-46",
+      "target": "bok27-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-46",
+      "target": "bok3-118",
+      "type": "parent_of"
+    }
+  ]
+}

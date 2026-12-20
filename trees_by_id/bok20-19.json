@@ -1,0 +1,62 @@
+{
+  "root_id": "bok20-19",
+  "nodes": [
+    {
+      "id": "bok20-19",
+      "label": "Guðrún Gísladóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok45-15",
+      "label": "Kristín Árnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1784
+    },
+    {
+      "id": "bok4-162",
+      "label": "Árni Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok14-133",
+      "label": "Gísli Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok23-73",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1817
+    }
+  ],
+  "links": [
+    {
+      "source": "bok20-19",
+      "target": "bok45-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-15",
+      "target": "bok4-162",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-15",
+      "target": "bok14-133",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-15",
+      "target": "bok23-73",
+      "type": "parent_of"
+    }
+  ]
+}

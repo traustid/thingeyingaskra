@@ -1,0 +1,86 @@
+{
+  "root_id": "bok55-173",
+  "nodes": [
+    {
+      "id": "bok55-173",
+      "label": "Pétur Bjarnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok7-162",
+      "label": "Bjarni Pétursson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok1-85",
+      "label": "Aðalbjörg Pálmadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok1-119",
+      "label": "Aðalbrigt Kristinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok35-12",
+      "label": "Jóhanna Bjarnadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok55-153",
+      "label": "Pálmi Þorláksson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok22-85",
+      "label": "Guðrún Kolbeinsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1776
+    }
+  ],
+  "links": [
+    {
+      "source": "bok7-162",
+      "target": "bok55-173",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-85",
+      "target": "bok55-173",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-85",
+      "target": "bok1-119",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-12",
+      "target": "bok7-162",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-153",
+      "target": "bok1-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-85",
+      "target": "bok1-85",
+      "type": "parent_of"
+    }
+  ]
+}

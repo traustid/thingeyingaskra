@@ -1,0 +1,62 @@
+{
+  "root_id": "bok48-193",
+  "nodes": [
+    {
+      "id": "bok48-193",
+      "label": "Kristján Benedikt Stefánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok65-115",
+      "label": "Stefán Sigfússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok60-59",
+      "label": "Sigtryggur Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok3-40",
+      "label": "Anna Soffía Stefánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok43-204",
+      "label": "Júlíana Guðrún Stefánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1861
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-115",
+      "target": "bok48-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-115",
+      "target": "bok60-59",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-115",
+      "target": "bok3-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-115",
+      "target": "bok43-204",
+      "type": "parent_of"
+    }
+  ]
+}

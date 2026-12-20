@@ -1,0 +1,38 @@
+{
+  "root_id": "bok47-68",
+  "nodes": [
+    {
+      "id": "bok47-68",
+      "label": "Kristjana Jensdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok38-69",
+      "label": "Jón Guðvarðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok33-174",
+      "label": "Kristján Jens Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1849
+    }
+  ],
+  "links": [
+    {
+      "source": "bok47-68",
+      "target": "bok38-69",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok47-68",
+      "target": "bok33-174",
+      "type": "parent_of"
+    }
+  ]
+}

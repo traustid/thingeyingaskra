@@ -1,0 +1,38 @@
+{
+  "root_id": "bok54-60",
+  "nodes": [
+    {
+      "id": "bok54-60",
+      "label": "Ólöf Baldvinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok4-174",
+      "label": "Árni Stefánsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok7-34",
+      "label": "Bergþóra Fanny Árnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1875
+    }
+  ],
+  "links": [
+    {
+      "source": "bok54-60",
+      "target": "bok4-174",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok54-60",
+      "target": "bok7-34",
+      "type": "parent_of"
+    }
+  ]
+}

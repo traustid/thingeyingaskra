@@ -1,0 +1,50 @@
+{
+  "root_id": "bok71-22",
+  "nodes": [
+    {
+      "id": "bok71-22",
+      "label": "Þorsteinn Dagsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok2-70",
+      "label": "Anna Jóakimsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok56-49",
+      "label": "Ragnhildur Þorsteinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok12-113",
+      "label": "Elína Margrét Þorsteinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1862
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-22",
+      "target": "bok2-70",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok71-22",
+      "target": "bok56-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-22",
+      "target": "bok12-113",
+      "type": "parent_of"
+    }
+  ]
+}

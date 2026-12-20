@@ -1,0 +1,62 @@
+{
+  "root_id": "bok53-180",
+  "nodes": [
+    {
+      "id": "bok53-180",
+      "label": "Ólafur Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok41-78",
+      "label": "Jón Ólafsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok34-108",
+      "label": "Jóhann Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok21-198",
+      "label": "Guðrún Ragnheiður Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok29-147",
+      "label": "Hjörtur Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1857
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-78",
+      "target": "bok53-180",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-78",
+      "target": "bok34-108",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-78",
+      "target": "bok21-198",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-78",
+      "target": "bok29-147",
+      "type": "parent_of"
+    }
+  ]
+}

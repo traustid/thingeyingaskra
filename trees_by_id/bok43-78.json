@@ -1,0 +1,38 @@
+{
+  "root_id": "bok43-78",
+  "nodes": [
+    {
+      "id": "bok43-78",
+      "label": "Jónína Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok14-123",
+      "label": "Gísli Magnús Guðjónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok27-63",
+      "label": "Helga Gísladóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1893
+    }
+  ],
+  "links": [
+    {
+      "source": "bok43-78",
+      "target": "bok14-123",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok43-78",
+      "target": "bok27-63",
+      "type": "parent_of"
+    }
+  ]
+}

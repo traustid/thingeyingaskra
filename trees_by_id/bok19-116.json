@@ -1,0 +1,50 @@
+{
+  "root_id": "bok19-116",
+  "nodes": [
+    {
+      "id": "bok19-116",
+      "label": "Guðrún Bjarnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok71-76",
+      "label": "Þorsteinn Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok17-135",
+      "label": "Guðmundur Þorsteinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok68-187",
+      "label": "Vilborg Þorsteinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1875
+    }
+  ],
+  "links": [
+    {
+      "source": "bok19-116",
+      "target": "bok71-76",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok19-116",
+      "target": "bok17-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-116",
+      "target": "bok68-187",
+      "type": "parent_of"
+    }
+  ]
+}

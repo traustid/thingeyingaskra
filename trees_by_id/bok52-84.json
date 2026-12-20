@@ -1,0 +1,38 @@
+{
+  "root_id": "bok52-84",
+  "nodes": [
+    {
+      "id": "bok52-84",
+      "label": "María Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok14-142",
+      "label": "Gissur Gissurarson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok60-225",
+      "label": "Sigurbjörn Ágúst Gissurarson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    }
+  ],
+  "links": [
+    {
+      "source": "bok52-84",
+      "target": "bok14-142",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok52-84",
+      "target": "bok60-225",
+      "type": "parent_of"
+    }
+  ]
+}

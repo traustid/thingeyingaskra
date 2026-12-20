@@ -1,0 +1,74 @@
+{
+  "root_id": "bok11-142",
+  "nodes": [
+    {
+      "id": "bok11-142",
+      "label": "Eiríkur Eiríksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok58-256",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok11-141",
+      "label": "Eiríkur Eiríksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok61-64",
+      "label": "Sigurður Eiríksson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok25-150",
+      "label": "Halldóra Eiríksdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok42-258",
+      "label": "Jónatan Eiríksson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1842
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-142",
+      "target": "bok58-256",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-142",
+      "target": "bok11-141",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-141",
+      "target": "bok61-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-141",
+      "target": "bok25-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-141",
+      "target": "bok42-258",
+      "type": "parent_of"
+    }
+  ]
+}

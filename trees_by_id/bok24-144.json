@@ -1,0 +1,50 @@
+{
+  "root_id": "bok24-144",
+  "nodes": [
+    {
+      "id": "bok24-144",
+      "label": "Gunnlaugur Baldvin Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok41-154",
+      "label": "Jón Sigfússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok43-213",
+      "label": "Júlíana Margrét Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok5-137",
+      "label": "Ásta Daníelsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1798
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-154",
+      "target": "bok24-144",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-154",
+      "target": "bok43-213",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-137",
+      "target": "bok41-154",
+      "type": "parent_of"
+    }
+  ]
+}

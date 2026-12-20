@@ -1,0 +1,38 @@
+{
+  "root_id": "bok20-121",
+  "nodes": [
+    {
+      "id": "bok20-121",
+      "label": "Guðrún Helgadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok10-111",
+      "label": "Edilon Grímsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok70-266",
+      "label": "Þórhildur Anna Edilonsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1870
+    }
+  ],
+  "links": [
+    {
+      "source": "bok20-121",
+      "target": "bok10-111",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok20-121",
+      "target": "bok70-266",
+      "type": "parent_of"
+    }
+  ]
+}

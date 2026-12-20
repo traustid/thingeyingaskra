@@ -1,0 +1,38 @@
+{
+  "root_id": "bok64-12",
+  "nodes": [
+    {
+      "id": "bok64-12",
+      "label": "Sigríður Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok46-201",
+      "label": "Kristján Guðmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok18-170",
+      "label": "Guðný Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1864
+    }
+  ],
+  "links": [
+    {
+      "source": "bok64-12",
+      "target": "bok46-201",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok64-12",
+      "target": "bok18-170",
+      "type": "parent_of"
+    }
+  ]
+}

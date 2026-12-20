@@ -1,0 +1,72 @@
+{
+  "root_id": "bok66-148",
+  "nodes": [
+    {
+      "id": "bok66-148",
+      "label": "Sveinn Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok41-75",
+      "label": "Jón Oddsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok72-63",
+      "label": "Þuríður Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok24-158",
+      "label": "Gunnlaugur Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok58-296",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1823
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-75",
+      "target": "bok66-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-63",
+      "target": "bok66-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-75",
+      "target": "bok24-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-75",
+      "target": "bok58-296",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-63",
+      "target": "bok24-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-63",
+      "target": "bok58-296",
+      "type": "parent_of"
+    }
+  ]
+}

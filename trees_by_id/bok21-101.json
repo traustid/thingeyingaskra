@@ -1,0 +1,38 @@
+{
+  "root_id": "bok21-101",
+  "nodes": [
+    {
+      "id": "bok21-101",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok41-285",
+      "label": "Jón Þorsteinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1736
+    },
+    {
+      "id": "bok23-86",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1737
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-285",
+      "target": "bok21-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-86",
+      "target": "bok21-101",
+      "type": "parent_of"
+    }
+  ]
+}

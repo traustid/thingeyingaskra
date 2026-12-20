@@ -1,0 +1,38 @@
+{
+  "root_id": "bok68-210",
+  "nodes": [
+    {
+      "id": "bok68-210",
+      "label": "Vilhelmína Hansína Oddný Hansdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok26-196",
+      "label": "Hans Fr. Hjaltalín",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok7-124",
+      "label": "Bjarni Hjaltalín",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1867
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-196",
+      "target": "bok68-210",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-196",
+      "target": "bok7-124",
+      "type": "parent_of"
+    }
+  ]
+}

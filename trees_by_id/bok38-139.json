@@ -1,0 +1,38 @@
+{
+  "root_id": "bok38-139",
+  "nodes": [
+    {
+      "id": "bok38-139",
+      "label": "Jón Höskuldsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok54-140",
+      "label": "Ólöf Magnúsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok68-148",
+      "label": "Vigfús Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1792
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-139",
+      "target": "bok54-140",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok38-139",
+      "target": "bok68-148",
+      "type": "parent_of"
+    }
+  ]
+}

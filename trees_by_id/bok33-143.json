@@ -1,0 +1,108 @@
+{
+  "root_id": "bok33-143",
+  "nodes": [
+    {
+      "id": "bok33-143",
+      "label": "Jakobína Rakel Sigurjónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok63-133",
+      "label": "Sigurjón Magnússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok25-191",
+      "label": "Halldóra Jensdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok50-65",
+      "label": "Magnús Halldórsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok25-91",
+      "label": "Halldór Magnússon",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1747
+    },
+    {
+      "id": "bok25-158",
+      "label": "Halldóra Gamalíelsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok14-14",
+      "label": "Gamalíel Halldórsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok43-131",
+      "label": "Jórunn Halldórsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1785
+    }
+  ],
+  "links": [
+    {
+      "source": "bok63-133",
+      "target": "bok33-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-191",
+      "target": "bok33-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-65",
+      "target": "bok63-133",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-91",
+      "target": "bok50-65",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-158",
+      "target": "bok50-65",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-91",
+      "target": "bok14-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-91",
+      "target": "bok43-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-158",
+      "target": "bok14-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-158",
+      "target": "bok43-131",
+      "type": "parent_of"
+    }
+  ]
+}

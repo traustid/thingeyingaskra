@@ -1,0 +1,38 @@
+{
+  "root_id": "bok43-124",
+  "nodes": [
+    {
+      "id": "bok43-124",
+      "label": "Jórunn Ásmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok69-181",
+      "label": "Þóranna Magnúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1746
+    },
+    {
+      "id": "bok50-16",
+      "label": "Magnús Ásmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1787
+    }
+  ],
+  "links": [
+    {
+      "source": "bok69-181",
+      "target": "bok43-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-181",
+      "target": "bok50-16",
+      "type": "parent_of"
+    }
+  ]
+}

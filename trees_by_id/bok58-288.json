@@ -1,0 +1,38 @@
+{
+  "root_id": "bok58-288",
+  "nodes": [
+    {
+      "id": "bok58-288",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok1-258",
+      "label": "Guðjón Ágúst Jónasson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok66-21",
+      "label": "Steinvör Guðnadóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1825
+    }
+  ],
+  "links": [
+    {
+      "source": "bok58-288",
+      "target": "bok1-258",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-258",
+      "target": "bok66-21",
+      "type": "parent_of"
+    }
+  ]
+}

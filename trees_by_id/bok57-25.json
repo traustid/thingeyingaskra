@@ -1,0 +1,50 @@
+{
+  "root_id": "bok57-25",
+  "nodes": [
+    {
+      "id": "bok57-25",
+      "label": "Samson Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok1-219",
+      "label": "Álfheiður Björnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok41-147",
+      "label": "Jón Samsonarson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok52-156",
+      "label": "Marsibil Samsonardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1874
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-25",
+      "target": "bok1-219",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok57-25",
+      "target": "bok41-147",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-25",
+      "target": "bok52-156",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "root_id": "bok51-142",
+  "nodes": [
+    {
+      "id": "bok51-142",
+      "label": "Margrét Guðný Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok63-63",
+      "label": "Sigurgeir Þorgrímsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok18-52",
+      "label": "Guðný Eiríksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok41-214",
+      "label": "Þorgrímur Jón Sigurgeirsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok68-184",
+      "label": "Vilborg Sigurgeirsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok8-107",
+      "label": "Björg Sigurgeirsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1870
+    }
+  ],
+  "links": [
+    {
+      "source": "bok51-142",
+      "target": "bok63-63",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok18-52",
+      "target": "bok51-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-142",
+      "target": "bok41-214",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-142",
+      "target": "bok68-184",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-142",
+      "target": "bok8-107",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "root_id": "bok66-112",
+  "nodes": [
+    {
+      "id": "bok66-112",
+      "label": "Sveinbjörn Kjartansson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1882
+    },
+    {
+      "id": "bok44-145",
+      "label": "Kjartan Einarsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok15-115",
+      "label": "Guðbjörg Sveinbjörnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok59-10",
+      "label": "Sigríður Kjartansdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1885
+    }
+  ],
+  "links": [
+    {
+      "source": "bok44-145",
+      "target": "bok66-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-115",
+      "target": "bok66-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-145",
+      "target": "bok59-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-115",
+      "target": "bok59-10",
+      "type": "parent_of"
+    }
+  ]
+}

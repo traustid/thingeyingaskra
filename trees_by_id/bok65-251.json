@@ -1,0 +1,50 @@
+{
+  "root_id": "bok65-251",
+  "nodes": [
+    {
+      "id": "bok65-251",
+      "label": "Anna Steinunn Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok32-141",
+      "label": "Ingibjörg Sölvadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok25-270",
+      "label": "Vilborg Halldóra Sölvadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1884
+    },
+    {
+      "id": "bok53-41",
+      "label": "Nikólína Sigurjóna Sölvadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1888
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-251",
+      "target": "bok32-141",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-251",
+      "target": "bok25-270",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-251",
+      "target": "bok53-41",
+      "type": "parent_of"
+    }
+  ]
+}

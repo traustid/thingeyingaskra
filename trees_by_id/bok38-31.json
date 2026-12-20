@@ -1,0 +1,96 @@
+{
+  "root_id": "bok38-31",
+  "nodes": [
+    {
+      "id": "bok38-31",
+      "label": "Jón Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok17-111",
+      "label": "Guðmundur Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1779
+    },
+    {
+      "id": "bok25-218",
+      "label": "Halldóra Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok61-87",
+      "label": "Sigurður Guðmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok16-167",
+      "label": "Guðmundur Guðmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok61-8",
+      "label": "Sigurður Árnason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1738
+    },
+    {
+      "id": "bok57-50",
+      "label": "Sesselja Guðmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1738
+    }
+  ],
+  "links": [
+    {
+      "source": "bok17-111",
+      "target": "bok38-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-218",
+      "target": "bok38-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-111",
+      "target": "bok61-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-111",
+      "target": "bok16-167",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-218",
+      "target": "bok61-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-218",
+      "target": "bok16-167",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-8",
+      "target": "bok17-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-50",
+      "target": "bok17-111",
+      "type": "parent_of"
+    }
+  ]
+}

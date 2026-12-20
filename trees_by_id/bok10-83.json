@@ -1,0 +1,38 @@
+{
+  "root_id": "bok10-83",
+  "nodes": [
+    {
+      "id": "bok10-83",
+      "label": "Dóróthea Halldórsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok45-41",
+      "label": "Kristín Benjamínsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok25-168",
+      "label": "Halldóra Halldórsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1869
+    }
+  ],
+  "links": [
+    {
+      "source": "bok45-41",
+      "target": "bok10-83",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-41",
+      "target": "bok25-168",
+      "type": "parent_of"
+    }
+  ]
+}

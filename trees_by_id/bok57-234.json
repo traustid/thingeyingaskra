@@ -1,0 +1,50 @@
+{
+  "root_id": "bok57-234",
+  "nodes": [
+    {
+      "id": "bok57-234",
+      "label": "Signý Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok13-50",
+      "label": "Flóvent Árnason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok21-53",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok2-115",
+      "label": "Anna Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1838
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-234",
+      "target": "bok13-50",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok57-234",
+      "target": "bok21-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-234",
+      "target": "bok2-115",
+      "type": "parent_of"
+    }
+  ]
+}

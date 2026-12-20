@@ -1,0 +1,200 @@
+{
+  "root_id": "bok40-112",
+  "nodes": [
+    {
+      "id": "bok40-112",
+      "label": "Jón Reinholt Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok26-15",
+      "label": "Hallfríður Einarsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok40-21",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok12-210",
+      "label": "Engilbjörg Andrésdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok13-10",
+      "label": "Fanný Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok14-6",
+      "label": "Andrés Geir Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok45-181",
+      "label": "Kristín Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok1-235",
+      "label": "Andrés Eiríksson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok26-9",
+      "label": "Hallfríður Bessadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok7-63",
+      "label": "Bessi Sigurðsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok70-283",
+      "label": "Þórlaug Gunnarsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok70-282",
+      "label": "Þórlaug Bessadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok37-92",
+      "label": "Jón Bessason",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok19-113",
+      "label": "Guðrún Bessadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1805
+    }
+  ],
+  "links": [
+    {
+      "source": "bok40-112",
+      "target": "bok26-15",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok40-21",
+      "target": "bok40-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-210",
+      "target": "bok40-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok40-21",
+      "target": "bok13-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok40-21",
+      "target": "bok14-6",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok40-21",
+      "target": "bok45-181",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-210",
+      "target": "bok13-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-210",
+      "target": "bok14-6",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-210",
+      "target": "bok45-181",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-235",
+      "target": "bok12-210",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-9",
+      "target": "bok12-210",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-63",
+      "target": "bok26-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-283",
+      "target": "bok26-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-63",
+      "target": "bok70-282",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-63",
+      "target": "bok37-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-63",
+      "target": "bok19-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-283",
+      "target": "bok70-282",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-283",
+      "target": "bok37-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-283",
+      "target": "bok19-113",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok33-57",
+  "nodes": [
+    {
+      "id": "bok33-57",
+      "label": "Jakob Ólafsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok53-171",
+      "label": "Ólafur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok59-17",
+      "label": "Sigríður Kristjánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok39-110",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok65-234",
+      "label": "Steinunn Árnadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1765
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-171",
+      "target": "bok33-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-17",
+      "target": "bok33-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-110",
+      "target": "bok53-171",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-234",
+      "target": "bok53-171",
+      "type": "parent_of"
+    }
+  ]
+}

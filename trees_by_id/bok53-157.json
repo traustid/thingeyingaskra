@@ -1,0 +1,74 @@
+{
+  "root_id": "bok53-157",
+  "nodes": [
+    {
+      "id": "bok53-157",
+      "label": "Ólafur Indriðason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok51-85",
+      "label": "Margrét Jónasdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok54-20",
+      "label": "Óli Vilhjálmur Ólafsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok53-16",
+      "label": "Vilfríður Nanna Ólafsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok5-23",
+      "label": "Ásgeir Edvald Ólafsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok67-110",
+      "label": "Una Sigríður Ólafsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1874
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-157",
+      "target": "bok51-85",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok53-157",
+      "target": "bok54-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-157",
+      "target": "bok53-16",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-157",
+      "target": "bok5-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-157",
+      "target": "bok67-110",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "root_id": "bok42-260",
+  "nodes": [
+    {
+      "id": "bok42-260",
+      "label": "Jónatan Friðleifsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok22-32",
+      "label": "Guðrún Jóhannesdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok26-44",
+      "label": "Hallfríður Þorláksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok70-132",
+      "label": "Þorlákur Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok26-45",
+      "label": "Hallfríður Tómasdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok58-241",
+      "label": "Sigríður Jakobína Jónatansdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok30-96",
+      "label": "Hólmfríður Jónatansdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok42-272",
+      "label": "Jónatan Jónatansson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok5-140",
+      "label": "Ásta Lovísa Jónasdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok61-156",
+      "label": "Sigurður Jónasson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok22-173",
+      "label": "Jónína Guðrún Jónasdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1885
+    },
+    {
+      "id": "bok5-29",
+      "label": "Ásgeir Jónasson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1890
+    },
+    {
+      "id": "bok30-93",
+      "label": "Þuríður Hólmfríður Jónasdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1895
+    }
+  ],
+  "links": [
+    {
+      "source": "bok42-260",
+      "target": "bok22-32",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok26-44",
+      "target": "bok42-260",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-132",
+      "target": "bok26-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-45",
+      "target": "bok26-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-260",
+      "target": "bok58-241",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-260",
+      "target": "bok30-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-260",
+      "target": "bok42-272",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-241",
+      "target": "bok5-140",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-241",
+      "target": "bok61-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-241",
+      "target": "bok22-173",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-241",
+      "target": "bok5-29",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-241",
+      "target": "bok30-93",
+      "type": "parent_of"
+    }
+  ]
+}

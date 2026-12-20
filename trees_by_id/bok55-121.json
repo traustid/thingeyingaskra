@@ -1,0 +1,38 @@
+{
+  "root_id": "bok55-121",
+  "nodes": [
+    {
+      "id": "bok55-121",
+      "label": "Páll Pálsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok32-67",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok26-223",
+      "label": "Hansína Pálsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1874
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-121",
+      "target": "bok32-67",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok55-121",
+      "target": "bok26-223",
+      "type": "parent_of"
+    }
+  ]
+}

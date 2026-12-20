@@ -1,0 +1,101 @@
+{
+  "root_id": "bok30-111",
+  "nodes": [
+    {
+      "id": "bok30-111",
+      "label": "Hólmfríður Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok37-157",
+      "label": "Jón Einarsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok26-23",
+      "label": "Hallfríður Indriðadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok40-39",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok11-84",
+      "label": "Einar Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok63-233",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok31-47",
+      "label": "Indriði Illugason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1773
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-157",
+      "target": "bok30-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-23",
+      "target": "bok30-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-157",
+      "target": "bok40-39",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-157",
+      "target": "bok11-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-157",
+      "target": "bok63-233",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-23",
+      "target": "bok40-39",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-23",
+      "target": "bok11-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-23",
+      "target": "bok63-233",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-47",
+      "target": "bok26-23",
+      "type": "parent_of"
+    }
+  ]
+}

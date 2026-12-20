@@ -1,0 +1,50 @@
+{
+  "root_id": "bok27-173",
+  "nodes": [
+    {
+      "id": "bok27-173",
+      "label": "Helga Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok37-38",
+      "label": "Jón Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok3-53",
+      "label": "Anna Þorvaldsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok5-49",
+      "label": "Ásgerður Rögnvaldsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1770
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-38",
+      "target": "bok27-173",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-53",
+      "target": "bok27-173",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-49",
+      "target": "bok3-53",
+      "type": "parent_of"
+    }
+  ]
+}

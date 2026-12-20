@@ -1,0 +1,62 @@
+{
+  "root_id": "bok56-168",
+  "nodes": [
+    {
+      "id": "bok56-168",
+      "label": "Rósa Gunnlaugsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok26-230",
+      "label": "Haraldur Ingi Illugason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok5-168",
+      "label": "Auður Haraldsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok60-123",
+      "label": "Sigurbjörg Haraldsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1897
+    },
+    {
+      "id": "bok61-118",
+      "label": "Sigurður Haraldsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok56-168",
+      "target": "bok26-230",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok56-168",
+      "target": "bok5-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-168",
+      "target": "bok60-123",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-168",
+      "target": "bok61-118",
+      "type": "parent_of"
+    }
+  ]
+}

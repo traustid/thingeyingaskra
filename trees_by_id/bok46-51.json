@@ -1,0 +1,89 @@
+{
+  "root_id": "bok46-51",
+  "nodes": [
+    {
+      "id": "bok46-51",
+      "label": "Kristin Stefánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok65-85",
+      "label": "Stefán Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok24-36",
+      "label": "Guðrún Þorkelsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok34-156",
+      "label": "Jóhann Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok15-200",
+      "label": "Guðfinna Stefánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok24-129",
+      "label": "Gunnar Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1873
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-85",
+      "target": "bok46-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-36",
+      "target": "bok46-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-85",
+      "target": "bok34-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-85",
+      "target": "bok15-200",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-85",
+      "target": "bok24-129",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-36",
+      "target": "bok34-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-36",
+      "target": "bok15-200",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-36",
+      "target": "bok24-129",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok44-210",
+  "nodes": [
+    {
+      "id": "bok44-210",
+      "label": "Kristbjörg Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok28-197",
+      "label": "Helgi Pálsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok68-233",
+      "label": "Vilhjálmur Helgason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1862
+    }
+  ],
+  "links": [
+    {
+      "source": "bok44-210",
+      "target": "bok28-197",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok44-210",
+      "target": "bok68-233",
+      "type": "parent_of"
+    }
+  ]
+}

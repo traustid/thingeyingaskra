@@ -1,0 +1,170 @@
+{
+  "root_id": "bok14-142",
+  "nodes": [
+    {
+      "id": "bok14-142",
+      "label": "Gissur Gissurarson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok52-84",
+      "label": "María Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok14-141",
+      "label": "Gissur Friðleifsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok15-135",
+      "label": "Guðfinna Ásmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok5-121",
+      "label": "Ásmundur Þórðarson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok58-152",
+      "label": "Sigríður Halldórsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok70-220",
+      "label": "Þórður Þorkelsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1737
+    },
+    {
+      "id": "bok18-227",
+      "label": "Guðný Þórðardóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok59-238",
+      "label": "Sigríður Þórðardóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok71-212",
+      "label": "Þórunn Þórðardóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok46-86",
+      "label": "Kristín Þórðardóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok46-85",
+      "label": "Kristín Þórðardóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok70-116",
+      "label": "Þorkell Þórðarson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok60-225",
+      "label": "Sigurbjörn Ágúst Gissurarson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-142",
+      "target": "bok52-84",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok14-141",
+      "target": "bok14-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-135",
+      "target": "bok14-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-121",
+      "target": "bok15-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-152",
+      "target": "bok15-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-220",
+      "target": "bok5-121",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-220",
+      "target": "bok18-227",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-220",
+      "target": "bok59-238",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-220",
+      "target": "bok71-212",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-220",
+      "target": "bok46-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-220",
+      "target": "bok46-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-220",
+      "target": "bok70-116",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-142",
+      "target": "bok60-225",
+      "type": "parent_of"
+    }
+  ]
+}

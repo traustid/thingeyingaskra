@@ -1,0 +1,72 @@
+{
+  "root_id": "bok69-34",
+  "nodes": [
+    {
+      "id": "bok69-34",
+      "label": "Þorbjörg Flóventsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok13-52",
+      "label": "Flóvent Pétursson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1754
+    },
+    {
+      "id": "bok58-136",
+      "label": "Sigríður Hálfdanardóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok66-98",
+      "label": "Sveinbjörn Flóventsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok15-9",
+      "label": "Gróa Flóventsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1796
+    }
+  ],
+  "links": [
+    {
+      "source": "bok13-52",
+      "target": "bok69-34",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-136",
+      "target": "bok69-34",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-52",
+      "target": "bok66-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-52",
+      "target": "bok15-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-136",
+      "target": "bok66-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-136",
+      "target": "bok15-9",
+      "type": "parent_of"
+    }
+  ]
+}

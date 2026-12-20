@@ -1,0 +1,50 @@
+{
+  "root_id": "bok18-19",
+  "nodes": [
+    {
+      "id": "bok18-19",
+      "label": "Guðný Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1899
+    },
+    {
+      "id": "bok24-174",
+      "label": "Gunnlaugur Sveinbjörnsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1898
+    },
+    {
+      "id": "bok4-170",
+      "label": "Árni Sigurpálsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok64-21",
+      "label": "Sigurpáll Árnason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1832
+    }
+  ],
+  "links": [
+    {
+      "source": "bok18-19",
+      "target": "bok24-174",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok4-170",
+      "target": "bok18-19",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-21",
+      "target": "bok4-170",
+      "type": "parent_of"
+    }
+  ]
+}

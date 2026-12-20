@@ -1,0 +1,38 @@
+{
+  "root_id": "bok43-212",
+  "nodes": [
+    {
+      "id": "bok43-212",
+      "label": "Júlíana Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok41-64",
+      "label": "Jón Markússon",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok33-109",
+      "label": "Jakobína Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1890
+    }
+  ],
+  "links": [
+    {
+      "source": "bok43-212",
+      "target": "bok41-64",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok43-212",
+      "target": "bok33-109",
+      "type": "parent_of"
+    }
+  ]
+}

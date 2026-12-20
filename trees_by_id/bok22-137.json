@@ -1,0 +1,38 @@
+{
+  "root_id": "bok22-137",
+  "nodes": [
+    {
+      "id": "bok22-137",
+      "label": "Guðrún Oddsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok31-117",
+      "label": "Ingibjörg Bjarnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1735
+    },
+    {
+      "id": "bok54-144",
+      "label": "Ólöf Oddsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1760
+    }
+  ],
+  "links": [
+    {
+      "source": "bok31-117",
+      "target": "bok22-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-117",
+      "target": "bok54-144",
+      "type": "parent_of"
+    }
+  ]
+}

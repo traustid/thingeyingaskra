@@ -1,0 +1,74 @@
+{
+  "root_id": "bok20-91",
+  "nodes": [
+    {
+      "id": "bok20-91",
+      "label": "Guðrún Halldórsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1742
+    },
+    {
+      "id": "bok1-8",
+      "label": "Abigael Finnbogadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok39-55",
+      "label": "Jón Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok42-140",
+      "label": "Jónas Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok48-46",
+      "label": "Kristján Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok39-27",
+      "label": "Jón Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1806
+    }
+  ],
+  "links": [
+    {
+      "source": "bok20-91",
+      "target": "bok1-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-8",
+      "target": "bok39-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-8",
+      "target": "bok42-140",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-8",
+      "target": "bok48-46",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-8",
+      "target": "bok39-27",
+      "type": "parent_of"
+    }
+  ]
+}

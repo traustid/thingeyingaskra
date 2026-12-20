@@ -1,0 +1,38 @@
+{
+  "root_id": "bok58-289",
+  "nodes": [
+    {
+      "id": "bok58-289",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok69-67",
+      "label": "Þorbjörg Sigfúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok32-292",
+      "label": "Ísleifur Svanlaugsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1837
+    }
+  ],
+  "links": [
+    {
+      "source": "bok69-67",
+      "target": "bok58-289",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-289",
+      "target": "bok32-292",
+      "type": "parent_of"
+    }
+  ]
+}

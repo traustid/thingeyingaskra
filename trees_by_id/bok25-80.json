@@ -1,0 +1,72 @@
+{
+  "root_id": "bok25-80",
+  "nodes": [
+    {
+      "id": "bok25-80",
+      "label": "Halldór Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok38-90",
+      "label": "Jón Halldórsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok28-17",
+      "label": "Helga Magnúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok65-281",
+      "label": "Steinunn Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok17-37",
+      "label": "Guðmundur Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1806
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-90",
+      "target": "bok25-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-17",
+      "target": "bok25-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-90",
+      "target": "bok65-281",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-90",
+      "target": "bok17-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-17",
+      "target": "bok65-281",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-17",
+      "target": "bok17-37",
+      "type": "parent_of"
+    }
+  ]
+}

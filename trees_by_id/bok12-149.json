@@ -1,0 +1,86 @@
+{
+  "root_id": "bok12-149",
+  "nodes": [
+    {
+      "id": "bok12-149",
+      "label": "Elísabet Eiríksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok48-154",
+      "label": "Kristján Sigmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok64-105",
+      "label": "Sigvaldi Kristjánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok9-65",
+      "label": "Björn Kristjánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok1-99",
+      "label": "Aðalbjörg Sigvaldadóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok46-44",
+      "label": "Kristín Matthildur Sigvaldadóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1882
+    },
+    {
+      "id": "bok48-186",
+      "label": "Kristján Karl Sigvaldason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1889
+    }
+  ],
+  "links": [
+    {
+      "source": "bok12-149",
+      "target": "bok48-154",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok12-149",
+      "target": "bok64-105",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-149",
+      "target": "bok9-65",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-105",
+      "target": "bok1-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-105",
+      "target": "bok46-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-105",
+      "target": "bok48-186",
+      "type": "parent_of"
+    }
+  ]
+}

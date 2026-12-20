@@ -1,0 +1,110 @@
+{
+  "root_id": "bok63-217",
+  "nodes": [
+    {
+      "id": "bok63-217",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok16-165",
+      "label": "Guðmundur Guðmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok11-52",
+      "label": "Einar Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok60-91",
+      "label": "Sigurbjörg Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok17-9",
+      "label": "Guðmundur Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok63-279",
+      "label": "Sigurlína Jóhannesdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok1-135",
+      "label": "Aðalheiður Jóhannesdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok47-70",
+      "label": "Kristjana Jóhannesdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok1-147",
+      "label": "Aðalsteinn Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1866
+    }
+  ],
+  "links": [
+    {
+      "source": "bok63-217",
+      "target": "bok16-165",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok63-217",
+      "target": "bok11-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-217",
+      "target": "bok60-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-91",
+      "target": "bok17-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-91",
+      "target": "bok63-279",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-91",
+      "target": "bok1-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-91",
+      "target": "bok47-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-91",
+      "target": "bok1-147",
+      "type": "parent_of"
+    }
+  ]
+}

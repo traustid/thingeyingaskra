@@ -1,0 +1,38 @@
+{
+  "root_id": "bok44-172",
+  "nodes": [
+    {
+      "id": "bok44-172",
+      "label": "Kolbeinn Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1741
+    },
+    {
+      "id": "bok13-20",
+      "label": "Finna Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1754
+    },
+    {
+      "id": "bok63-248",
+      "label": "Sigurlaug Holbeinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1779
+    }
+  ],
+  "links": [
+    {
+      "source": "bok44-172",
+      "target": "bok13-20",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok44-172",
+      "target": "bok63-248",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok38-61",
+  "nodes": [
+    {
+      "id": "bok38-61",
+      "label": "Jón Kr. Guðmundsson (í Keldunesi)",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok21-170",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok2-28",
+      "label": "Anna Elín Guðmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok18-75",
+      "label": "Guðný Guðmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1869
+    }
+  ],
+  "links": [
+    {
+      "source": "bok21-170",
+      "target": "bok38-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-170",
+      "target": "bok2-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-170",
+      "target": "bok18-75",
+      "type": "parent_of"
+    }
+  ]
+}

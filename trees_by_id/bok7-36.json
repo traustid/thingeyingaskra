@@ -1,0 +1,101 @@
+{
+  "root_id": "bok7-36",
+  "nodes": [
+    {
+      "id": "bok7-36",
+      "label": "Bergþóra Hrólfsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok30-212",
+      "label": "Hrólfur Bergþórsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok65-242",
+      "label": "Steinunn Bjarnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1762
+    },
+    {
+      "id": "bok20-130",
+      "label": "Guðrún Hrólfsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok43-133",
+      "label": "Jórunn Hrólfsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok32-240",
+      "label": "Ingunn Hrólfsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok32-243",
+      "label": "Ingunn Magnúsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1735
+    }
+  ],
+  "links": [
+    {
+      "source": "bok30-212",
+      "target": "bok7-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-242",
+      "target": "bok7-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-212",
+      "target": "bok20-130",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-212",
+      "target": "bok43-133",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-212",
+      "target": "bok32-240",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-242",
+      "target": "bok20-130",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-242",
+      "target": "bok43-133",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-242",
+      "target": "bok32-240",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-243",
+      "target": "bok30-212",
+      "type": "parent_of"
+    }
+  ]
+}

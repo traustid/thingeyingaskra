@@ -1,0 +1,50 @@
+{
+  "root_id": "bok42-34",
+  "nodes": [
+    {
+      "id": "bok42-34",
+      "label": "Jónas Benediktsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok60-144",
+      "label": "Sigurbjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok6-173",
+      "label": "Benedikt Jónasson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok47-17",
+      "label": "Kristjana Benediktsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1869
+    }
+  ],
+  "links": [
+    {
+      "source": "bok42-34",
+      "target": "bok60-144",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok42-34",
+      "target": "bok6-173",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-173",
+      "target": "bok47-17",
+      "type": "parent_of"
+    }
+  ]
+}

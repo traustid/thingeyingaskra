@@ -1,0 +1,38 @@
+{
+  "root_id": "bok39-101",
+  "nodes": [
+    {
+      "id": "bok39-101",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1758
+    },
+    {
+      "id": "bok27-11",
+      "label": "Helga Árnadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok27-12",
+      "label": "Helga Árnadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1744
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-101",
+      "target": "bok27-11",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-101",
+      "target": "bok27-12",
+      "type": "spouse_of"
+    }
+  ]
+}

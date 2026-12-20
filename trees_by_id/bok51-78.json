@@ -1,0 +1,89 @@
+{
+  "root_id": "bok51-78",
+  "nodes": [
+    {
+      "id": "bok51-78",
+      "label": "Margrét Jóhannesdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok36-163",
+      "label": "Jóhannes Magnússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok20-56",
+      "label": "Guðrún Guðmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok9-138",
+      "label": "Bóthildur Jóhannesdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok25-192",
+      "label": "Halldóra Jóhannesdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok53-160",
+      "label": "Ólafur Jóhannesson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1814
+    }
+  ],
+  "links": [
+    {
+      "source": "bok36-163",
+      "target": "bok51-78",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-56",
+      "target": "bok51-78",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-163",
+      "target": "bok9-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-163",
+      "target": "bok25-192",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-163",
+      "target": "bok53-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-56",
+      "target": "bok9-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-56",
+      "target": "bok25-192",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-56",
+      "target": "bok53-160",
+      "type": "parent_of"
+    }
+  ]
+}

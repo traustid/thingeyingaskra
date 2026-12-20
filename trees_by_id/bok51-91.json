@@ -1,0 +1,62 @@
+{
+  "root_id": "bok51-91",
+  "nodes": [
+    {
+      "id": "bok51-91",
+      "label": "Margrét Jónasdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok70-114",
+      "label": "Þorkell / Vitales Þorkelsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok53-250",
+      "label": "Olgeir Guðmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok69-169",
+      "label": "Þóra Þorkelsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1887
+    },
+    {
+      "id": "bok34-164",
+      "label": "Jóhann Þorkelsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1898
+    }
+  ],
+  "links": [
+    {
+      "source": "bok51-91",
+      "target": "bok70-114",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok51-91",
+      "target": "bok53-250",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok51-91",
+      "target": "bok69-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-91",
+      "target": "bok34-164",
+      "type": "parent_of"
+    }
+  ]
+}

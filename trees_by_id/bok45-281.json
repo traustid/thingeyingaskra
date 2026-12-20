@@ -1,0 +1,185 @@
+{
+  "root_id": "bok45-281",
+  "nodes": [
+    {
+      "id": "bok45-281",
+      "label": "Kristín Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok37-130",
+      "label": "Jón Daníelsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok67-17",
+      "label": "Tómas Guðmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok50-21",
+      "label": "Magnús Björnsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1779
+    },
+    {
+      "id": "bok45-138",
+      "label": "Kristín Hjálmarsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1785
+    },
+    {
+      "id": "bok57-88",
+      "label": "Sesselja Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok16-46",
+      "label": "Guðlaug Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok9-72",
+      "label": "Björn Magnússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok8-137",
+      "label": "Björn Bjarnason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1746
+    },
+    {
+      "id": "bok25-167",
+      "label": "Halldóra Gunnlaugsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1746
+    },
+    {
+      "id": "bok29-115",
+      "label": "Hjálmar Finnbogason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok46-21",
+      "label": "Kristín Sigurðardóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1725
+    },
+    {
+      "id": "bok45-192",
+      "label": "Kristín Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok17-83",
+      "label": "Guðmundur Magnús Tómasson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1852
+    }
+  ],
+  "links": [
+    {
+      "source": "bok45-281",
+      "target": "bok37-130",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok45-281",
+      "target": "bok67-17",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok50-21",
+      "target": "bok45-281",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-138",
+      "target": "bok45-281",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-21",
+      "target": "bok57-88",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-21",
+      "target": "bok16-46",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-21",
+      "target": "bok9-72",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-138",
+      "target": "bok57-88",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-138",
+      "target": "bok16-46",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-138",
+      "target": "bok9-72",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-137",
+      "target": "bok50-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-167",
+      "target": "bok50-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-115",
+      "target": "bok45-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-21",
+      "target": "bok29-115",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-281",
+      "target": "bok45-192",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-281",
+      "target": "bok17-83",
+      "type": "parent_of"
+    }
+  ]
+}

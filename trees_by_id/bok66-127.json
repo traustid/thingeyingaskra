@@ -1,0 +1,79 @@
+{
+  "root_id": "bok66-127",
+  "nodes": [
+    {
+      "id": "bok66-127",
+      "label": "Sveinn Josías Guðjónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1885
+    },
+    {
+      "id": "bok15-218",
+      "label": "Guðjón Guðlaugsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok60-74",
+      "label": "Sigurbjörg Davíðsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok25-226",
+      "label": "Halldóra Katrín Guðjónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1881
+    },
+    {
+      "id": "bok16-89",
+      "label": "Guðlaugur Kristinsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok21-46",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1795
+    }
+  ],
+  "links": [
+    {
+      "source": "bok15-218",
+      "target": "bok66-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-74",
+      "target": "bok66-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-218",
+      "target": "bok25-226",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-74",
+      "target": "bok25-226",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-89",
+      "target": "bok15-218",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-46",
+      "target": "bok15-218",
+      "type": "parent_of"
+    }
+  ]
+}

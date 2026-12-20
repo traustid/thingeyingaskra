@@ -1,0 +1,50 @@
+{
+  "root_id": "bok60-75",
+  "nodes": [
+    {
+      "id": "bok60-75",
+      "label": "Sigurbjörg Davíðsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok37-113",
+      "label": "Jón Björnsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok16-84",
+      "label": "Guðlaugur Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1888
+    },
+    {
+      "id": "bok44-181",
+      "label": "Konráð Benjamín Gíslason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1859
+    }
+  ],
+  "links": [
+    {
+      "source": "bok60-75",
+      "target": "bok37-113",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok60-75",
+      "target": "bok16-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-84",
+      "target": "bok44-181",
+      "type": "parent_of"
+    }
+  ]
+}

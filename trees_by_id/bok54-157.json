@@ -1,0 +1,98 @@
+{
+  "root_id": "bok54-157",
+  "nodes": [
+    {
+      "id": "bok54-157",
+      "label": "Ólöf Steinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok11-48",
+      "label": "Einar Grímsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok13-61",
+      "label": "Freygerður Gunnlaugsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1735
+    },
+    {
+      "id": "bok57-39",
+      "label": "Sesselja Einarsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok19-190",
+      "label": "Guðrún Einarsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok29-27",
+      "label": "Herdís Einarsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok26-14",
+      "label": "Hallfríður Einarsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok58-358",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1886
+    }
+  ],
+  "links": [
+    {
+      "source": "bok54-157",
+      "target": "bok11-48",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok13-61",
+      "target": "bok54-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-157",
+      "target": "bok57-39",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-157",
+      "target": "bok19-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-157",
+      "target": "bok29-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-157",
+      "target": "bok26-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-190",
+      "target": "bok58-358",
+      "type": "parent_of"
+    }
+  ]
+}

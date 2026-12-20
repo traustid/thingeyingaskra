@@ -1,0 +1,74 @@
+{
+  "root_id": "bok23-132",
+  "nodes": [
+    {
+      "id": "bok23-132",
+      "label": "Guðrún Stefanía Stefánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok50-17",
+      "label": "Magnús Baldvinsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok65-10",
+      "label": "Stefán Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok4-174",
+      "label": "Árni Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok6-207",
+      "label": "Benedikt Randver Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok65-150",
+      "label": "Stefán Baldv. Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1863
+    }
+  ],
+  "links": [
+    {
+      "source": "bok23-132",
+      "target": "bok50-17",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok65-10",
+      "target": "bok23-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-10",
+      "target": "bok4-174",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-10",
+      "target": "bok6-207",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-10",
+      "target": "bok65-150",
+      "type": "parent_of"
+    }
+  ]
+}

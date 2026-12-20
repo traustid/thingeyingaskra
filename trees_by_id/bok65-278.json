@@ -1,0 +1,98 @@
+{
+  "root_id": "bok65-278",
+  "nodes": [
+    {
+      "id": "bok65-278",
+      "label": "Steinunn Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok16-144",
+      "label": "Guðmundur Egilsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok38-49",
+      "label": "Jón Guðmundsson (í Kolgerði)",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok38-50",
+      "label": "Jón Guðmundsson yngri (í Ytri-vík)",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok20-63",
+      "label": "Guðrún Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok65-245",
+      "label": "Steinunn Margrét Björnsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok35-17",
+      "label": "Jóhanna Guðrún Björnsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok15-34",
+      "label": "Guðbjörg Björnsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1853
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-278",
+      "target": "bok16-144",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok65-278",
+      "target": "bok38-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-278",
+      "target": "bok38-50",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-278",
+      "target": "bok20-63",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-63",
+      "target": "bok65-245",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-63",
+      "target": "bok35-17",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-63",
+      "target": "bok15-34",
+      "type": "parent_of"
+    }
+  ]
+}

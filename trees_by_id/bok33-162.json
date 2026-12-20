@@ -1,0 +1,62 @@
+{
+  "root_id": "bok33-162",
+  "nodes": [
+    {
+      "id": "bok33-162",
+      "label": "Sören Jacobsen",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok44-107",
+      "label": "Katrín Jacobsen",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok44-44",
+      "label": "Karl Anton Jacobsen",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok67-132",
+      "label": "Valdemar Arnold Jacobsen",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok52-167",
+      "label": "Matthea Magdalena Jacobsen",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1875
+    }
+  ],
+  "links": [
+    {
+      "source": "bok33-162",
+      "target": "bok44-107",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok33-162",
+      "target": "bok44-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-162",
+      "target": "bok67-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-162",
+      "target": "bok52-167",
+      "type": "parent_of"
+    }
+  ]
+}

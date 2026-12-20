@@ -1,0 +1,86 @@
+{
+  "root_id": "bok44-181",
+  "nodes": [
+    {
+      "id": "bok44-181",
+      "label": "Konráð Benjamín Gíslason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok16-84",
+      "label": "Guðlaugur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1888
+    },
+    {
+      "id": "bok37-113",
+      "label": "Jón Björnsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok60-75",
+      "label": "Sigurbjörg Davíðsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok9-107",
+      "label": "Björn Þórðarson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok11-138",
+      "label": "Eiríkur Björnsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok56-74",
+      "label": "Rannveig Björnsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1816
+    }
+  ],
+  "links": [
+    {
+      "source": "bok16-84",
+      "target": "bok44-181",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-113",
+      "target": "bok16-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-75",
+      "target": "bok16-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-107",
+      "target": "bok37-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-107",
+      "target": "bok11-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-107",
+      "target": "bok56-74",
+      "type": "parent_of"
+    }
+  ]
+}

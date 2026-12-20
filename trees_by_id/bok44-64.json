@@ -1,0 +1,50 @@
+{
+  "root_id": "bok44-64",
+  "nodes": [
+    {
+      "id": "bok44-64",
+      "label": "Katrín Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok53-188",
+      "label": "Ólafur Jónas Magnússon",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok54-43",
+      "label": "Ólína Guðrún Ólafsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1891
+    },
+    {
+      "id": "bok4-141",
+      "label": "Árni Magnús Ólafsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1897
+    }
+  ],
+  "links": [
+    {
+      "source": "bok44-64",
+      "target": "bok53-188",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok44-64",
+      "target": "bok54-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-64",
+      "target": "bok4-141",
+      "type": "parent_of"
+    }
+  ]
+}

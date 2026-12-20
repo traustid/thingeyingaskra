@@ -1,0 +1,168 @@
+{
+  "root_id": "bok17-37",
+  "nodes": [
+    {
+      "id": "bok17-37",
+      "label": "Guðmundur Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok25-192",
+      "label": "Halldóra Jóhannesdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok38-90",
+      "label": "Jón Halldórsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok28-17",
+      "label": "Helga Magnúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok25-80",
+      "label": "Halldór Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok65-281",
+      "label": "Steinunn Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok38-32",
+      "label": "Jón Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok36-51",
+      "label": "Jóhannes Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok17-154",
+      "label": "Guðni Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok61-99",
+      "label": "Sigurður Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok43-89",
+      "label": "Jónína Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok17-170",
+      "label": "Guðni Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok55-105",
+      "label": "Guðmundur Páll Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1884
+    }
+  ],
+  "links": [
+    {
+      "source": "bok17-37",
+      "target": "bok25-192",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok38-90",
+      "target": "bok17-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-17",
+      "target": "bok17-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-90",
+      "target": "bok25-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-90",
+      "target": "bok65-281",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-17",
+      "target": "bok25-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-17",
+      "target": "bok65-281",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-37",
+      "target": "bok38-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-37",
+      "target": "bok36-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-37",
+      "target": "bok17-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-37",
+      "target": "bok61-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-32",
+      "target": "bok43-89",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-32",
+      "target": "bok17-170",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-32",
+      "target": "bok55-105",
+      "type": "parent_of"
+    }
+  ]
+}

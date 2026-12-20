@@ -1,0 +1,50 @@
+{
+  "root_id": "bok34-154",
+  "nodes": [
+    {
+      "id": "bok34-154",
+      "label": "Jóhann Sigvaldason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok18-113",
+      "label": "Guðný Jóhannsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok59-154",
+      "label": "Sigríður Sigvaldadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok10-71",
+      "label": "Davíð Sigvaldason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1898
+    }
+  ],
+  "links": [
+    {
+      "source": "bok18-113",
+      "target": "bok34-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-113",
+      "target": "bok59-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-113",
+      "target": "bok10-71",
+      "type": "parent_of"
+    }
+  ]
+}

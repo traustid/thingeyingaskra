@@ -1,0 +1,110 @@
+{
+  "root_id": "bok51-30",
+  "nodes": [
+    {
+      "id": "bok51-30",
+      "label": "Margrét Dagsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok13-195",
+      "label": "Friðrik Gunnarsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok69-106",
+      "label": "Þóra Friðrika Friðriksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok19-248",
+      "label": "Guðrún Friðriksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok51-186",
+      "label": "Ingibjörg Margrét Sigurjónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1885
+    },
+    {
+      "id": "bok8-109",
+      "label": "Björg Sigurjónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1889
+    },
+    {
+      "id": "bok24-128",
+      "label": "Gunnar Sigurjónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1891
+    },
+    {
+      "id": "bok17-196",
+      "label": "Guðni Sigurjónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok53-226",
+      "label": "Ólafur Sigurjónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1897
+    }
+  ],
+  "links": [
+    {
+      "source": "bok51-30",
+      "target": "bok13-195",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok51-30",
+      "target": "bok69-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-30",
+      "target": "bok19-248",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-106",
+      "target": "bok51-186",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-106",
+      "target": "bok8-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-106",
+      "target": "bok24-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-106",
+      "target": "bok17-196",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-106",
+      "target": "bok53-226",
+      "type": "parent_of"
+    }
+  ]
+}

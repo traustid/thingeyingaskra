@@ -1,0 +1,38 @@
+{
+  "root_id": "bok35-74",
+  "nodes": [
+    {
+      "id": "bok35-74",
+      "label": "Jóhanna Björg Jónasdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok55-91",
+      "label": "Páll Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok59-69",
+      "label": "Sigríður Pálsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1865
+    }
+  ],
+  "links": [
+    {
+      "source": "bok35-74",
+      "target": "bok55-91",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok35-74",
+      "target": "bok59-69",
+      "type": "parent_of"
+    }
+  ]
+}

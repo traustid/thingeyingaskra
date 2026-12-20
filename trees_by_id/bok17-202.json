@@ -1,0 +1,74 @@
+{
+  "root_id": "bok17-202",
+  "nodes": [
+    {
+      "id": "bok17-202",
+      "label": "Guðni Þorsteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok16-28",
+      "label": "Guðlaug Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok70-121",
+      "label": "Þorlákur Guðnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok65-203",
+      "label": "Steingrímur Guðnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok47-53",
+      "label": "Kristjana Petrúna Guðnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok55-163",
+      "label": "Petrína Kristíana Guðnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1859
+    }
+  ],
+  "links": [
+    {
+      "source": "bok17-202",
+      "target": "bok16-28",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok17-202",
+      "target": "bok70-121",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-202",
+      "target": "bok65-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-202",
+      "target": "bok47-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-202",
+      "target": "bok55-163",
+      "type": "parent_of"
+    }
+  ]
+}

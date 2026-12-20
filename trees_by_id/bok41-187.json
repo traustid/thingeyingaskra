@@ -1,0 +1,74 @@
+{
+  "root_id": "bok41-187",
+  "nodes": [
+    {
+      "id": "bok41-187",
+      "label": "Jón Sigurðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok29-11",
+      "label": "Herborg Helgadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok28-187",
+      "label": "Helgi Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok21-20",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok30-203",
+      "label": "Hrefna Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1898
+    },
+    {
+      "id": "bok70-15",
+      "label": "Þorgeir Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-187",
+      "target": "bok29-11",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok41-187",
+      "target": "bok28-187",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-187",
+      "target": "bok21-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-187",
+      "target": "bok30-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-187",
+      "target": "bok70-15",
+      "type": "parent_of"
+    }
+  ]
+}

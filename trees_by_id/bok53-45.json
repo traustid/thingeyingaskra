@@ -1,0 +1,62 @@
+{
+  "root_id": "bok53-45",
+  "nodes": [
+    {
+      "id": "bok53-45",
+      "label": "Nikulás Halldórsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok8-58",
+      "label": "Björg Indriðadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok33-55",
+      "label": "Jakob Halldór Nikulásson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok10-84",
+      "label": "Dóróthea Ingibjörg Nikulásdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok53-40",
+      "label": "Friðbjörg Nikólína Nikulásdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1855
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-45",
+      "target": "bok8-58",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok53-45",
+      "target": "bok33-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-45",
+      "target": "bok10-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-45",
+      "target": "bok53-40",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok51-190",
+  "nodes": [
+    {
+      "id": "bok51-190",
+      "label": "Margrét Sveinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok42-168",
+      "label": "Jónas Kortsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok59-155",
+      "label": "Sigríður Skúladóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok25-267",
+      "label": "Halldóra Sveinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok57-166",
+      "label": "Sigfús Sveinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1835
+    }
+  ],
+  "links": [
+    {
+      "source": "bok51-190",
+      "target": "bok42-168",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok59-155",
+      "target": "bok51-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-155",
+      "target": "bok25-267",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-155",
+      "target": "bok57-166",
+      "type": "parent_of"
+    }
+  ]
+}

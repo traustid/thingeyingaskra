@@ -1,0 +1,38 @@
+{
+  "root_id": "bok53-145",
+  "nodes": [
+    {
+      "id": "bok53-145",
+      "label": "Ólafur Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok45-214",
+      "label": "Kristín Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok1-84",
+      "label": "Aðalbjörg Ólafsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1807
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-145",
+      "target": "bok45-214",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok53-145",
+      "target": "bok1-84",
+      "type": "parent_of"
+    }
+  ]
+}

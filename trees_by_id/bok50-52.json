@@ -1,0 +1,50 @@
+{
+  "root_id": "bok50-52",
+  "nodes": [
+    {
+      "id": "bok50-52",
+      "label": "Magnús Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok19-108",
+      "label": "Guðrún Benjamínsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok17-110",
+      "label": "Guðmundur Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok57-102",
+      "label": "Sesselja Snorradóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1761
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-52",
+      "target": "bok19-108",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok17-110",
+      "target": "bok50-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-102",
+      "target": "bok50-52",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "root_id": "bok30-40",
+  "nodes": [
+    {
+      "id": "bok30-40",
+      "label": "Hólmfríður Friðjónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok13-166",
+      "label": "Friðjón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok63-91",
+      "label": "Sigurjón Friðjónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok16-157",
+      "label": "Guðmundur Friðjónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok39-159",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok30-70",
+      "label": "Hólmfríður Indriðadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok31-47",
+      "label": "Indriði Illugason",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok54-101",
+      "label": "Ólöf Indriðadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok26-23",
+      "label": "Hallfríður Indriðadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1809
+    }
+  ],
+  "links": [
+    {
+      "source": "bok13-166",
+      "target": "bok30-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-166",
+      "target": "bok63-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-166",
+      "target": "bok16-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-159",
+      "target": "bok13-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-70",
+      "target": "bok13-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-47",
+      "target": "bok30-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-47",
+      "target": "bok54-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-47",
+      "target": "bok26-23",
+      "type": "parent_of"
+    }
+  ]
+}

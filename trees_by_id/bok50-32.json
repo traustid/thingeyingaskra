@@ -1,0 +1,55 @@
+{
+  "root_id": "bok50-32",
+  "nodes": [
+    {
+      "id": "bok50-32",
+      "label": "Magnús Einarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": null
+    },
+    {
+      "id": "bok11-90",
+      "label": "Einar Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok69-95",
+      "label": "Þóra Ásmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": null
+    },
+    {
+      "id": "bok5-84",
+      "label": "Ásmundur Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1810
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-90",
+      "target": "bok50-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-95",
+      "target": "bok50-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-90",
+      "target": "bok5-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-95",
+      "target": "bok5-84",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "root_id": "bok1-84",
+  "nodes": [
+    {
+      "id": "bok1-84",
+      "label": "Aðalbjörg Ólafsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok53-145",
+      "label": "Ólafur Guðmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok45-214",
+      "label": "Kristín Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok23-100",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok60-180",
+      "label": "Sigurbjörg Sigurðardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok31-67",
+      "label": "Indriði Sigurðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1823
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-145",
+      "target": "bok1-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-214",
+      "target": "bok1-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-214",
+      "target": "bok23-100",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-214",
+      "target": "bok60-180",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-214",
+      "target": "bok31-67",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok61-101",
+  "nodes": [
+    {
+      "id": "bok61-101",
+      "label": "Sigurður Tryggvi Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok26-32",
+      "label": "Hallfríður Kristjánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok43-163",
+      "label": "Jósef Zophonías Guðmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok46-227",
+      "label": "Kristján Hallsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok56-174",
+      "label": "Rósa Indriðadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1814
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-32",
+      "target": "bok61-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-32",
+      "target": "bok43-163",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-227",
+      "target": "bok26-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-174",
+      "target": "bok26-32",
+      "type": "parent_of"
+    }
+  ]
+}

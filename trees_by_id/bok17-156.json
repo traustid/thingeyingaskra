@@ -1,0 +1,192 @@
+{
+  "root_id": "bok17-156",
+  "nodes": [
+    {
+      "id": "bok17-156",
+      "label": "Guðni Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok29-92",
+      "label": "Hildur Erlendsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok16-181",
+      "label": "Guðmundur Guðmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok19-161",
+      "label": "Guðrún Björnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok31-149",
+      "label": "Ingibjörg Guðmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok27-198",
+      "label": "Helga Kristjánsa Guðmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok58-295",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok9-139",
+      "label": "Bóthildur Jónasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok17-104",
+      "label": "Guðmundur Pétursson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok55-177",
+      "label": "Pétur Eiríksson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1728
+    },
+    {
+      "id": "bok31-18",
+      "label": "Illugi Pétursson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1762
+    },
+    {
+      "id": "bok54-6",
+      "label": "Ólífer Pétursson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok72-37",
+      "label": "Þuríður Guðnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok30-133",
+      "label": "Hólmfríður Kristjana Guðnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok41-128",
+      "label": "Jón Pétursson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1893
+    }
+  ],
+  "links": [
+    {
+      "source": "bok17-156",
+      "target": "bok29-92",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok16-181",
+      "target": "bok17-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-161",
+      "target": "bok17-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-181",
+      "target": "bok31-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-181",
+      "target": "bok27-198",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-161",
+      "target": "bok58-295",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-161",
+      "target": "bok31-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-161",
+      "target": "bok27-198",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-161",
+      "target": "bok9-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-104",
+      "target": "bok16-181",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-177",
+      "target": "bok17-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-177",
+      "target": "bok31-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-177",
+      "target": "bok54-6",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-156",
+      "target": "bok72-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-156",
+      "target": "bok30-133",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-37",
+      "target": "bok41-128",
+      "type": "parent_of"
+    }
+  ]
+}

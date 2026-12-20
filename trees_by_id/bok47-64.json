@@ -1,0 +1,108 @@
+{
+  "root_id": "bok47-64",
+  "nodes": [
+    {
+      "id": "bok47-64",
+      "label": "Kristjana Lovísa Helgadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok28-127",
+      "label": "Helgi Benediktsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok63-253",
+      "label": "Sigurlaug Kristjánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok64-280",
+      "label": "Sólveig Jakobína Helgadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok6-199",
+      "label": "Benedikta María Helgadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok6-155",
+      "label": "Benedikt Helgason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok46-128",
+      "label": "Kristján Árnason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok19-244",
+      "label": "Guðrún Friðfinnsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1790
+    }
+  ],
+  "links": [
+    {
+      "source": "bok28-127",
+      "target": "bok47-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-253",
+      "target": "bok47-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-127",
+      "target": "bok64-280",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-127",
+      "target": "bok6-199",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-253",
+      "target": "bok64-280",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-253",
+      "target": "bok6-199",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-155",
+      "target": "bok28-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-128",
+      "target": "bok63-253",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-244",
+      "target": "bok63-253",
+      "type": "parent_of"
+    }
+  ]
+}

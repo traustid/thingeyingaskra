@@ -1,0 +1,74 @@
+{
+  "root_id": "bok61-74",
+  "nodes": [
+    {
+      "id": "bok61-74",
+      "label": "Sigurður Friðriksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok24-64",
+      "label": "Guðrún Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok23-70",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1885
+    },
+    {
+      "id": "bok33-135",
+      "label": "Jakobína Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1889
+    },
+    {
+      "id": "bok33-136",
+      "label": "Jakobína Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1889
+    },
+    {
+      "id": "bok41-179",
+      "label": "Jón Sigurðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1892
+    }
+  ],
+  "links": [
+    {
+      "source": "bok61-74",
+      "target": "bok24-64",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok61-74",
+      "target": "bok23-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-74",
+      "target": "bok33-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-74",
+      "target": "bok33-136",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-74",
+      "target": "bok41-179",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "root_id": "bok47-164",
+  "nodes": [
+    {
+      "id": "bok47-164",
+      "label": "Kristjana Karólína Þorláksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok70-140",
+      "label": "Þorlákur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok60-149",
+      "label": "Sigurbjörg Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok31-28",
+      "label": "Guðbjörg Indíana Þorláksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1871
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-140",
+      "target": "bok47-164",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-149",
+      "target": "bok47-164",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-140",
+      "target": "bok31-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-149",
+      "target": "bok31-28",
+      "type": "parent_of"
+    }
+  ]
+}

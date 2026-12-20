@@ -1,0 +1,38 @@
+{
+  "root_id": "bok37-23",
+  "nodes": [
+    {
+      "id": "bok37-23",
+      "label": "Jón Ágústínusson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok1-176",
+      "label": "Ágústínus Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok6-244",
+      "label": "Benjamín Ágústínusson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1799
+    }
+  ],
+  "links": [
+    {
+      "source": "bok1-176",
+      "target": "bok37-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-176",
+      "target": "bok6-244",
+      "type": "parent_of"
+    }
+  ]
+}

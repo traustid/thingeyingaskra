@@ -1,0 +1,50 @@
+{
+  "root_id": "bok54-101",
+  "nodes": [
+    {
+      "id": "bok54-101",
+      "label": "Ólöf Indriðadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok31-47",
+      "label": "Indriði Illugason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok30-70",
+      "label": "Hólmfríður Indriðadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok26-23",
+      "label": "Hallfríður Indriðadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1809
+    }
+  ],
+  "links": [
+    {
+      "source": "bok31-47",
+      "target": "bok54-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-47",
+      "target": "bok30-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-47",
+      "target": "bok26-23",
+      "type": "parent_of"
+    }
+  ]
+}

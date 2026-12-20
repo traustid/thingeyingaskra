@@ -1,0 +1,50 @@
+{
+  "root_id": "bok19-212",
+  "nodes": [
+    {
+      "id": "bok19-212",
+      "label": "Guðrún Eiríksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok65-330",
+      "label": "Steinunn Þorsteinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1738
+    },
+    {
+      "id": "bok21-86",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok65-276",
+      "label": "Steinunn Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1767
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-330",
+      "target": "bok19-212",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-330",
+      "target": "bok21-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-330",
+      "target": "bok65-276",
+      "type": "parent_of"
+    }
+  ]
+}

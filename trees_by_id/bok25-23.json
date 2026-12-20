@@ -1,0 +1,62 @@
+{
+  "root_id": "bok25-23",
+  "nodes": [
+    {
+      "id": "bok25-23",
+      "label": "Halldór Benediktsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok6-227",
+      "label": "Benedikt Þórarinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok8-20",
+      "label": "Björg Benediktsdóttir Schou",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok69-196",
+      "label": "Þórarinn Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1755
+    },
+    {
+      "id": "bok23-133",
+      "label": "Guðrún Stefánsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1751
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-227",
+      "target": "bok25-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-227",
+      "target": "bok8-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-196",
+      "target": "bok6-227",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-133",
+      "target": "bok6-227",
+      "type": "parent_of"
+    }
+  ]
+}

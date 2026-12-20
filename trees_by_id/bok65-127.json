@@ -1,0 +1,38 @@
+{
+  "root_id": "bok65-127",
+  "nodes": [
+    {
+      "id": "bok65-127",
+      "label": "Stefán Sigurðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok35-116",
+      "label": "Jóhanna Magnúsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok62-176",
+      "label": "Sigurður Stefánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1889
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-127",
+      "target": "bok35-116",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok65-127",
+      "target": "bok62-176",
+      "type": "parent_of"
+    }
+  ]
+}

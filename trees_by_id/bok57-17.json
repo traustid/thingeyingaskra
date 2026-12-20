@@ -1,0 +1,98 @@
+{
+  "root_id": "bok57-17",
+  "nodes": [
+    {
+      "id": "bok57-17",
+      "label": "Salóme Guðmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok38-168",
+      "label": "Jón Jóhannesson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok21-199",
+      "label": "Guðrún Rannveig Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok12-77",
+      "label": "Elín Sesselja Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok45-233",
+      "label": "Salóme Kristín Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok57-18",
+      "label": "Salóme Ólína Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok60-136",
+      "label": "Sigurbjörg Jóhannesdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok38-189",
+      "label": "Jón Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1873
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-17",
+      "target": "bok38-168",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok57-17",
+      "target": "bok21-199",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-17",
+      "target": "bok12-77",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-199",
+      "target": "bok45-233",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-77",
+      "target": "bok57-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-77",
+      "target": "bok60-136",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-77",
+      "target": "bok38-189",
+      "type": "parent_of"
+    }
+  ]
+}

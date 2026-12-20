@@ -1,0 +1,50 @@
+{
+  "root_id": "bok11-13",
+  "nodes": [
+    {
+      "id": "bok11-13",
+      "label": "Einar Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok43-9",
+      "label": "Jónína Árnadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok35-120",
+      "label": "Jóhanna Margrét Sigríður Einarsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1898
+    },
+    {
+      "id": "bok7-151",
+      "label": "Bjarni Marinó Einarsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1900
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-13",
+      "target": "bok43-9",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-13",
+      "target": "bok35-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-13",
+      "target": "bok7-151",
+      "type": "parent_of"
+    }
+  ]
+}

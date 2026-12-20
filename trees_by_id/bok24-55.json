@@ -1,0 +1,72 @@
+{
+  "root_id": "bok24-55",
+  "nodes": [
+    {
+      "id": "bok24-55",
+      "label": "Guðrún Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok71-67",
+      "label": "Þorsteinn Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok22-135",
+      "label": "Guðrún Oddsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok71-131",
+      "label": "Þorsteinn Þorsteinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok53-110",
+      "label": "Oddur Þorsteinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1781
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-67",
+      "target": "bok24-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-135",
+      "target": "bok24-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-67",
+      "target": "bok71-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-67",
+      "target": "bok53-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-135",
+      "target": "bok71-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-135",
+      "target": "bok53-110",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "root_id": "bok27-21",
+  "nodes": [
+    {
+      "id": "bok27-21",
+      "label": "Helga Áslaug Jósafatsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok43-150",
+      "label": "Jósafat Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok8-19",
+      "label": "Björg Ásmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok60-157",
+      "label": "Sigurbjörg Jósafatsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok65-271",
+      "label": "Ingibjörg Steinunn Jósafatsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok67-150",
+      "label": "Valdimar Jósafatsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1875
+    }
+  ],
+  "links": [
+    {
+      "source": "bok43-150",
+      "target": "bok27-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-19",
+      "target": "bok27-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok43-150",
+      "target": "bok60-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok43-150",
+      "target": "bok65-271",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok43-150",
+      "target": "bok67-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-19",
+      "target": "bok60-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-19",
+      "target": "bok65-271",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-19",
+      "target": "bok67-150",
+      "type": "parent_of"
+    }
+  ]
+}

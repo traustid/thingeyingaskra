@@ -1,0 +1,120 @@
+{
+  "root_id": "bok55-150",
+  "nodes": [
+    {
+      "id": "bok55-150",
+      "label": "Páll Þorláksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1898
+    },
+    {
+      "id": "bok70-143",
+      "label": "Þorlákur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok64-308",
+      "label": "Sólveig Pálsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok37-158",
+      "label": "Jón Einarsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok59-68",
+      "label": "Sigríður Pálsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok55-70",
+      "label": "Páll Jóakimsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok21-121",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok63-49",
+      "label": "Sigurgeir Pálsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok1-86",
+      "label": "Aðalbjörg Pálsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1832
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-143",
+      "target": "bok55-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-308",
+      "target": "bok55-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-158",
+      "target": "bok70-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-68",
+      "target": "bok70-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-70",
+      "target": "bok59-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-121",
+      "target": "bok59-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-70",
+      "target": "bok63-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-70",
+      "target": "bok1-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-121",
+      "target": "bok63-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-121",
+      "target": "bok1-86",
+      "type": "parent_of"
+    }
+  ]
+}

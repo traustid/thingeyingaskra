@@ -1,0 +1,86 @@
+{
+  "root_id": "bok54-34",
+  "nodes": [
+    {
+      "id": "bok54-34",
+      "label": "Ólína Kristbjörg Jóhannsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1887
+    },
+    {
+      "id": "bok34-160",
+      "label": "Jóhann Tryggvi Stefánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok60-166",
+      "label": "Sigurbjörg Ólafsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok52-65",
+      "label": "María Jóhannsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1880
+    },
+    {
+      "id": "bok65-11",
+      "label": "Stefán Árnason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok70-81",
+      "label": "Þorkatla Hannesdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok65-310",
+      "label": "Steinunn Pálsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1778
+    }
+  ],
+  "links": [
+    {
+      "source": "bok34-160",
+      "target": "bok54-34",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-166",
+      "target": "bok54-34",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-160",
+      "target": "bok52-65",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-11",
+      "target": "bok34-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-81",
+      "target": "bok34-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-310",
+      "target": "bok70-81",
+      "type": "parent_of"
+    }
+  ]
+}

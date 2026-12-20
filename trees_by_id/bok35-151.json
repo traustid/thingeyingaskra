@@ -1,0 +1,62 @@
+{
+  "root_id": "bok35-151",
+  "nodes": [
+    {
+      "id": "bok35-151",
+      "label": "Jóhanna Símonardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok50-55",
+      "label": "Magnús Guðmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok14-27",
+      "label": "Ágúst Geirfinnur Magnússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok17-73",
+      "label": "Guðmundur Magnússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok34-155",
+      "label": "Jóhann Símon Magnússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1859
+    }
+  ],
+  "links": [
+    {
+      "source": "bok35-151",
+      "target": "bok50-55",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok35-151",
+      "target": "bok14-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-151",
+      "target": "bok17-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-151",
+      "target": "bok34-155",
+      "type": "parent_of"
+    }
+  ]
+}

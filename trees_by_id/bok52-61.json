@@ -1,0 +1,38 @@
+{
+  "root_id": "bok52-61",
+  "nodes": [
+    {
+      "id": "bok52-61",
+      "label": "María Jóhannesdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok1-132",
+      "label": "Aðalheiður Indriðadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok5-71",
+      "label": "Áslaug Indriðadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1866
+    }
+  ],
+  "links": [
+    {
+      "source": "bok52-61",
+      "target": "bok1-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-61",
+      "target": "bok5-71",
+      "type": "parent_of"
+    }
+  ]
+}

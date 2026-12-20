@@ -1,0 +1,89 @@
+{
+  "root_id": "bok55-196",
+  "nodes": [
+    {
+      "id": "bok55-196",
+      "label": "Pétur Hinriksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok29-112",
+      "label": "Hinrik Hinriksson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok70-38",
+      "label": "Þorgerður Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok61-124",
+      "label": "Sigurður Hinriksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok38-135",
+      "label": "Jón Hinriksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok53-251",
+      "label": "Olgeir Hinriksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1838
+    }
+  ],
+  "links": [
+    {
+      "source": "bok29-112",
+      "target": "bok55-196",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-38",
+      "target": "bok55-196",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-112",
+      "target": "bok61-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-112",
+      "target": "bok38-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-112",
+      "target": "bok53-251",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-38",
+      "target": "bok61-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-38",
+      "target": "bok38-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-38",
+      "target": "bok53-251",
+      "type": "parent_of"
+    }
+  ]
+}

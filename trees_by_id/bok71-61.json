@@ -1,0 +1,98 @@
+{
+  "root_id": "bok71-61",
+  "nodes": [
+    {
+      "id": "bok71-61",
+      "label": "Þorsteinn Jóhannesson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok21-21",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok36-166",
+      "label": "Jóhannes Oddsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok3-99",
+      "label": "Arnbjörg Jóhannesdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok35-51",
+      "label": "Jóhanna Jóhannesdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok15-159",
+      "label": "Guðfinna Jóhannesdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok53-75",
+      "label": "Oddný Jóhannesdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok18-239",
+      "label": "Þóra Guðný Þorsteinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1863
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-61",
+      "target": "bok21-21",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok36-166",
+      "target": "bok71-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-166",
+      "target": "bok3-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-166",
+      "target": "bok35-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-166",
+      "target": "bok15-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-166",
+      "target": "bok53-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-61",
+      "target": "bok18-239",
+      "type": "parent_of"
+    }
+  ]
+}

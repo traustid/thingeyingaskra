@@ -1,0 +1,62 @@
+{
+  "root_id": "bok70-28",
+  "nodes": [
+    {
+      "id": "bok70-28",
+      "label": "Þorgerður Halldórsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok25-85",
+      "label": "Halldór Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1756
+    },
+    {
+      "id": "bok36-67",
+      "label": "Jóhannes Halldórsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok55-188",
+      "label": "Pétur Halldórsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok41-129",
+      "label": "Jón Pétursson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1720
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-85",
+      "target": "bok70-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-85",
+      "target": "bok36-67",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-85",
+      "target": "bok55-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-129",
+      "target": "bok25-85",
+      "type": "parent_of"
+    }
+  ]
+}

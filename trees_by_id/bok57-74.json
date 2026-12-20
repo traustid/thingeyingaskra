@@ -1,0 +1,50 @@
+{
+  "root_id": "bok57-74",
+  "nodes": [
+    {
+      "id": "bok57-74",
+      "label": "Sesselja Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok57-76",
+      "label": "Sesselja Kristjánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok48-89",
+      "label": "Kristján Jósefsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok57-33",
+      "label": "Sesselja Bergsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1765
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-76",
+      "target": "bok57-74",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-89",
+      "target": "bok57-76",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-33",
+      "target": "bok57-76",
+      "type": "parent_of"
+    }
+  ]
+}

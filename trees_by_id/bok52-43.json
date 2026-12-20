@@ -1,0 +1,38 @@
+{
+  "root_id": "bok52-43",
+  "nodes": [
+    {
+      "id": "bok52-43",
+      "label": "María G. Guðjónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok71-33",
+      "label": "Þorsteinn Gíslason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok14-22",
+      "label": "Garðar Þorsteinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1898
+    }
+  ],
+  "links": [
+    {
+      "source": "bok52-43",
+      "target": "bok71-33",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok52-43",
+      "target": "bok14-22",
+      "type": "parent_of"
+    }
+  ]
+}

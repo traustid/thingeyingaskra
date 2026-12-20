@@ -1,0 +1,38 @@
+{
+  "root_id": "bok51-119",
+  "nodes": [
+    {
+      "id": "bok51-119",
+      "label": "Margrét Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok19-92",
+      "label": "Guðrún Ásmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok13-37",
+      "label": "Finnbogi Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1767
+    }
+  ],
+  "links": [
+    {
+      "source": "bok19-92",
+      "target": "bok51-119",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-92",
+      "target": "bok13-37",
+      "type": "parent_of"
+    }
+  ]
+}

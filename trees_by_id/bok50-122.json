@@ -1,0 +1,122 @@
+{
+  "root_id": "bok50-122",
+  "nodes": [
+    {
+      "id": "bok50-122",
+      "label": "Magnús Sigfússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok57-154",
+      "label": "Sigfús Magnússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok22-91",
+      "label": "Guðrún Kristjánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok50-139",
+      "label": "Magnús Þórarinsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok59-36",
+      "label": "Sigríður Magnúsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok46-144",
+      "label": "Kristján Bárðarson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok31-150",
+      "label": "Ingibjörg Guðmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok51-63",
+      "label": "Margrét Hallgrímsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1740
+    },
+    {
+      "id": "bok26-123",
+      "label": "Hallgrímur Magnússon",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok51-156",
+      "label": "Margrét Magnúsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1772
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-154",
+      "target": "bok50-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-91",
+      "target": "bok50-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-139",
+      "target": "bok57-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-36",
+      "target": "bok57-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-144",
+      "target": "bok22-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-150",
+      "target": "bok22-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-63",
+      "target": "bok59-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-63",
+      "target": "bok26-123",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-63",
+      "target": "bok51-156",
+      "type": "parent_of"
+    }
+  ]
+}

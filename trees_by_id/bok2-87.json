@@ -1,0 +1,62 @@
+{
+  "root_id": "bok2-87",
+  "nodes": [
+    {
+      "id": "bok2-87",
+      "label": "Anna Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok57-158",
+      "label": "Sigfús Sigurðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok23-50",
+      "label": "Guðrún Sigfúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok62-146",
+      "label": "Sigurður Sigurðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok64-57",
+      "label": "Sigurveig Guðmundsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1872
+    }
+  ],
+  "links": [
+    {
+      "source": "bok2-87",
+      "target": "bok57-158",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok2-87",
+      "target": "bok23-50",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-87",
+      "target": "bok62-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-50",
+      "target": "bok64-57",
+      "type": "parent_of"
+    }
+  ]
+}

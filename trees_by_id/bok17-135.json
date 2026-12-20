@@ -1,0 +1,55 @@
+{
+  "root_id": "bok17-135",
+  "nodes": [
+    {
+      "id": "bok17-135",
+      "label": "Guðmundur Þorsteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok71-76",
+      "label": "Þorsteinn Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok19-116",
+      "label": "Guðrún Bjarnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok68-187",
+      "label": "Vilborg Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1875
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-76",
+      "target": "bok17-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-116",
+      "target": "bok17-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-76",
+      "target": "bok68-187",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-116",
+      "target": "bok68-187",
+      "type": "parent_of"
+    }
+  ]
+}

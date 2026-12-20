@@ -1,0 +1,125 @@
+{
+  "root_id": "bok67-162",
+  "nodes": [
+    {
+      "id": "bok67-162",
+      "label": "Valdimar Valvesson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1883
+    },
+    {
+      "id": "bok68-90",
+      "label": "Valves Finnbogason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok13-28",
+      "label": "Finnbogi Finnbogason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok64-276",
+      "label": "Sólveig Grímsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok13-27",
+      "label": "Finnbogi Finnbogason",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok57-246",
+      "label": "Signý Sigfúsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok69-189",
+      "label": "Þórarinn Finnbogason",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok2-31",
+      "label": "Anna Finnbogadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok58-94",
+      "label": "Sigríður Finnbogadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1827
+    }
+  ],
+  "links": [
+    {
+      "source": "bok68-90",
+      "target": "bok67-162",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-28",
+      "target": "bok68-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-276",
+      "target": "bok68-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-27",
+      "target": "bok13-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-246",
+      "target": "bok13-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-27",
+      "target": "bok69-189",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-27",
+      "target": "bok2-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-27",
+      "target": "bok58-94",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-246",
+      "target": "bok69-189",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-246",
+      "target": "bok2-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-246",
+      "target": "bok58-94",
+      "type": "parent_of"
+    }
+  ]
+}

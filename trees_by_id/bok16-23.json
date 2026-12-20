@@ -1,0 +1,62 @@
+{
+  "root_id": "bok16-23",
+  "nodes": [
+    {
+      "id": "bok16-23",
+      "label": "Guðlaug Eiríksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok14-112",
+      "label": "Gísli Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok11-145",
+      "label": "Eiríkur Gíslason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok61-63",
+      "label": "Sigurður Eiríksson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok14-73",
+      "label": "Gísli Eiríksson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1828
+    }
+  ],
+  "links": [
+    {
+      "source": "bok16-23",
+      "target": "bok14-112",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok16-23",
+      "target": "bok11-145",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-145",
+      "target": "bok61-63",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-145",
+      "target": "bok14-73",
+      "type": "parent_of"
+    }
+  ]
+}

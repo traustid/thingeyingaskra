@@ -1,0 +1,123 @@
+{
+  "root_id": "bok2-25",
+  "nodes": [
+    {
+      "id": "bok2-25",
+      "label": "Anna Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok11-33",
+      "label": "Einar Einarsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok28-30",
+      "label": "Helga Ólafsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok44-96",
+      "label": "Katrín Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": null
+    },
+    {
+      "id": "bok27-51",
+      "label": "Helga Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok19-181",
+      "label": "Guðrún Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok42-44",
+      "label": "Jónas Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok69-227",
+      "label": "Þórdís Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1807
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-33",
+      "target": "bok2-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-30",
+      "target": "bok2-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-33",
+      "target": "bok44-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-33",
+      "target": "bok27-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-33",
+      "target": "bok19-181",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-33",
+      "target": "bok42-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-33",
+      "target": "bok69-227",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-30",
+      "target": "bok44-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-30",
+      "target": "bok27-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-30",
+      "target": "bok19-181",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-30",
+      "target": "bok42-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-30",
+      "target": "bok69-227",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok9-34",
+  "nodes": [
+    {
+      "id": "bok9-34",
+      "label": "Björn Jónasson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok66-41",
+      "label": "Steinvör Þorkelsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok63-195",
+      "label": "Sigurlaug Jónasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok27-117",
+      "label": "Helga Jónasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok38-207",
+      "label": "Jón Jónasson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1809
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-41",
+      "target": "bok9-34",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-41",
+      "target": "bok63-195",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-41",
+      "target": "bok27-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-41",
+      "target": "bok38-207",
+      "type": "parent_of"
+    }
+  ]
+}

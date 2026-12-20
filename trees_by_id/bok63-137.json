@@ -1,0 +1,103 @@
+{
+  "root_id": "bok63-137",
+  "nodes": [
+    {
+      "id": "bok63-137",
+      "label": "Sigurjón Sigurbjörnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1886
+    },
+    {
+      "id": "bok60-235",
+      "label": "Sigurbjörn Jóhannsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok52-87",
+      "label": "María Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok33-133",
+      "label": "Jakobína Sigurbjörnsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1883
+    },
+    {
+      "id": "bok34-46",
+      "label": "Jóhann Ásgrímsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok56-169",
+      "label": "Rósa Halldórsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok25-56",
+      "label": "Halldór Halldórsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok46-58",
+      "label": "Kristín Sveinsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1765
+    }
+  ],
+  "links": [
+    {
+      "source": "bok60-235",
+      "target": "bok63-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-87",
+      "target": "bok63-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-235",
+      "target": "bok33-133",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-87",
+      "target": "bok33-133",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-46",
+      "target": "bok60-235",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-169",
+      "target": "bok60-235",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-56",
+      "target": "bok56-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-58",
+      "target": "bok56-169",
+      "type": "parent_of"
+    }
+  ]
+}

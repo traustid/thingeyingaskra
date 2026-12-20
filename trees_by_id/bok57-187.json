@@ -1,0 +1,110 @@
+{
+  "root_id": "bok57-187",
+  "nodes": [
+    {
+      "id": "bok57-187",
+      "label": "Sigmundur Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1743
+    },
+    {
+      "id": "bok66-20",
+      "label": "Steinvör Guðmundsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok62-117",
+      "label": "Sigurður Sigmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok28-49",
+      "label": "Helga Sigmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok65-64",
+      "label": "Stefán Helgason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok8-53",
+      "label": "Björg Helgadóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok42-77",
+      "label": "Jónas Helgason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok13-218",
+      "label": "Friðrika Helgadóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok29-122",
+      "label": "Hjálmar Helgason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1833
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-187",
+      "target": "bok66-20",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok57-187",
+      "target": "bok62-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-187",
+      "target": "bok28-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-49",
+      "target": "bok65-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-49",
+      "target": "bok8-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-49",
+      "target": "bok42-77",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-49",
+      "target": "bok13-218",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-49",
+      "target": "bok29-122",
+      "type": "parent_of"
+    }
+  ]
+}

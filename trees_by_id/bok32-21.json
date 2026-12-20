@@ -1,0 +1,72 @@
+{
+  "root_id": "bok32-21",
+  "nodes": [
+    {
+      "id": "bok32-21",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok41-111",
+      "label": "Jón Pálsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok32-114",
+      "label": "Ingibjörg Ólafsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok51-96",
+      "label": "Margrét Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok60-144",
+      "label": "Sigurbjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1802
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-111",
+      "target": "bok32-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-114",
+      "target": "bok32-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-111",
+      "target": "bok51-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-111",
+      "target": "bok60-144",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-114",
+      "target": "bok51-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-114",
+      "target": "bok60-144",
+      "type": "parent_of"
+    }
+  ]
+}

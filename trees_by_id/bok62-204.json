@@ -1,0 +1,84 @@
+{
+  "root_id": "bok62-204",
+  "nodes": [
+    {
+      "id": "bok62-204",
+      "label": "Sigurður Þorsteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok46-74",
+      "label": "Kristín Þorláksdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1743
+    },
+    {
+      "id": "bok71-52",
+      "label": "Þorsteinn Hjaltason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1739
+    },
+    {
+      "id": "bok18-205",
+      "label": "Guðný Sigurðardóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1727
+    },
+    {
+      "id": "bok17-132",
+      "label": "Guðmundur Þorsteinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok53-234",
+      "label": "Ólafur Þorsteinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1774
+    }
+  ],
+  "links": [
+    {
+      "source": "bok62-204",
+      "target": "bok46-74",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok71-52",
+      "target": "bok62-204",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-205",
+      "target": "bok62-204",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-52",
+      "target": "bok17-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-52",
+      "target": "bok53-234",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-205",
+      "target": "bok17-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-205",
+      "target": "bok53-234",
+      "type": "parent_of"
+    }
+  ]
+}

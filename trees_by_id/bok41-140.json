@@ -1,0 +1,38 @@
+{
+  "root_id": "bok41-140",
+  "nodes": [
+    {
+      "id": "bok41-140",
+      "label": "Jón Reykjalín",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok58-291",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok58-326",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1848
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-140",
+      "target": "bok58-291",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok41-140",
+      "target": "bok58-326",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "root_id": "bok59-210",
+  "nodes": [
+    {
+      "id": "bok59-210",
+      "label": "Sigríður Þorkelsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok70-112",
+      "label": "Þorkell Vigfússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok64-284",
+      "label": "Sólveig Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1747
+    },
+    {
+      "id": "bok69-81",
+      "label": "Þorbjörg Þorkelsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok24-37",
+      "label": "Guðrún Þorkelsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1793
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-112",
+      "target": "bok59-210",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-284",
+      "target": "bok59-210",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-112",
+      "target": "bok69-81",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-112",
+      "target": "bok24-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-284",
+      "target": "bok69-81",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-284",
+      "target": "bok24-37",
+      "type": "parent_of"
+    }
+  ]
+}

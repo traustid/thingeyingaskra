@@ -1,0 +1,38 @@
+{
+  "root_id": "bok23-145",
+  "nodes": [
+    {
+      "id": "bok23-145",
+      "label": "Guðrún Stefánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok64-110",
+      "label": "Sigvaldi Sigurðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok47-231",
+      "label": "Kristrún Sigvaldadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1871
+    }
+  ],
+  "links": [
+    {
+      "source": "bok23-145",
+      "target": "bok64-110",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok23-145",
+      "target": "bok47-231",
+      "type": "parent_of"
+    }
+  ]
+}

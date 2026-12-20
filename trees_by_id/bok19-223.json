@@ -1,0 +1,62 @@
+{
+  "root_id": "bok19-223",
+  "nodes": [
+    {
+      "id": "bok19-223",
+      "label": "Guðrún Eldjárnsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok25-34",
+      "label": "Halldór Einarsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok54-95",
+      "label": "Ólöf Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok11-132",
+      "label": "Einhildur Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok61-113",
+      "label": "Sigurður Jón Halldórsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1898
+    }
+  ],
+  "links": [
+    {
+      "source": "bok19-223",
+      "target": "bok25-34",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok19-223",
+      "target": "bok54-95",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-223",
+      "target": "bok11-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-223",
+      "target": "bok61-113",
+      "type": "parent_of"
+    }
+  ]
+}

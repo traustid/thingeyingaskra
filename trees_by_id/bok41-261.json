@@ -1,0 +1,62 @@
+{
+  "root_id": "bok41-261",
+  "nodes": [
+    {
+      "id": "bok41-261",
+      "label": "Jón Sveinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok19-155",
+      "label": "Guðrún Björnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok66-142",
+      "label": "Sveinn Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1727
+    },
+    {
+      "id": "bok59-170",
+      "label": "Sigríður Sveinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok69-77",
+      "label": "Þorbjörg Sveinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1770
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-261",
+      "target": "bok19-155",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok66-142",
+      "target": "bok41-261",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-142",
+      "target": "bok59-170",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-142",
+      "target": "bok69-77",
+      "type": "parent_of"
+    }
+  ]
+}

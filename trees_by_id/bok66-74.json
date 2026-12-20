@@ -1,0 +1,110 @@
+{
+  "root_id": "bok66-74",
+  "nodes": [
+    {
+      "id": "bok66-74",
+      "label": "Svanlaug Þóra Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1885
+    },
+    {
+      "id": "bok47-105",
+      "label": "Kristjana Þórunn Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok51-154",
+      "label": "Margrét Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1884
+    },
+    {
+      "id": "bok37-50",
+      "label": "Jón Árnason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok51-55",
+      "label": "Margrét Guðmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok71-171",
+      "label": "Þórunn Hallgrímsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok8-181",
+      "label": "Björn Guðmundsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok61-96",
+      "label": "Sigurður Guðmundsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok16-185",
+      "label": "Guðmundur Guðmundsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1835
+    }
+  ],
+  "links": [
+    {
+      "source": "bok47-105",
+      "target": "bok66-74",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-105",
+      "target": "bok51-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-50",
+      "target": "bok47-105",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-55",
+      "target": "bok47-105",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-171",
+      "target": "bok51-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-171",
+      "target": "bok8-181",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-171",
+      "target": "bok61-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-171",
+      "target": "bok16-185",
+      "type": "parent_of"
+    }
+  ]
+}

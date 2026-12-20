@@ -1,0 +1,72 @@
+{
+  "root_id": "bok4-80",
+  "nodes": [
+    {
+      "id": "bok4-80",
+      "label": "Árni Indriðason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok31-52",
+      "label": "Indriði Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok8-13",
+      "label": "Björg Árnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok28-159",
+      "label": "Helgi Indriðason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok51-70",
+      "label": "Margrét Indriðadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1840
+    }
+  ],
+  "links": [
+    {
+      "source": "bok31-52",
+      "target": "bok4-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-13",
+      "target": "bok4-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-52",
+      "target": "bok28-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-52",
+      "target": "bok51-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-13",
+      "target": "bok28-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-13",
+      "target": "bok51-70",
+      "type": "parent_of"
+    }
+  ]
+}

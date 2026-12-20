@@ -1,0 +1,110 @@
+{
+  "root_id": "bok22-107",
+  "nodes": [
+    {
+      "id": "bok22-107",
+      "label": "Guðrún Lilja Oddsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok53-104",
+      "label": "Oddur Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok62-101",
+      "label": "Sigurður Snorri Oddsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1877
+    },
+    {
+      "id": "bok53-99",
+      "label": "Oddur Tryggvi Oddsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok62-99",
+      "label": "Sigurður Oddsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok24-19",
+      "label": "Guðrún Vigfúsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok53-88",
+      "label": "Oddur Benediktsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok24-65",
+      "label": "Guðrún Þorvaldsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok7-186",
+      "label": "Bjartmar Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1900
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-104",
+      "target": "bok22-107",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-104",
+      "target": "bok62-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-104",
+      "target": "bok53-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-99",
+      "target": "bok53-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-19",
+      "target": "bok53-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-88",
+      "target": "bok62-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-65",
+      "target": "bok62-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-107",
+      "target": "bok7-186",
+      "type": "parent_of"
+    }
+  ]
+}

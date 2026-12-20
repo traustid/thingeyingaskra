@@ -1,0 +1,38 @@
+{
+  "root_id": "bok42-223",
+  "nodes": [
+    {
+      "id": "bok42-223",
+      "label": "Jónas Þorsteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok71-122",
+      "label": "Þorsteinn Vigfússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok69-22",
+      "label": "Þorbjörg Arngrímsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1730
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-122",
+      "target": "bok42-223",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-22",
+      "target": "bok71-122",
+      "type": "parent_of"
+    }
+  ]
+}

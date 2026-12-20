@@ -1,0 +1,62 @@
+{
+  "root_id": "bok5-153",
+  "nodes": [
+    {
+      "id": "bok5-153",
+      "label": "Ástríður Vernharðsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok68-96",
+      "label": "Vernharður Þorkelsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1784
+    },
+    {
+      "id": "bok15-122",
+      "label": "Guðbjörg Vernharðsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": null
+    },
+    {
+      "id": "bok70-111",
+      "label": "Þorkell Vernharðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok12-181",
+      "label": "Þorbjörg Elísabet Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1842
+    }
+  ],
+  "links": [
+    {
+      "source": "bok68-96",
+      "target": "bok5-153",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-96",
+      "target": "bok15-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-96",
+      "target": "bok70-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-153",
+      "target": "bok12-181",
+      "type": "parent_of"
+    }
+  ]
+}

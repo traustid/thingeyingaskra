@@ -1,0 +1,62 @@
+{
+  "root_id": "bok69-35",
+  "nodes": [
+    {
+      "id": "bok69-35",
+      "label": "Þorbjörg Guðjónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok63-76",
+      "label": "Sigurhelgi Sigurðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok61-121",
+      "label": "Sigurður Aðalsteinn Helgason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok3-96",
+      "label": "Arnbjörg Dómhildur Helgadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1898
+    },
+    {
+      "id": "bok59-259",
+      "label": "Sigrún Helgadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok69-35",
+      "target": "bok63-76",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok69-35",
+      "target": "bok61-121",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-35",
+      "target": "bok3-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-35",
+      "target": "bok59-259",
+      "type": "parent_of"
+    }
+  ]
+}

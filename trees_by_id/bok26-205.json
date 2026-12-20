@@ -1,0 +1,96 @@
+{
+  "root_id": "bok26-205",
+  "nodes": [
+    {
+      "id": "bok26-205",
+      "label": "Hans Hermann Magnússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok68-207",
+      "label": "Vilhelmína Jóhanna Hansd. Bjering",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok32-169",
+      "label": "Ingibjörg Vigfúsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok68-139",
+      "label": "Vigfús Guðmundsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok45-12",
+      "label": "Kristín Andrésdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok28-107",
+      "label": "Helga Vigfúsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok48-210",
+      "label": "Kristján Vigfússon",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1826
+    }
+  ],
+  "links": [
+    {
+      "source": "bok68-207",
+      "target": "bok26-205",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-169",
+      "target": "bok68-207",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-139",
+      "target": "bok32-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-12",
+      "target": "bok32-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-139",
+      "target": "bok28-107",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-139",
+      "target": "bok48-210",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-12",
+      "target": "bok28-107",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-12",
+      "target": "bok48-210",
+      "type": "parent_of"
+    }
+  ]
+}

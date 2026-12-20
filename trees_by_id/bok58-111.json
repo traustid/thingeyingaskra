@@ -1,0 +1,101 @@
+{
+  "root_id": "bok58-111",
+  "nodes": [
+    {
+      "id": "bok58-111",
+      "label": "Sigríður Gísladóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok14-66",
+      "label": "Gísli Arngrímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok69-119",
+      "label": "Þóra Indriðadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok32-193",
+      "label": "Ingiríður Gísladóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok58-110",
+      "label": "Sigríður Gísladóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok4-51",
+      "label": "Árni Gíslason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok14-85",
+      "label": "Gísli Gíslason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1797
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-66",
+      "target": "bok58-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-119",
+      "target": "bok58-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-66",
+      "target": "bok32-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-66",
+      "target": "bok58-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-66",
+      "target": "bok4-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-66",
+      "target": "bok14-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-119",
+      "target": "bok58-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-119",
+      "target": "bok4-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-119",
+      "target": "bok14-85",
+      "type": "parent_of"
+    }
+  ]
+}

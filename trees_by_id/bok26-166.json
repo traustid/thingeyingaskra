@@ -1,0 +1,38 @@
+{
+  "root_id": "bok26-166",
+  "nodes": [
+    {
+      "id": "bok26-166",
+      "label": "Hallur Tómasson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok59-86",
+      "label": "Sigríður Rafnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok18-96",
+      "label": "Guðný Hallsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1745
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-166",
+      "target": "bok59-86",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok18-96",
+      "target": "bok26-166",
+      "type": "parent_of"
+    }
+  ]
+}

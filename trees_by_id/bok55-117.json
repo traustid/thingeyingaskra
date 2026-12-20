@@ -1,0 +1,62 @@
+{
+  "root_id": "bok55-117",
+  "nodes": [
+    {
+      "id": "bok55-117",
+      "label": "Páll Pálsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok55-60",
+      "label": "Páll Guðmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok26-127",
+      "label": "Hallgrímur Pálsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok23-29",
+      "label": "Guðrún Pálsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok57-10",
+      "label": "Salbjörg Pálsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1803
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-60",
+      "target": "bok55-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-60",
+      "target": "bok26-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-60",
+      "target": "bok23-29",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-60",
+      "target": "bok57-10",
+      "type": "parent_of"
+    }
+  ]
+}

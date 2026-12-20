@@ -1,0 +1,84 @@
+{
+  "root_id": "bok5-51",
+  "nodes": [
+    {
+      "id": "bok5-51",
+      "label": "Ásgrímur Guttormsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok24-190",
+      "label": "Guttormur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok2-11",
+      "label": "Anna Ásmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok5-97",
+      "label": "Ásmundur Guttormsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok38-79",
+      "label": "Jón Guttormsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok27-66",
+      "label": "Helga Grímsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1748
+    }
+  ],
+  "links": [
+    {
+      "source": "bok24-190",
+      "target": "bok5-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-11",
+      "target": "bok5-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-190",
+      "target": "bok5-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-190",
+      "target": "bok38-79",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-11",
+      "target": "bok5-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-11",
+      "target": "bok38-79",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-66",
+      "target": "bok24-190",
+      "type": "parent_of"
+    }
+  ]
+}

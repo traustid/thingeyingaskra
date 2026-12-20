@@ -1,0 +1,86 @@
+{
+  "root_id": "bok54-117",
+  "nodes": [
+    {
+      "id": "bok54-117",
+      "label": "Ólöf Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok71-7",
+      "label": "Þorsteinn Andrésson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1756
+    },
+    {
+      "id": "bok1-255",
+      "label": "Andrés Þorsteinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok69-249",
+      "label": "Þórdís Þorsteinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok12-228",
+      "label": "Erlendur Þorsteinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok46-79",
+      "label": "Kristín Þorsteinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok57-30",
+      "label": "Sesselja Andrésdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1828
+    }
+  ],
+  "links": [
+    {
+      "source": "bok54-117",
+      "target": "bok71-7",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok54-117",
+      "target": "bok1-255",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-117",
+      "target": "bok69-249",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-117",
+      "target": "bok12-228",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-117",
+      "target": "bok46-79",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-255",
+      "target": "bok57-30",
+      "type": "parent_of"
+    }
+  ]
+}

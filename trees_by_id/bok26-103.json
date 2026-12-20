@@ -1,0 +1,38 @@
+{
+  "root_id": "bok26-103",
+  "nodes": [
+    {
+      "id": "bok26-103",
+      "label": "Hallgrímur Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1887
+    },
+    {
+      "id": "bok40-85",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok30-134",
+      "label": "Hólmfríður Kristjana Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1889
+    }
+  ],
+  "links": [
+    {
+      "source": "bok40-85",
+      "target": "bok26-103",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok40-85",
+      "target": "bok30-134",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "root_id": "bok1-240",
+  "nodes": [
+    {
+      "id": "bok1-240",
+      "label": "Andrés Helgason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok28-123",
+      "label": "Helgi Ásmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok56-22",
+      "label": "Ragnhildur Andrésdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok45-135",
+      "label": "Kristín Helgadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok18-102",
+      "label": "Guðný Helgadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok1-239",
+      "label": "Andrés Helgason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok30-152",
+      "label": "Hólmfríður Pálsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok28-139",
+      "label": "Helgi Grímsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok56-21",
+      "label": "Ragnhildur Andrésdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok55-49",
+      "label": "Páll Björnsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok56-130",
+      "label": "Rebekka Pálsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok58-176",
+      "label": "Sigríður Helgadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok69-230",
+      "label": "Þórdís Helgadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok9-84",
+      "label": "Björn Pálsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1804
+    }
+  ],
+  "links": [
+    {
+      "source": "bok28-123",
+      "target": "bok1-240",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-22",
+      "target": "bok1-240",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-123",
+      "target": "bok45-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-123",
+      "target": "bok18-102",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-22",
+      "target": "bok45-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-22",
+      "target": "bok18-102",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-239",
+      "target": "bok56-22",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-152",
+      "target": "bok56-22",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-139",
+      "target": "bok1-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-21",
+      "target": "bok1-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-49",
+      "target": "bok30-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-130",
+      "target": "bok30-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-139",
+      "target": "bok58-176",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-139",
+      "target": "bok69-230",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-21",
+      "target": "bok58-176",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-21",
+      "target": "bok69-230",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-49",
+      "target": "bok9-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-130",
+      "target": "bok9-84",
+      "type": "parent_of"
+    }
+  ]
+}

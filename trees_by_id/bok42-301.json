@@ -1,0 +1,50 @@
+{
+  "root_id": "bok42-301",
+  "nodes": [
+    {
+      "id": "bok42-301",
+      "label": "Jónatan Pétursson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok55-251",
+      "label": "Pétur Þorvaldsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1739
+    },
+    {
+      "id": "bok48-145",
+      "label": "Kristján Pétursson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok42-189",
+      "label": "Jónas Pétursson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1796
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-251",
+      "target": "bok42-301",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-251",
+      "target": "bok48-145",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-251",
+      "target": "bok42-189",
+      "type": "parent_of"
+    }
+  ]
+}

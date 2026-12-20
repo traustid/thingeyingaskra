@@ -1,0 +1,89 @@
+{
+  "root_id": "bok17-122",
+  "nodes": [
+    {
+      "id": "bok17-122",
+      "label": "Guðmundur Stefánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok65-66",
+      "label": "Stefán Illugason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok60-266",
+      "label": "Sigurborg Halldórsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok65-144",
+      "label": "Stefán Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok64-90",
+      "label": "Sigurveig Stefánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok8-112",
+      "label": "Björg Stefánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1858
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-66",
+      "target": "bok17-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-266",
+      "target": "bok17-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-66",
+      "target": "bok65-144",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-66",
+      "target": "bok64-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-66",
+      "target": "bok8-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-266",
+      "target": "bok65-144",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-266",
+      "target": "bok64-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-266",
+      "target": "bok8-112",
+      "type": "parent_of"
+    }
+  ]
+}

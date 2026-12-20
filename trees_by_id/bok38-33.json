@@ -1,0 +1,38 @@
+{
+  "root_id": "bok38-33",
+  "nodes": [
+    {
+      "id": "bok38-33",
+      "label": "Jón Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok15-165",
+      "label": "Guðfinna Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok15-227",
+      "label": "Guðjón Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1884
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-33",
+      "target": "bok15-165",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok38-33",
+      "target": "bok15-227",
+      "type": "parent_of"
+    }
+  ]
+}

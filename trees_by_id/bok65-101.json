@@ -1,0 +1,221 @@
+{
+  "root_id": "bok65-101",
+  "nodes": [
+    {
+      "id": "bok65-101",
+      "label": "Stefán Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok22-73",
+      "label": "Guðrún Jónatansdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok48-190",
+      "label": "Kristján Stefánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok20-87",
+      "label": "Guðrún Halldórsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok44-280",
+      "label": "Kristbjörg Kristjánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok4-137",
+      "label": "Árni Kristjánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok47-217",
+      "label": "Kristrún Kristjánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok65-81",
+      "label": "Stefán Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok25-248",
+      "label": "Halldóra Pétursdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok25-35",
+      "label": "Halldór Eiríksson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok69-54",
+      "label": "Þorbjörg Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok18-88",
+      "label": "Guðný Halldórsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1737
+    },
+    {
+      "id": "bok45-129",
+      "label": "Kristín Halldórsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1742
+    },
+    {
+      "id": "bok32-41",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok25-87",
+      "label": "Halldór Jónsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok16-121",
+      "label": "Guðleif Stefánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok30-179",
+      "label": "Hólmfríður Stefánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1871
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-101",
+      "target": "bok22-73",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok48-190",
+      "target": "bok65-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-87",
+      "target": "bok65-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-190",
+      "target": "bok44-280",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-190",
+      "target": "bok4-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-190",
+      "target": "bok47-217",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-87",
+      "target": "bok44-280",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-87",
+      "target": "bok4-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-87",
+      "target": "bok47-217",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-81",
+      "target": "bok48-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-248",
+      "target": "bok48-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-35",
+      "target": "bok20-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-54",
+      "target": "bok20-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-88",
+      "target": "bok25-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-129",
+      "target": "bok69-54",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-129",
+      "target": "bok32-41",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-129",
+      "target": "bok25-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-101",
+      "target": "bok16-121",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-101",
+      "target": "bok30-179",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok4-27",
+  "nodes": [
+    {
+      "id": "bok4-27",
+      "label": "Árni Bjarnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok45-127",
+      "label": "Kristín Halldórsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok25-227",
+      "label": "Halldóra Kristín Árnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok7-79",
+      "label": "Bjarni Árnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok2-133",
+      "label": "Anna Kristjana Árnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1847
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-27",
+      "target": "bok45-127",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok4-27",
+      "target": "bok25-227",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-27",
+      "target": "bok7-79",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-27",
+      "target": "bok2-133",
+      "type": "parent_of"
+    }
+  ]
+}

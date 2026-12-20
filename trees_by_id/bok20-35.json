@@ -1,0 +1,72 @@
+{
+  "root_id": "bok20-35",
+  "nodes": [
+    {
+      "id": "bok20-35",
+      "label": "Guðrún Grímsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok14-164",
+      "label": "Grímur Grímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok65-306",
+      "label": "Steinunn Ólafsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok65-40",
+      "label": "Stefán Grímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok14-166",
+      "label": "Grímur Grímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1804
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-164",
+      "target": "bok20-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-306",
+      "target": "bok20-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-164",
+      "target": "bok65-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-164",
+      "target": "bok14-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-306",
+      "target": "bok65-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-306",
+      "target": "bok14-166",
+      "type": "parent_of"
+    }
+  ]
+}

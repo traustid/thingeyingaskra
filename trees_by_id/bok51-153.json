@@ -1,0 +1,50 @@
+{
+  "root_id": "bok51-153",
+  "nodes": [
+    {
+      "id": "bok51-153",
+      "label": "Margrét Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok3-160",
+      "label": "Arngrímur Gíslason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok53-20",
+      "label": "Nanna Saffía Arngrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok43-198",
+      "label": "Júlía Guðrún Arngrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1856
+    }
+  ],
+  "links": [
+    {
+      "source": "bok51-153",
+      "target": "bok3-160",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok51-153",
+      "target": "bok53-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-153",
+      "target": "bok43-198",
+      "type": "parent_of"
+    }
+  ]
+}

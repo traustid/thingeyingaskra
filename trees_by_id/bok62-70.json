@@ -1,0 +1,62 @@
+{
+  "root_id": "bok62-70",
+  "nodes": [
+    {
+      "id": "bok62-70",
+      "label": "Sigurður Kristinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok46-113",
+      "label": "Kristinn Tómasson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok31-28",
+      "label": "Guðbjörg Indíana Þorláksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok70-140",
+      "label": "Þorlákur Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok60-149",
+      "label": "Sigurbjörg Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1834
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-113",
+      "target": "bok62-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-28",
+      "target": "bok62-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-140",
+      "target": "bok31-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-149",
+      "target": "bok31-28",
+      "type": "parent_of"
+    }
+  ]
+}

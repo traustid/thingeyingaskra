@@ -1,0 +1,38 @@
+{
+  "root_id": "bok33-126",
+  "nodes": [
+    {
+      "id": "bok33-126",
+      "label": "Björg Jakobína Pétursdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok55-175",
+      "label": "Pétur Brynjólfsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok47-33",
+      "label": "Kristjana Friðfinnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1837
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-175",
+      "target": "bok33-126",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-33",
+      "target": "bok33-126",
+      "type": "parent_of"
+    }
+  ]
+}

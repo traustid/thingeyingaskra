@@ -1,0 +1,62 @@
+{
+  "root_id": "bok1-231",
+  "nodes": [
+    {
+      "id": "bok1-231",
+      "label": "Andrés Arngrímsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok3-154",
+      "label": "Arngrímur Andrésson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok51-14",
+      "label": "Margrét Arngrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok44-196",
+      "label": "Kristbjörg Arngrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok8-59",
+      "label": "Björg Ingjaldsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1730
+    }
+  ],
+  "links": [
+    {
+      "source": "bok3-154",
+      "target": "bok1-231",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-154",
+      "target": "bok51-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-154",
+      "target": "bok44-196",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-59",
+      "target": "bok3-154",
+      "type": "parent_of"
+    }
+  ]
+}

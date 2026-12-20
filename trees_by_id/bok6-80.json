@@ -1,0 +1,62 @@
+{
+  "root_id": "bok6-80",
+  "nodes": [
+    {
+      "id": "bok6-80",
+      "label": "Baldvin Þorkelsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok27-110",
+      "label": "Helga Jóhannesdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok34-47",
+      "label": "Jóhann Balduinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok60-214",
+      "label": "Sigurbjörn Baldvinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok64-99",
+      "label": "Sigvaldi Baldvinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1863
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-80",
+      "target": "bok27-110",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok6-80",
+      "target": "bok34-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-80",
+      "target": "bok60-214",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-80",
+      "target": "bok64-99",
+      "type": "parent_of"
+    }
+  ]
+}

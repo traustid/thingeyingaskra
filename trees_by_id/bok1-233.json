@@ -1,0 +1,137 @@
+{
+  "root_id": "bok1-233",
+  "nodes": [
+    {
+      "id": "bok1-233",
+      "label": "Andrés Eiríksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok13-89",
+      "label": "Friðbjörg Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok11-133",
+      "label": "Eiríkur Andrésson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1752
+    },
+    {
+      "id": "bok25-174",
+      "label": "Halldóra Halldórsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok9-145",
+      "label": "Brandur Eiríksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok11-143",
+      "label": "Eiríkur Eiríksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok37-168",
+      "label": "Jón Eiríksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok6-94",
+      "label": "Benedikt Andrésson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok37-77",
+      "label": "Jón Benediktsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok60-12",
+      "label": "Sigtryggur Benediktsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1854
+    }
+  ],
+  "links": [
+    {
+      "source": "bok1-233",
+      "target": "bok13-89",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-133",
+      "target": "bok1-233",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-174",
+      "target": "bok1-233",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-133",
+      "target": "bok9-145",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-133",
+      "target": "bok11-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-133",
+      "target": "bok37-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-174",
+      "target": "bok9-145",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-174",
+      "target": "bok11-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-174",
+      "target": "bok37-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-233",
+      "target": "bok6-94",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-94",
+      "target": "bok37-77",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-94",
+      "target": "bok60-12",
+      "type": "parent_of"
+    }
+  ]
+}

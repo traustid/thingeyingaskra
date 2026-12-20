@@ -1,0 +1,98 @@
+{
+  "root_id": "bok28-19",
+  "nodes": [
+    {
+      "id": "bok28-19",
+      "label": "Helga Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok11-148",
+      "label": "Eiríkur Halldórsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok15-43",
+      "label": "Guðbjörg Eiríksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok25-36",
+      "label": "Halldór Eiríksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok43-128",
+      "label": "Jórunn Eiríksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok52-55",
+      "label": "María Halldórsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok60-112",
+      "label": "Sigurbjörg Halldórsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok1-78",
+      "label": "Aðalbjörg Jósefsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1825
+    }
+  ],
+  "links": [
+    {
+      "source": "bok28-19",
+      "target": "bok11-148",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok28-19",
+      "target": "bok15-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-19",
+      "target": "bok25-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-19",
+      "target": "bok43-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-36",
+      "target": "bok52-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-36",
+      "target": "bok60-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok43-128",
+      "target": "bok1-78",
+      "type": "parent_of"
+    }
+  ]
+}

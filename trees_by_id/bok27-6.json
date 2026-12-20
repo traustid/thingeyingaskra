@@ -1,0 +1,118 @@
+{
+  "root_id": "bok27-6",
+  "nodes": [
+    {
+      "id": "bok27-6",
+      "label": "Helga Andrésdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok52-153",
+      "label": "Markús Sigmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok1-238",
+      "label": "Andrés Guðmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok32-44",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok63-162",
+      "label": "Sigurlaug Andrésdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok47-181",
+      "label": "Kristófer Andrésson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok54-47",
+      "label": "Ólöf Andrésdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok37-18",
+      "label": "Jón Andrésson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1817
+    }
+  ],
+  "links": [
+    {
+      "source": "bok27-6",
+      "target": "bok52-153",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok1-238",
+      "target": "bok27-6",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-44",
+      "target": "bok27-6",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-238",
+      "target": "bok63-162",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-238",
+      "target": "bok47-181",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-238",
+      "target": "bok54-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-238",
+      "target": "bok37-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-44",
+      "target": "bok63-162",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-44",
+      "target": "bok47-181",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-44",
+      "target": "bok54-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-44",
+      "target": "bok37-18",
+      "type": "parent_of"
+    }
+  ]
+}

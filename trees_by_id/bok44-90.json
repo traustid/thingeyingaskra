@@ -1,0 +1,55 @@
+{
+  "root_id": "bok44-90",
+  "nodes": [
+    {
+      "id": "bok44-90",
+      "label": "Katrín Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok4-158",
+      "label": "Árni Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1756
+    },
+    {
+      "id": "bok59-224",
+      "label": "Sigríður Þorsteinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok13-179",
+      "label": "Friðrik Árnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-158",
+      "target": "bok44-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-224",
+      "target": "bok44-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-158",
+      "target": "bok13-179",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-224",
+      "target": "bok13-179",
+      "type": "parent_of"
+    }
+  ]
+}

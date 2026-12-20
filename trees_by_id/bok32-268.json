@@ -1,0 +1,86 @@
+{
+  "root_id": "bok32-268",
+  "nodes": [
+    {
+      "id": "bok32-268",
+      "label": "Ingveldur Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1738
+    },
+    {
+      "id": "bok7-155",
+      "label": "Bjarni Ólafsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok28-132",
+      "label": "Helgi Bjarnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok37-97",
+      "label": "Jón Bjarnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok53-121",
+      "label": "Ólafur Bjarnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok31-113",
+      "label": "Ingibjörg Bjarnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok45-164",
+      "label": "Kristín Ingveldur Jóhannesdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1822
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-268",
+      "target": "bok7-155",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok32-268",
+      "target": "bok28-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-268",
+      "target": "bok37-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-268",
+      "target": "bok53-121",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-268",
+      "target": "bok31-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-113",
+      "target": "bok45-164",
+      "type": "parent_of"
+    }
+  ]
+}

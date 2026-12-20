@@ -1,0 +1,79 @@
+{
+  "root_id": "bok46-177",
+  "nodes": [
+    {
+      "id": "bok46-177",
+      "label": "Kristján Eiríksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok11-160",
+      "label": "Eiríkur Oddsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1783
+    },
+    {
+      "id": "bok59-106",
+      "label": "Sigríður Sigurðardóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok27-55",
+      "label": "Helga Eiríksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok17-148",
+      "label": "Guðni Eiríksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok47-239",
+      "label": "Kristveig Eiríksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1819
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-160",
+      "target": "bok46-177",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-106",
+      "target": "bok46-177",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-160",
+      "target": "bok27-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-160",
+      "target": "bok17-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-160",
+      "target": "bok47-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-106",
+      "target": "bok27-55",
+      "type": "parent_of"
+    }
+  ]
+}

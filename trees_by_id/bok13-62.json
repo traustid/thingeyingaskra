@@ -1,0 +1,74 @@
+{
+  "root_id": "bok13-62",
+  "nodes": [
+    {
+      "id": "bok13-62",
+      "label": "Freygerður Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok15-137",
+      "label": "Guðfinna Daníelsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok37-130",
+      "label": "Jón Daníelsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok21-7",
+      "label": "Guðrún Freygærður Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok45-198",
+      "label": "Kristín Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok45-192",
+      "label": "Kristín Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1843
+    }
+  ],
+  "links": [
+    {
+      "source": "bok13-62",
+      "target": "bok15-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-62",
+      "target": "bok37-130",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-137",
+      "target": "bok21-7",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-137",
+      "target": "bok45-198",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-130",
+      "target": "bok45-192",
+      "type": "parent_of"
+    }
+  ]
+}

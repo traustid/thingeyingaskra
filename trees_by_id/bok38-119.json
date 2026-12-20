@@ -1,0 +1,86 @@
+{
+  "root_id": "bok38-119",
+  "nodes": [
+    {
+      "id": "bok38-119",
+      "label": "Jón Hálfdanarson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok25-284",
+      "label": "Hálfdán Hallgrímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok26-73",
+      "label": "Hallgrímur Hálfdanarson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok26-60",
+      "label": "Hallgrímur Björnsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok32-278",
+      "label": "Ingveldur Þórarinsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok21-60",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1732
+    },
+    {
+      "id": "bok16-64",
+      "label": "Guðlaug Þórarinsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1773
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-284",
+      "target": "bok38-119",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-284",
+      "target": "bok26-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-60",
+      "target": "bok25-284",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-278",
+      "target": "bok25-284",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-60",
+      "target": "bok32-278",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-60",
+      "target": "bok16-64",
+      "type": "parent_of"
+    }
+  ]
+}

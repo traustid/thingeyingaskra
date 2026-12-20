@@ -1,0 +1,74 @@
+{
+  "root_id": "bok64-53",
+  "nodes": [
+    {
+      "id": "bok64-53",
+      "label": "Sigurveig Eyjólfsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok12-240",
+      "label": "Eyjólfur Sæmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok58-91",
+      "label": "Sigríður Eyjólfsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok12-211",
+      "label": "Erlendur Eyjólfsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok35-25",
+      "label": "Jóhanna Eyjólfsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok52-31",
+      "label": "María Eyjólfsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1799
+    }
+  ],
+  "links": [
+    {
+      "source": "bok12-240",
+      "target": "bok64-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-240",
+      "target": "bok58-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-240",
+      "target": "bok12-211",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-240",
+      "target": "bok35-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-240",
+      "target": "bok52-31",
+      "type": "parent_of"
+    }
+  ]
+}

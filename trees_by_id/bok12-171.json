@@ -1,0 +1,50 @@
+{
+  "root_id": "bok12-171",
+  "nodes": [
+    {
+      "id": "bok12-171",
+      "label": "Elísabet Ólafsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok62-25",
+      "label": "Sigurður Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok63-288",
+      "label": "Sigurlína Jórunn Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok53-223",
+      "label": "Ólafur Sigurðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1856
+    }
+  ],
+  "links": [
+    {
+      "source": "bok12-171",
+      "target": "bok62-25",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok12-171",
+      "target": "bok63-288",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-171",
+      "target": "bok53-223",
+      "type": "parent_of"
+    }
+  ]
+}

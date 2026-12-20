@@ -1,0 +1,38 @@
+{
+  "root_id": "bok65-320",
+  "nodes": [
+    {
+      "id": "bok65-320",
+      "label": "Steinunn Stefánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok65-56",
+      "label": "Stefán Halldórsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1722
+    },
+    {
+      "id": "bok41-236",
+      "label": "Jón Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1754
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-56",
+      "target": "bok65-320",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-56",
+      "target": "bok41-236",
+      "type": "parent_of"
+    }
+  ]
+}

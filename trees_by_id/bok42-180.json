@@ -1,0 +1,79 @@
+{
+  "root_id": "bok42-180",
+  "nodes": [
+    {
+      "id": "bok42-180",
+      "label": "Jónas Oddsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok53-110",
+      "label": "Oddur Þorsteinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok15-133",
+      "label": "Guðfinna Árnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1779
+    },
+    {
+      "id": "bok48-137",
+      "label": "Kristján Oddsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok71-67",
+      "label": "Þorsteinn Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok22-135",
+      "label": "Guðrún Oddsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1753
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-110",
+      "target": "bok42-180",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-133",
+      "target": "bok42-180",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-110",
+      "target": "bok48-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-133",
+      "target": "bok48-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-67",
+      "target": "bok53-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-135",
+      "target": "bok53-110",
+      "type": "parent_of"
+    }
+  ]
+}

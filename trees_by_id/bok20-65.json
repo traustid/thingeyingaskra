@@ -1,0 +1,110 @@
+{
+  "root_id": "bok20-65",
+  "nodes": [
+    {
+      "id": "bok20-65",
+      "label": "Guðrún Guðmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok36-43",
+      "label": "Jóhannes Gíslason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok64-203",
+      "label": "Soffía Jóhannesdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok36-98",
+      "label": "Jóhannes Jóhannesson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok26-193",
+      "label": "Hans Árni Jóhannesson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok59-76",
+      "label": "Sigríður Pálsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok59-70",
+      "label": "Sigríður Pálsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok36-174",
+      "label": "Jóhannes Pálsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok67-156",
+      "label": "Valdimar Pálsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1877
+    }
+  ],
+  "links": [
+    {
+      "source": "bok20-65",
+      "target": "bok36-43",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok20-65",
+      "target": "bok64-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-65",
+      "target": "bok36-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-65",
+      "target": "bok26-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-203",
+      "target": "bok59-76",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-203",
+      "target": "bok59-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-203",
+      "target": "bok36-174",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-203",
+      "target": "bok67-156",
+      "type": "parent_of"
+    }
+  ]
+}

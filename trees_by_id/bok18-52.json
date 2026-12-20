@@ -1,0 +1,62 @@
+{
+  "root_id": "bok18-52",
+  "nodes": [
+    {
+      "id": "bok18-52",
+      "label": "Guðný Eiríksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok51-142",
+      "label": "Margrét Guðný Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok41-214",
+      "label": "Þorgrímur Jón Sigurgeirsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok68-184",
+      "label": "Vilborg Sigurgeirsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok8-107",
+      "label": "Björg Sigurgeirsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1870
+    }
+  ],
+  "links": [
+    {
+      "source": "bok18-52",
+      "target": "bok51-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-142",
+      "target": "bok41-214",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-142",
+      "target": "bok68-184",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-142",
+      "target": "bok8-107",
+      "type": "parent_of"
+    }
+  ]
+}

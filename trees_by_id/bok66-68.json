@@ -1,0 +1,38 @@
+{
+  "root_id": "bok66-68",
+  "nodes": [
+    {
+      "id": "bok66-68",
+      "label": "Svanhildur Þorvaldsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok62-23",
+      "label": "Sigurður Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok56-200",
+      "label": "Rósa Guðrún Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1857
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-68",
+      "target": "bok62-23",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok66-68",
+      "target": "bok56-200",
+      "type": "parent_of"
+    }
+  ]
+}

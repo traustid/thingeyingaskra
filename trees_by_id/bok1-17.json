@@ -1,0 +1,185 @@
+{
+  "root_id": "bok1-17",
+  "nodes": [
+    {
+      "id": "bok1-17",
+      "label": "Aðalbjörg Benediktsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok6-175",
+      "label": "Benedikt Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok37-73",
+      "label": "Jón Benediktsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok1-86",
+      "label": "Aðalbjörg Pálsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok6-158",
+      "label": "Benedikt Indriðason",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok18-134",
+      "label": "Guðný Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok55-70",
+      "label": "Páll Jóakimsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok21-121",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok5-81",
+      "label": "Ásmundur Benediktsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok19-90",
+      "label": "Guðrún Ásmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok29-6",
+      "label": "Herborg Ásmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok29-22",
+      "label": "Herdís Ásmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok63-49",
+      "label": "Sigurgeir Pálsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok59-68",
+      "label": "Sigríður Pálsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1835
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-175",
+      "target": "bok1-17",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-73",
+      "target": "bok6-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-86",
+      "target": "bok6-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-158",
+      "target": "bok37-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-134",
+      "target": "bok37-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-70",
+      "target": "bok1-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-121",
+      "target": "bok1-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-158",
+      "target": "bok5-81",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-134",
+      "target": "bok19-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-134",
+      "target": "bok29-6",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-134",
+      "target": "bok29-22",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-134",
+      "target": "bok5-81",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-70",
+      "target": "bok63-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-70",
+      "target": "bok59-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-121",
+      "target": "bok63-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-121",
+      "target": "bok59-68",
+      "type": "parent_of"
+    }
+  ]
+}

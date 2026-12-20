@@ -1,0 +1,74 @@
+{
+  "root_id": "bok10-116",
+  "nodes": [
+    {
+      "id": "bok10-116",
+      "label": "Edvald Jakob Johnsen",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok29-106",
+      "label": "Hildur Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok43-106",
+      "label": "Jónína Valgerður Johnsen",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok33-166",
+      "label": "Jenny Albertine Johnsen",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok39-43",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok70-50",
+      "label": "Þorgerður Runólfsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1776
+    }
+  ],
+  "links": [
+    {
+      "source": "bok29-106",
+      "target": "bok10-116",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-106",
+      "target": "bok43-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-106",
+      "target": "bok33-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-43",
+      "target": "bok29-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-50",
+      "target": "bok29-106",
+      "type": "parent_of"
+    }
+  ]
+}

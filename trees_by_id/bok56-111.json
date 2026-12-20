@@ -1,0 +1,62 @@
+{
+  "root_id": "bok56-111",
+  "nodes": [
+    {
+      "id": "bok56-111",
+      "label": "Rannveig Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1728
+    },
+    {
+      "id": "bok11-168",
+      "label": "Eiríkur Þorláksson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1731
+    },
+    {
+      "id": "bok19-209",
+      "label": "Guðrún Eiríksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok45-73",
+      "label": "Kristín Eiríksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok66-18",
+      "label": "Steinvör Eiriksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1772
+    }
+  ],
+  "links": [
+    {
+      "source": "bok56-111",
+      "target": "bok11-168",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok56-111",
+      "target": "bok19-209",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-111",
+      "target": "bok45-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-111",
+      "target": "bok66-18",
+      "type": "parent_of"
+    }
+  ]
+}

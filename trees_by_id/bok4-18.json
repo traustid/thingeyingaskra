@@ -1,0 +1,98 @@
+{
+  "root_id": "bok4-18",
+  "nodes": [
+    {
+      "id": "bok4-18",
+      "label": "Árni Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok26-90",
+      "label": "Hallgrímur Hannes Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok23-103",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok16-129",
+      "label": "Guðmundur Árnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok63-190",
+      "label": "Sigurlaug Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok7-43",
+      "label": "Bergþóra Stefanía Stefánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok57-165",
+      "label": "Sigfús Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok24-173",
+      "label": "Gunnlaugur Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1868
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-90",
+      "target": "bok4-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-103",
+      "target": "bok4-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-90",
+      "target": "bok16-129",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-90",
+      "target": "bok63-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-103",
+      "target": "bok7-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-103",
+      "target": "bok57-165",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-103",
+      "target": "bok24-173",
+      "type": "parent_of"
+    }
+  ]
+}

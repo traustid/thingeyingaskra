@@ -1,0 +1,50 @@
+{
+  "root_id": "bok19-187",
+  "nodes": [
+    {
+      "id": "bok19-187",
+      "label": "Guðrún Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok56-73",
+      "label": "Rannveig Bjarnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok6-130",
+      "label": "Benedikt Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok6-35",
+      "label": "Baldvin Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1869
+    }
+  ],
+  "links": [
+    {
+      "source": "bok56-73",
+      "target": "bok19-187",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-73",
+      "target": "bok6-130",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-73",
+      "target": "bok6-35",
+      "type": "parent_of"
+    }
+  ]
+}

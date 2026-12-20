@@ -1,0 +1,50 @@
+{
+  "root_id": "bok7-48",
+  "nodes": [
+    {
+      "id": "bok7-48",
+      "label": "Bergur Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok37-89",
+      "label": "Jón Bergsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1746
+    },
+    {
+      "id": "bok45-137",
+      "label": "Kristín Hinriksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok64-249",
+      "label": "Sólborg Tómasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1809
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-89",
+      "target": "bok7-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-137",
+      "target": "bok7-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-137",
+      "target": "bok64-249",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok12-179",
+  "nodes": [
+    {
+      "id": "bok12-179",
+      "label": "Elízabet Þórarinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok55-151",
+      "label": "Páll Þórarinsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok68-253",
+      "label": "William Francis Pálsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1896
+    }
+  ],
+  "links": [
+    {
+      "source": "bok12-179",
+      "target": "bok55-151",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok12-179",
+      "target": "bok68-253",
+      "type": "parent_of"
+    }
+  ]
+}

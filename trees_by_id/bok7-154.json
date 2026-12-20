@@ -1,0 +1,72 @@
+{
+  "root_id": "bok7-154",
+  "nodes": [
+    {
+      "id": "bok7-154",
+      "label": "Bjarni Oddsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok53-91",
+      "label": "Oddur Bjarnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1737
+    },
+    {
+      "id": "bok21-82",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok57-92",
+      "label": "Sesselja Oddsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok11-104",
+      "label": "Einar Oddsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1797
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-91",
+      "target": "bok7-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-82",
+      "target": "bok7-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-91",
+      "target": "bok57-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-91",
+      "target": "bok11-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-82",
+      "target": "bok57-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-82",
+      "target": "bok11-104",
+      "type": "parent_of"
+    }
+  ]
+}

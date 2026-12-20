@@ -1,0 +1,91 @@
+{
+  "root_id": "bok58-206",
+  "nodes": [
+    {
+      "id": "bok58-206",
+      "label": "Sigríður Jóhannesdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok36-48",
+      "label": "Jóhannes Guðmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok23-140",
+      "label": "Guðrún Stefánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok60-234",
+      "label": "Sigurbjörn Jóhannesson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok32-261",
+      "label": "Ingveldur Guðmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok65-81",
+      "label": "Stefán Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok25-248",
+      "label": "Halldóra Pétursdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1766
+    }
+  ],
+  "links": [
+    {
+      "source": "bok36-48",
+      "target": "bok58-206",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-140",
+      "target": "bok58-206",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-48",
+      "target": "bok60-234",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-140",
+      "target": "bok60-234",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-261",
+      "target": "bok36-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-81",
+      "target": "bok23-140",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-248",
+      "target": "bok23-140",
+      "type": "parent_of"
+    }
+  ]
+}

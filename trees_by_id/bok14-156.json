@@ -1,0 +1,38 @@
+{
+  "root_id": "bok14-156",
+  "nodes": [
+    {
+      "id": "bok14-156",
+      "label": "Grímur Bjarnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok20-131",
+      "label": "Guðrún Hrólfsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok15-217",
+      "label": "Guðjón Grímsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1813
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-156",
+      "target": "bok20-131",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok14-156",
+      "target": "bok15-217",
+      "type": "parent_of"
+    }
+  ]
+}

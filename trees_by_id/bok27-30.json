@@ -1,0 +1,137 @@
+{
+  "root_id": "bok27-30",
+  "nodes": [
+    {
+      "id": "bok27-30",
+      "label": "Helga Bjarnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok52-50",
+      "label": "María Emilia Guðmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok7-65",
+      "label": "Birna Bjarnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1892
+    },
+    {
+      "id": "bok14-155",
+      "label": "Grímur Bjarnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1898
+    },
+    {
+      "id": "bok65-326",
+      "label": "Steinunn Þorkelsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok70-108",
+      "label": "Þorkell Sigfússon",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok24-53",
+      "label": "Guðrún Þorsteinsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok65-328",
+      "label": "Steinunn Þorkelsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok71-126",
+      "label": "Þorsteinn Þorkelsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok46-72",
+      "label": "Kristín Þorkelsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1840
+    }
+  ],
+  "links": [
+    {
+      "source": "bok52-50",
+      "target": "bok27-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-50",
+      "target": "bok7-65",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-50",
+      "target": "bok14-155",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-326",
+      "target": "bok52-50",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-108",
+      "target": "bok65-326",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-53",
+      "target": "bok65-326",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-108",
+      "target": "bok65-328",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-108",
+      "target": "bok71-126",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-108",
+      "target": "bok46-72",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-53",
+      "target": "bok65-328",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-53",
+      "target": "bok71-126",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-53",
+      "target": "bok46-72",
+      "type": "parent_of"
+    }
+  ]
+}

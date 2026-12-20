@@ -1,0 +1,62 @@
+{
+  "root_id": "bok62-6",
+  "nodes": [
+    {
+      "id": "bok62-6",
+      "label": "Pétur Sigurður Grímsson Laxdal",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok14-169",
+      "label": "Grímur (Grímsson) Laxdal",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok41-10",
+      "label": "Jón Laxdal (Grímsson)",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok70-61",
+      "label": "Þorgrímur Laxdal",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok22-7",
+      "label": "Friðbjörg Guðrún Laxdal Grímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1839
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-169",
+      "target": "bok62-6",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-169",
+      "target": "bok41-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-169",
+      "target": "bok70-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-169",
+      "target": "bok22-7",
+      "type": "parent_of"
+    }
+  ]
+}

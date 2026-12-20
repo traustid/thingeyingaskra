@@ -1,0 +1,62 @@
+{
+  "root_id": "bok26-121",
+  "nodes": [
+    {
+      "id": "bok26-121",
+      "label": "Hallgrímur Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok48-220",
+      "label": "Kristján Þorsteinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok69-90",
+      "label": "Þorbjörg Þórarinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok69-196",
+      "label": "Þórarinn Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1755
+    },
+    {
+      "id": "bok23-133",
+      "label": "Guðrún Stefánsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1751
+    }
+  ],
+  "links": [
+    {
+      "source": "bok48-220",
+      "target": "bok26-121",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-90",
+      "target": "bok26-121",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-196",
+      "target": "bok69-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-133",
+      "target": "bok69-90",
+      "type": "parent_of"
+    }
+  ]
+}

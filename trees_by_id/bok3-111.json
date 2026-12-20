@@ -1,0 +1,74 @@
+{
+  "root_id": "bok3-111",
+  "nodes": [
+    {
+      "id": "bok3-111",
+      "label": "Arnfríður Albertsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1885
+    },
+    {
+      "id": "bok8-65",
+      "label": "Björg Jónasdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok28-112",
+      "label": "Helgi Albertsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1884
+    },
+    {
+      "id": "bok50-176",
+      "label": "Maren Albertsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1888
+    },
+    {
+      "id": "bok42-129",
+      "label": "Jónas Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok32-134",
+      "label": "Ingibjörg Sigurðardóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1832
+    }
+  ],
+  "links": [
+    {
+      "source": "bok8-65",
+      "target": "bok3-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-65",
+      "target": "bok28-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-65",
+      "target": "bok50-176",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-129",
+      "target": "bok8-65",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-134",
+      "target": "bok8-65",
+      "type": "parent_of"
+    }
+  ]
+}

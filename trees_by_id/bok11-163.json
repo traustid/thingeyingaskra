@@ -1,0 +1,38 @@
+{
+  "root_id": "bok11-163",
+  "nodes": [
+    {
+      "id": "bok11-163",
+      "label": "Eiríkur Pétursson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok59-185",
+      "label": "Sigríður Tómasdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok2-37",
+      "label": "Anna Friðrika Eiríksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1838
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-163",
+      "target": "bok59-185",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-163",
+      "target": "bok2-37",
+      "type": "parent_of"
+    }
+  ]
+}

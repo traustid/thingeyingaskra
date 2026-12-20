@@ -1,0 +1,91 @@
+{
+  "root_id": "bok66-124",
+  "nodes": [
+    {
+      "id": "bok66-124",
+      "label": "Sveinn Eiríksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok11-166",
+      "label": "Eiríkur Sveinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok57-48",
+      "label": "Sesselja Gísladóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok14-74",
+      "label": "Gísli Eiríksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok24-92",
+      "label": "Gunnar Eiríksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok31-138",
+      "label": "Ingibjörg Eiríksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok18-140",
+      "label": "Guðný Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1732
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-166",
+      "target": "bok66-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-48",
+      "target": "bok66-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-166",
+      "target": "bok14-74",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-166",
+      "target": "bok24-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-166",
+      "target": "bok31-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-48",
+      "target": "bok14-74",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-140",
+      "target": "bok11-166",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "root_id": "bok12-83",
+  "nodes": [
+    {
+      "id": "bok12-83",
+      "label": "Elín Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok65-26",
+      "label": "Stefán Bergmann Björnsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok43-43",
+      "label": "Jónína Guðbjörg Stefánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1889
+    },
+    {
+      "id": "bok66-11",
+      "label": "Steinþór Stefánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1891
+    },
+    {
+      "id": "bok29-87",
+      "label": "Hildigunnur Stefánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok46-55",
+      "label": "Kristín Stefánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1894
+    }
+  ],
+  "links": [
+    {
+      "source": "bok12-83",
+      "target": "bok65-26",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok12-83",
+      "target": "bok43-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-83",
+      "target": "bok66-11",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-83",
+      "target": "bok29-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-83",
+      "target": "bok46-55",
+      "type": "parent_of"
+    }
+  ]
+}

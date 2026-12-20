@@ -1,0 +1,62 @@
+{
+  "root_id": "bok59-39",
+  "nodes": [
+    {
+      "id": "bok59-39",
+      "label": "Sigríður Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok65-70",
+      "label": "Stefán Jakobsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok50-83",
+      "label": "Magnús Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok69-176",
+      "label": "Þóranna Gunnlaugsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok3-8",
+      "label": "Anna Guðrún Stefánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1842
+    }
+  ],
+  "links": [
+    {
+      "source": "bok59-39",
+      "target": "bok65-70",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok50-83",
+      "target": "bok59-39",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-176",
+      "target": "bok59-39",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-39",
+      "target": "bok3-8",
+      "type": "parent_of"
+    }
+  ]
+}

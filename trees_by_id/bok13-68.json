@@ -1,0 +1,149 @@
+{
+  "root_id": "bok13-68",
+  "nodes": [
+    {
+      "id": "bok13-68",
+      "label": "Friðbjörg Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok31-42",
+      "label": "Indriði Davíðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok11-92",
+      "label": "Einar Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok13-125",
+      "label": "Friðfinna Kristjánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok25-149",
+      "label": "Halldóra Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok37-151",
+      "label": "Jón Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok11-27",
+      "label": "Einar Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok47-30",
+      "label": "Kristjana Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok19-183",
+      "label": "Guðrún Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok37-153",
+      "label": "Jón Einarsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1731
+    },
+    {
+      "id": "bok12-201",
+      "label": "Emilía Hólmfríður Indriðadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1861
+    }
+  ],
+  "links": [
+    {
+      "source": "bok13-68",
+      "target": "bok31-42",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-92",
+      "target": "bok13-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-125",
+      "target": "bok13-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-92",
+      "target": "bok25-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-92",
+      "target": "bok37-151",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-92",
+      "target": "bok11-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-92",
+      "target": "bok47-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-92",
+      "target": "bok19-183",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-125",
+      "target": "bok11-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-125",
+      "target": "bok47-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-125",
+      "target": "bok19-183",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-153",
+      "target": "bok11-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-68",
+      "target": "bok12-201",
+      "type": "parent_of"
+    }
+  ]
+}

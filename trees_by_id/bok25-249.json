@@ -1,0 +1,125 @@
+{
+  "root_id": "bok25-249",
+  "nodes": [
+    {
+      "id": "bok25-249",
+      "label": "Halldóra Rafnsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok4-113",
+      "label": "Árni Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok56-8",
+      "label": "Rafn Gunnarsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok19-158",
+      "label": "Guðrún Björnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok42-190",
+      "label": "Jónas Rafnsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok64-229",
+      "label": "Soffía Rafnsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok32-275",
+      "label": "Ingveldur Rafnsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok8-137",
+      "label": "Björn Bjarnason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1746
+    },
+    {
+      "id": "bok25-167",
+      "label": "Halldóra Gunnlaugsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1746
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-249",
+      "target": "bok4-113",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok56-8",
+      "target": "bok25-249",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-158",
+      "target": "bok25-249",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-8",
+      "target": "bok42-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-8",
+      "target": "bok64-229",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-8",
+      "target": "bok32-275",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-158",
+      "target": "bok42-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-158",
+      "target": "bok64-229",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-158",
+      "target": "bok32-275",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-137",
+      "target": "bok19-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-167",
+      "target": "bok19-158",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "root_id": "bok25-16",
+  "nodes": [
+    {
+      "id": "bok25-16",
+      "label": "Halldór Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok25-149",
+      "label": "Halldóra Einarsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok4-66",
+      "label": "Árni Halldórsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1785
+    },
+    {
+      "id": "bok30-20",
+      "label": "Hólmfríður Bergsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok19-68",
+      "label": "Guðrún Árnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok25-129",
+      "label": "Halldór Þórðarson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1749
+    },
+    {
+      "id": "bok19-72",
+      "label": "Guðrún Árnadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok7-46",
+      "label": "Bergur Arngrímsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1758
+    },
+    {
+      "id": "bok12-18",
+      "label": "Elín Björnsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok4-63",
+      "label": "Árni Halldórsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok30-56",
+      "label": "Hólmfríður Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1851
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-16",
+      "target": "bok25-149",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok4-66",
+      "target": "bok25-16",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-20",
+      "target": "bok25-16",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-66",
+      "target": "bok19-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-20",
+      "target": "bok19-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-129",
+      "target": "bok4-66",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-72",
+      "target": "bok4-66",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-46",
+      "target": "bok30-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-18",
+      "target": "bok30-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-16",
+      "target": "bok4-63",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-16",
+      "target": "bok30-56",
+      "type": "parent_of"
+    }
+  ]
+}

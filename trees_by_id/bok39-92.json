@@ -1,0 +1,38 @@
+{
+  "root_id": "bok39-92",
+  "nodes": [
+    {
+      "id": "bok39-92",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1750
+    },
+    {
+      "id": "bok72-40",
+      "label": "Þuríður Halldórsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok39-47",
+      "label": "Jón Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1787
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-92",
+      "target": "bok72-40",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-92",
+      "target": "bok39-47",
+      "type": "parent_of"
+    }
+  ]
+}

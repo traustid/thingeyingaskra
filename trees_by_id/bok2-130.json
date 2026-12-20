@@ -1,0 +1,50 @@
+{
+  "root_id": "bok2-130",
+  "nodes": [
+    {
+      "id": "bok2-130",
+      "label": "Anna Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok38-208",
+      "label": "Jón Jónasson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok42-144",
+      "label": "Jónas Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok23-156",
+      "label": "Guðrún Sveinsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1779
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-208",
+      "target": "bok2-130",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-144",
+      "target": "bok38-208",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-156",
+      "target": "bok38-208",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok45-164",
+  "nodes": [
+    {
+      "id": "bok45-164",
+      "label": "Kristín Ingveldur Jóhannesdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok31-113",
+      "label": "Ingibjörg Bjarnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok7-155",
+      "label": "Bjarni Ólafsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok32-268",
+      "label": "Ingveldur Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1738
+    }
+  ],
+  "links": [
+    {
+      "source": "bok31-113",
+      "target": "bok45-164",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-155",
+      "target": "bok31-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-268",
+      "target": "bok31-113",
+      "type": "parent_of"
+    }
+  ]
+}

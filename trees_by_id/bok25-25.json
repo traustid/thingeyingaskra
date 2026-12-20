@@ -1,0 +1,146 @@
+{
+  "root_id": "bok25-25",
+  "nodes": [
+    {
+      "id": "bok25-25",
+      "label": "Halldór Bjarnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1782
+    },
+    {
+      "id": "bok18-112",
+      "label": "Guðný Jóhannesdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok72-40",
+      "label": "Þuríður Halldórsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok19-130",
+      "label": "Guðrún Bjarnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok39-47",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok36-64",
+      "label": "Jóhannes Halldórsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok25-171",
+      "label": "Halldóra Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok25-52",
+      "label": "Halldór Halldórsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok54-15",
+      "label": "Óli Níels Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok18-234",
+      "label": "Guðný Jóhannesdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok33-98",
+      "label": "Jakobína Anna Jóhannesdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok29-99",
+      "label": "Hildur Jóhannesdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1859
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-25",
+      "target": "bok18-112",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok72-40",
+      "target": "bok25-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-40",
+      "target": "bok19-130",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-40",
+      "target": "bok39-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-25",
+      "target": "bok36-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-25",
+      "target": "bok25-171",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-25",
+      "target": "bok25-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-64",
+      "target": "bok54-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-64",
+      "target": "bok18-234",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-64",
+      "target": "bok33-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-64",
+      "target": "bok29-99",
+      "type": "parent_of"
+    }
+  ]
+}

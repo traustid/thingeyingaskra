@@ -1,0 +1,50 @@
+{
+  "root_id": "bok72-11",
+  "nodes": [
+    {
+      "id": "bok72-11",
+      "label": "Þuríður Ánadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok59-180",
+      "label": "Sigríður Sörensdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1736
+    },
+    {
+      "id": "bok58-18",
+      "label": "Sigríður Árnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok36-20",
+      "label": "Jóhannes Árnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1770
+    }
+  ],
+  "links": [
+    {
+      "source": "bok59-180",
+      "target": "bok72-11",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-180",
+      "target": "bok58-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-180",
+      "target": "bok36-20",
+      "type": "parent_of"
+    }
+  ]
+}

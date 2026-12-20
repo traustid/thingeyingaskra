@@ -1,0 +1,38 @@
+{
+  "root_id": "bok15-141",
+  "nodes": [
+    {
+      "id": "bok15-141",
+      "label": "Guðfinna Eiríksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok57-195",
+      "label": "Sigmundur Guðmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok17-108",
+      "label": "Guðmundur Sigmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1813
+    }
+  ],
+  "links": [
+    {
+      "source": "bok15-141",
+      "target": "bok57-195",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok15-141",
+      "target": "bok17-108",
+      "type": "parent_of"
+    }
+  ]
+}

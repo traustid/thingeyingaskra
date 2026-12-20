@@ -1,0 +1,55 @@
+{
+  "root_id": "bok43-165",
+  "nodes": [
+    {
+      "id": "bok43-165",
+      "label": "Jósef Hallgrímsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok26-117",
+      "label": "Hallgrímur Jósefsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok54-107",
+      "label": "Ólöf Jakobsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok33-26",
+      "label": "Jakob Hallgrímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1799
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-117",
+      "target": "bok43-165",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-107",
+      "target": "bok43-165",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-117",
+      "target": "bok33-26",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-107",
+      "target": "bok33-26",
+      "type": "parent_of"
+    }
+  ]
+}

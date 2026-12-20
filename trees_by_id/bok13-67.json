@@ -1,0 +1,62 @@
+{
+  "root_id": "bok13-67",
+  "nodes": [
+    {
+      "id": "bok13-67",
+      "label": "Friðbjörn Jónatansson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok2-72",
+      "label": "Anna Jóhannesdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok14-161",
+      "label": "Grímur Friðbjörnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok36-170",
+      "label": "Jóhannes Olgeir Friðbjörnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok36-171",
+      "label": "Jóhannes Olgeir Friðbjörnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    }
+  ],
+  "links": [
+    {
+      "source": "bok13-67",
+      "target": "bok2-72",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok13-67",
+      "target": "bok14-161",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-67",
+      "target": "bok36-170",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-67",
+      "target": "bok36-171",
+      "type": "parent_of"
+    }
+  ]
+}

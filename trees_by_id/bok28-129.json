@@ -1,0 +1,86 @@
+{
+  "root_id": "bok28-129",
+  "nodes": [
+    {
+      "id": "bok28-129",
+      "label": "Helgi Benediktsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok1-45",
+      "label": "Aðalbjörg Helgadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok56-122",
+      "label": "Rebekka Björnsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok30-25",
+      "label": "Hólmfríður Björnsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok18-41",
+      "label": "Guðný Björnsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok1-24",
+      "label": "Aðalbjörg Björnsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok8-148",
+      "label": "Björn Björnsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1832
+    }
+  ],
+  "links": [
+    {
+      "source": "bok28-129",
+      "target": "bok1-45",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-45",
+      "target": "bok56-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-45",
+      "target": "bok30-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-45",
+      "target": "bok18-41",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-45",
+      "target": "bok1-24",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-45",
+      "target": "bok8-148",
+      "type": "parent_of"
+    }
+  ]
+}

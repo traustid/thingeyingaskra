@@ -1,0 +1,62 @@
+{
+  "root_id": "bok26-184",
+  "nodes": [
+    {
+      "id": "bok26-184",
+      "label": "Hannes Lárusson Scheving",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok64-154",
+      "label": "Snjólaug Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": null
+    },
+    {
+      "id": "bok54-152",
+      "label": "Ólöf Hannesdóttir Scheving",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok26-92",
+      "label": "Hallgrímur Hannesson Scheving",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok26-176",
+      "label": "Hannes Hallgrímsson Scheving",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1822
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-184",
+      "target": "bok64-154",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok26-184",
+      "target": "bok54-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-184",
+      "target": "bok26-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-92",
+      "target": "bok26-176",
+      "type": "parent_of"
+    }
+  ]
+}

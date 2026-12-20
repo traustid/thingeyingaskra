@@ -1,0 +1,84 @@
+{
+  "root_id": "bok61-84",
+  "nodes": [
+    {
+      "id": "bok61-84",
+      "label": "Sigurður Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok18-235",
+      "label": "Guðný Torfadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok16-171",
+      "label": "Guðmundur Guðmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1740
+    },
+    {
+      "id": "bok8-104",
+      "label": "Björg Sigurðardóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1736
+    },
+    {
+      "id": "bok66-128",
+      "label": "Sveinn Guðmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok32-237",
+      "label": "Ingunn Guðmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1777
+    }
+  ],
+  "links": [
+    {
+      "source": "bok61-84",
+      "target": "bok18-235",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok16-171",
+      "target": "bok61-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-104",
+      "target": "bok61-84",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-171",
+      "target": "bok66-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-171",
+      "target": "bok32-237",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-104",
+      "target": "bok66-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-104",
+      "target": "bok32-237",
+      "type": "parent_of"
+    }
+  ]
+}

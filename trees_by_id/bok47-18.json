@@ -1,0 +1,50 @@
+{
+  "root_id": "bok47-18",
+  "nodes": [
+    {
+      "id": "bok47-18",
+      "label": "Kristjana Elín Benediktsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok6-269",
+      "label": "Björn Benedikt Jósefsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok19-255",
+      "label": "Guðrún Jósefína Benediktsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1884
+    },
+    {
+      "id": "bok43-239",
+      "label": "Jörgen Pétur Benediktsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1884
+    }
+  ],
+  "links": [
+    {
+      "source": "bok47-18",
+      "target": "bok6-269",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok47-18",
+      "target": "bok19-255",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-18",
+      "target": "bok43-239",
+      "type": "parent_of"
+    }
+  ]
+}

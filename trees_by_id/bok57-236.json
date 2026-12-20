@@ -1,0 +1,98 @@
+{
+  "root_id": "bok57-236",
+  "nodes": [
+    {
+      "id": "bok57-236",
+      "label": "Signý Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok38-113",
+      "label": "Jón Hallsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok39-111",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok39-38",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok57-235",
+      "label": "Signý Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok10-99",
+      "label": "Dýrleif Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok34-109",
+      "label": "Jóhann Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok60-36",
+      "label": "Sigtryggur Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1851
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-236",
+      "target": "bok38-113",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-111",
+      "target": "bok57-236",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-111",
+      "target": "bok39-38",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-111",
+      "target": "bok57-235",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-236",
+      "target": "bok10-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-236",
+      "target": "bok34-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-236",
+      "target": "bok60-36",
+      "type": "parent_of"
+    }
+  ]
+}

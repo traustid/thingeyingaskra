@@ -1,0 +1,130 @@
+{
+  "root_id": "bok39-107",
+  "nodes": [
+    {
+      "id": "bok39-107",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok31-129",
+      "label": "Ingibjörg Einarsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok32-271",
+      "label": "Ingveldur Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok21-38",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok32-272",
+      "label": "Ingveldur Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok21-158",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok45-175",
+      "label": "Kristín Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok32-15",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok44-263",
+      "label": "Kristbjörg Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1835
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-107",
+      "target": "bok31-129",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-107",
+      "target": "bok32-271",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-107",
+      "target": "bok21-38",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-107",
+      "target": "bok32-272",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-271",
+      "target": "bok21-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-271",
+      "target": "bok45-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-271",
+      "target": "bok32-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-271",
+      "target": "bok44-263",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-272",
+      "target": "bok21-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-272",
+      "target": "bok45-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-272",
+      "target": "bok32-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-272",
+      "target": "bok44-263",
+      "type": "parent_of"
+    }
+  ]
+}

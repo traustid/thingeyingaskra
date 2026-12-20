@@ -1,0 +1,50 @@
+{
+  "root_id": "bok9-89",
+  "nodes": [
+    {
+      "id": "bok9-89",
+      "label": "Björn Sigurbjörnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1883
+    },
+    {
+      "id": "bok60-226",
+      "label": "Sigurbjörn Guðbrandsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok15-123",
+      "label": "Guðbrandur Guðmundsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok56-69",
+      "label": "Rannveig Benediktsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1816
+    }
+  ],
+  "links": [
+    {
+      "source": "bok60-226",
+      "target": "bok9-89",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-123",
+      "target": "bok60-226",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-69",
+      "target": "bok60-226",
+      "type": "parent_of"
+    }
+  ]
+}

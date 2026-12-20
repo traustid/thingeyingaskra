@@ -1,0 +1,79 @@
+{
+  "root_id": "bok69-45",
+  "nodes": [
+    {
+      "id": "bok69-45",
+      "label": "Þorbjörg Ingjaldsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok32-207",
+      "label": "Ingjaldur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok28-89",
+      "label": "Helga Þórarinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok69-193",
+      "label": "Þórarinn Ingjaldsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok69-196",
+      "label": "Þórarinn Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1755
+    },
+    {
+      "id": "bok23-133",
+      "label": "Guðrún Stefánsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1751
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-207",
+      "target": "bok69-45",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-89",
+      "target": "bok69-45",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-207",
+      "target": "bok69-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-89",
+      "target": "bok69-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-196",
+      "target": "bok28-89",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-133",
+      "target": "bok28-89",
+      "type": "parent_of"
+    }
+  ]
+}

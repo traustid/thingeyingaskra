@@ -1,0 +1,122 @@
+{
+  "root_id": "bok29-96",
+  "nodes": [
+    {
+      "id": "bok29-96",
+      "label": "Hildur Gísladóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok50-105",
+      "label": "Magnús Magnússon",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok59-38",
+      "label": "Sigríður Magnúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok13-203",
+      "label": "Friðrik Magnússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok9-132",
+      "label": "Bóthildur Grímsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok44-216",
+      "label": "Kristbjörg Grímsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok50-48",
+      "label": "Magnús Grímsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok11-49",
+      "label": "Einar Grímsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok2-169",
+      "label": "Anna Sigríður Grímsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok13-190",
+      "label": "Friðrik Grímsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1836
+    }
+  ],
+  "links": [
+    {
+      "source": "bok29-96",
+      "target": "bok50-105",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok29-96",
+      "target": "bok59-38",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-96",
+      "target": "bok13-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-38",
+      "target": "bok9-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-38",
+      "target": "bok44-216",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-38",
+      "target": "bok50-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-38",
+      "target": "bok11-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-38",
+      "target": "bok2-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-38",
+      "target": "bok13-190",
+      "type": "parent_of"
+    }
+  ]
+}

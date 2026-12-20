@@ -1,0 +1,62 @@
+{
+  "root_id": "bok57-8",
+  "nodes": [
+    {
+      "id": "bok57-8",
+      "label": "Salbjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok37-17",
+      "label": "Jón Alexandersson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok39-91",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1749
+    },
+    {
+      "id": "bok58-59",
+      "label": "Sigríður Björnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok39-28",
+      "label": "Jón Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1821
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-8",
+      "target": "bok37-17",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-91",
+      "target": "bok57-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-59",
+      "target": "bok57-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-8",
+      "target": "bok39-28",
+      "type": "parent_of"
+    }
+  ]
+}

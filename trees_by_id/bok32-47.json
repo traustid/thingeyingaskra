@@ -1,0 +1,50 @@
+{
+  "root_id": "bok32-47",
+  "nodes": [
+    {
+      "id": "bok32-47",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok42-30",
+      "label": "Jónas Árnason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok39-112",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok16-38",
+      "label": "Guðlaug Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1760
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-47",
+      "target": "bok42-30",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-112",
+      "target": "bok32-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-38",
+      "target": "bok32-47",
+      "type": "parent_of"
+    }
+  ]
+}

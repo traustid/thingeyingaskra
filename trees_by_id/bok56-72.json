@@ -1,0 +1,50 @@
+{
+  "root_id": "bok56-72",
+  "nodes": [
+    {
+      "id": "bok56-72",
+      "label": "Rannveig Benjamínsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok66-37",
+      "label": "Steinvör Runólfsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok70-9",
+      "label": "Þorgeir Benjamínsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok50-19",
+      "label": "Magnús Benjamínsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-37",
+      "target": "bok56-72",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-37",
+      "target": "bok70-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-37",
+      "target": "bok50-19",
+      "type": "parent_of"
+    }
+  ]
+}

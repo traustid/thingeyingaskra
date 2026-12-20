@@ -1,0 +1,38 @@
+{
+  "root_id": "bok19-260",
+  "nodes": [
+    {
+      "id": "bok19-260",
+      "label": "Guðrún Sigríður Björnsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok21-166",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok43-195",
+      "label": "Júlía Þuríður Björnsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1860
+    }
+  ],
+  "links": [
+    {
+      "source": "bok21-166",
+      "target": "bok19-260",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-166",
+      "target": "bok43-195",
+      "type": "parent_of"
+    }
+  ]
+}

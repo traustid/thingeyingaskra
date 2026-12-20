@@ -1,0 +1,50 @@
+{
+  "root_id": "bok65-175",
+  "nodes": [
+    {
+      "id": "bok65-175",
+      "label": "Stefanía Indriðadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok32-290",
+      "label": "Ísleifur Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok20-140",
+      "label": "Guðrún Ísleifsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1890
+    },
+    {
+      "id": "bok54-195",
+      "label": "Óskirdur Ísleifsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1892
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-175",
+      "target": "bok32-290",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok65-175",
+      "target": "bok20-140",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-175",
+      "target": "bok54-195",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "root_id": "bok45-240",
+  "nodes": [
+    {
+      "id": "bok45-240",
+      "label": "Kristín Margrét Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1885
+    },
+    {
+      "id": "bok38-115",
+      "label": "Jón Hansson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok58-178",
+      "label": "Sigríður Hjálmarsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok4-97",
+      "label": "Árni Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1887
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-115",
+      "target": "bok45-240",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-178",
+      "target": "bok45-240",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-115",
+      "target": "bok4-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-178",
+      "target": "bok4-97",
+      "type": "parent_of"
+    }
+  ]
+}

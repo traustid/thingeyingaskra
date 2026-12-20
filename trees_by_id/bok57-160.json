@@ -1,0 +1,86 @@
+{
+  "root_id": "bok57-160",
+  "nodes": [
+    {
+      "id": "bok57-160",
+      "label": "Sigfús Sigurðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok56-66",
+      "label": "Rannveig Andrésdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok48-152",
+      "label": "Kristján Sigfússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok1-248",
+      "label": "Andrés Júlíus Sigfússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok43-236",
+      "label": "Júlíus Sigfússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok64-81",
+      "label": "Sigurveig Sigfúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok44-49",
+      "label": "Jósías Karl Kristjánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1895
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-160",
+      "target": "bok56-66",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok57-160",
+      "target": "bok48-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-160",
+      "target": "bok1-248",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-160",
+      "target": "bok43-236",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-160",
+      "target": "bok64-81",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-152",
+      "target": "bok44-49",
+      "type": "parent_of"
+    }
+  ]
+}

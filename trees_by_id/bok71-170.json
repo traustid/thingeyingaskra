@@ -1,0 +1,38 @@
+{
+  "root_id": "bok71-170",
+  "nodes": [
+    {
+      "id": "bok71-170",
+      "label": "Þórunn Halldórsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1758
+    },
+    {
+      "id": "bok25-54",
+      "label": "Halldór Halldórsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1729
+    },
+    {
+      "id": "bok54-93",
+      "label": "Ólöf Halldórsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1726
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-54",
+      "target": "bok71-170",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-93",
+      "target": "bok71-170",
+      "type": "parent_of"
+    }
+  ]
+}

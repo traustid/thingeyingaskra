@@ -1,0 +1,50 @@
+{
+  "root_id": "bok1-71",
+  "nodes": [
+    {
+      "id": "bok1-71",
+      "label": "Aðalbjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok4-110",
+      "label": "Árni Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok60-9",
+      "label": "Sigtryggur Júlíus Árnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok60-10",
+      "label": "Sigtryggur Árnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1875
+    }
+  ],
+  "links": [
+    {
+      "source": "bok1-71",
+      "target": "bok4-110",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok1-71",
+      "target": "bok60-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-71",
+      "target": "bok60-10",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "root_id": "bok55-11",
+  "nodes": [
+    {
+      "id": "bok55-11",
+      "label": "Pálína Gottskálksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok14-152",
+      "label": "Gottskálk Sigfússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok30-94",
+      "label": "Hólmfríður Jónatansdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok19-8",
+      "label": "Guðríður Anna Gottskálksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok23-138",
+      "label": "Guðrún Stefánsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok65-61",
+      "label": "Stefán Hallsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok10-155",
+      "label": "Egill Stefánsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1828
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-152",
+      "target": "bok55-11",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-94",
+      "target": "bok55-11",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-152",
+      "target": "bok19-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-94",
+      "target": "bok19-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-138",
+      "target": "bok30-94",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-61",
+      "target": "bok23-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-61",
+      "target": "bok10-155",
+      "type": "parent_of"
+    }
+  ]
+}

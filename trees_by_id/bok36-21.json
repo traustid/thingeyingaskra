@@ -1,0 +1,74 @@
+{
+  "root_id": "bok36-21",
+  "nodes": [
+    {
+      "id": "bok36-21",
+      "label": "Jóhannes Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok4-135",
+      "label": "Árni Kristjánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok19-261",
+      "label": "Guðrún Árnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok46-124",
+      "label": "Kristján Árnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok46-128",
+      "label": "Kristján Árnason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok19-244",
+      "label": "Guðrún Friðfinnsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1790
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-135",
+      "target": "bok36-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-135",
+      "target": "bok19-261",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-135",
+      "target": "bok46-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-128",
+      "target": "bok4-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-244",
+      "target": "bok4-135",
+      "type": "parent_of"
+    }
+  ]
+}

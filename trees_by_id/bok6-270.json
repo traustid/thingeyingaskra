@@ -1,0 +1,38 @@
+{
+  "root_id": "bok6-270",
+  "nodes": [
+    {
+      "id": "bok6-270",
+      "label": "Hans Benedikt Jóhannesson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok56-166",
+      "label": "Rósa Guðmundsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok10-149",
+      "label": "Egill Hansson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1875
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-270",
+      "target": "bok56-166",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok6-270",
+      "target": "bok10-149",
+      "type": "parent_of"
+    }
+  ]
+}

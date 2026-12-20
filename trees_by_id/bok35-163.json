@@ -1,0 +1,62 @@
+{
+  "root_id": "bok35-163",
+  "nodes": [
+    {
+      "id": "bok35-163",
+      "label": "Jakobína Jóhanna Vigfúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok19-26",
+      "label": "Guðríður Maren Jónatansdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok23-138",
+      "label": "Guðrún Stefánsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok65-61",
+      "label": "Stefán Hallsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok10-155",
+      "label": "Egill Stefánsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1828
+    }
+  ],
+  "links": [
+    {
+      "source": "bok19-26",
+      "target": "bok35-163",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-138",
+      "target": "bok19-26",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-61",
+      "target": "bok23-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-61",
+      "target": "bok10-155",
+      "type": "parent_of"
+    }
+  ]
+}

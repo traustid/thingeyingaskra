@@ -1,0 +1,50 @@
+{
+  "root_id": "bok66-39",
+  "nodes": [
+    {
+      "id": "bok66-39",
+      "label": "Steinvör Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1741
+    },
+    {
+      "id": "bok56-27",
+      "label": "Ragnhildur Björnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok53-200",
+      "label": "Ólafur Ólafsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok9-82",
+      "label": "Björn Ólafsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1797
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-39",
+      "target": "bok56-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-27",
+      "target": "bok53-200",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-27",
+      "target": "bok9-82",
+      "type": "parent_of"
+    }
+  ]
+}

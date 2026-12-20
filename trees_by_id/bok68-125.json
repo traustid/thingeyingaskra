@@ -1,0 +1,50 @@
+{
+  "root_id": "bok68-125",
+  "nodes": [
+    {
+      "id": "bok68-125",
+      "label": "Vigdís Ólafsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1750
+    },
+    {
+      "id": "bok53-133",
+      "label": "Ólafur Eiríksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1779
+    },
+    {
+      "id": "bok41-93",
+      "label": "Jón Ólafsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok22-153",
+      "label": "Guðrún Ólafsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1812
+    }
+  ],
+  "links": [
+    {
+      "source": "bok68-125",
+      "target": "bok53-133",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-133",
+      "target": "bok41-93",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-133",
+      "target": "bok22-153",
+      "type": "parent_of"
+    }
+  ]
+}

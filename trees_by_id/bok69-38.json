@@ -1,0 +1,50 @@
+{
+  "root_id": "bok69-38",
+  "nodes": [
+    {
+      "id": "bok69-38",
+      "label": "Þorbjörg Guðmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok56-47",
+      "label": "Ragnhildur Sigmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok20-44",
+      "label": "Guðrún Guðmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok51-49",
+      "label": "Margrét Guðmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    }
+  ],
+  "links": [
+    {
+      "source": "bok56-47",
+      "target": "bok69-38",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-47",
+      "target": "bok20-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-47",
+      "target": "bok51-49",
+      "type": "parent_of"
+    }
+  ]
+}

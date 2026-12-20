@@ -1,0 +1,62 @@
+{
+  "root_id": "bok19-129",
+  "nodes": [
+    {
+      "id": "bok19-129",
+      "label": "Guðrún Bjarnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok68-128",
+      "label": "Vigdís Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok64-306",
+      "label": "Sólveig Magnúsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok62-94",
+      "label": "Sigurður Magnússon",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok32-104",
+      "label": "Kristin-Ingibjörg Magnúsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1845
+    }
+  ],
+  "links": [
+    {
+      "source": "bok19-129",
+      "target": "bok68-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-128",
+      "target": "bok64-306",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-128",
+      "target": "bok62-94",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-128",
+      "target": "bok32-104",
+      "type": "parent_of"
+    }
+  ]
+}

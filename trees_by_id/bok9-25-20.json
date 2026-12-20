@@ -1,0 +1,74 @@
+{
+  "root_id": "bok9-25-20",
+  "nodes": [
+    {
+      "id": "bok9-25-20",
+      "label": "Björn Jóelsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1890
+    },
+    {
+      "id": "bok34-23",
+      "label": "Jóel Gíslason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok45-246",
+      "label": "Kristín Anna Jóelsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1890
+    },
+    {
+      "id": "bok43-225",
+      "label": "Júlíus Jóelsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok43-59",
+      "label": "Jónína Kristjana Jóelsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok59-262",
+      "label": "Sigrún Hildigerður Jóelsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1897
+    }
+  ],
+  "links": [
+    {
+      "source": "bok34-23",
+      "target": "bok9-25-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-23",
+      "target": "bok45-246",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-23",
+      "target": "bok43-225",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-23",
+      "target": "bok43-59",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-23",
+      "target": "bok59-262",
+      "type": "parent_of"
+    }
+  ]
+}

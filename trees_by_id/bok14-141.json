@@ -1,0 +1,50 @@
+{
+  "root_id": "bok14-141",
+  "nodes": [
+    {
+      "id": "bok14-141",
+      "label": "Gissur Friðleifsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok15-135",
+      "label": "Guðfinna Ásmundsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok14-142",
+      "label": "Gissur Gissurarson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok60-225",
+      "label": "Sigurbjörn Ágúst Gissurarson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1867
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-141",
+      "target": "bok15-135",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok14-141",
+      "target": "bok14-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-142",
+      "target": "bok60-225",
+      "type": "parent_of"
+    }
+  ]
+}

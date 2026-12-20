@@ -1,0 +1,38 @@
+{
+  "root_id": "bok19-226",
+  "nodes": [
+    {
+      "id": "bok19-226",
+      "label": "Guðrún-Emilía Benediktsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok7-41",
+      "label": "Bergþóra Sigfúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok70-51",
+      "label": "Þorgerður Sigfúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1877
+    }
+  ],
+  "links": [
+    {
+      "source": "bok19-226",
+      "target": "bok7-41",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-226",
+      "target": "bok70-51",
+      "type": "parent_of"
+    }
+  ]
+}

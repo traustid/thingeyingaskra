@@ -1,0 +1,62 @@
+{
+  "root_id": "bok13-236",
+  "nodes": [
+    {
+      "id": "bok13-236",
+      "label": "Friðrika Sesselja Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok26-206",
+      "label": "Hans Jakob Hansson Bjering",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok26-197",
+      "label": "Hans Friðrik Ferdinand Hansson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok44-103",
+      "label": "Jónína Katrín Hansdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok50-154",
+      "label": "Málfríður Anna Hansdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1875
+    }
+  ],
+  "links": [
+    {
+      "source": "bok13-236",
+      "target": "bok26-206",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok13-236",
+      "target": "bok26-197",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-236",
+      "target": "bok44-103",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-236",
+      "target": "bok50-154",
+      "type": "parent_of"
+    }
+  ]
+}

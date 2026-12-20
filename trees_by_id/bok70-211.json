@@ -1,0 +1,62 @@
+{
+  "root_id": "bok70-211",
+  "nodes": [
+    {
+      "id": "bok70-211",
+      "label": "Þórður Sveinbjörnsson Stefánsson Guðjohnsen",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1897
+    },
+    {
+      "id": "bok45-148",
+      "label": "Kristín Jakobsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok33-68",
+      "label": "Jakob (Stefánsson) Guðjohnsen",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1890
+    },
+    {
+      "id": "bok12-177",
+      "label": "Elísabet (Stefánsd.) Guðjohnsen",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1900
+    },
+    {
+      "id": "bok12-170",
+      "label": "Elísabet Ólafsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1837
+    }
+  ],
+  "links": [
+    {
+      "source": "bok45-148",
+      "target": "bok70-211",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-148",
+      "target": "bok33-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-148",
+      "target": "bok12-177",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-170",
+      "target": "bok45-148",
+      "type": "parent_of"
+    }
+  ]
+}

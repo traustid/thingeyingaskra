@@ -1,0 +1,50 @@
+{
+  "root_id": "bok33-129",
+  "nodes": [
+    {
+      "id": "bok33-129",
+      "label": "Jakobína S. Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok61-47",
+      "label": "Sigurður Björnsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok59-145",
+      "label": "Sigríður Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1889
+    },
+    {
+      "id": "bok59-146",
+      "label": "Sigríður Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1889
+    }
+  ],
+  "links": [
+    {
+      "source": "bok33-129",
+      "target": "bok61-47",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok33-129",
+      "target": "bok59-145",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-129",
+      "target": "bok59-146",
+      "type": "parent_of"
+    }
+  ]
+}

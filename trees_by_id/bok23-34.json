@@ -1,0 +1,62 @@
+{
+  "root_id": "bok23-34",
+  "nodes": [
+    {
+      "id": "bok23-34",
+      "label": "Guðrún Pétursdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok42-70",
+      "label": "Jónas Hallgrímsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok66-104",
+      "label": "Sveinbjörn Jónasson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok15-224",
+      "label": "Guðjón Jónasson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok63-30",
+      "label": "Sigurgeir Jónasson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1835
+    }
+  ],
+  "links": [
+    {
+      "source": "bok23-34",
+      "target": "bok42-70",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok23-34",
+      "target": "bok66-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-34",
+      "target": "bok15-224",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-34",
+      "target": "bok63-30",
+      "type": "parent_of"
+    }
+  ]
+}

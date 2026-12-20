@@ -1,0 +1,74 @@
+{
+  "root_id": "bok54-72",
+  "nodes": [
+    {
+      "id": "bok54-72",
+      "label": "Ólöf Davíðsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok57-150",
+      "label": "Sigfús Kristjánsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok18-188",
+      "label": "Guðný Ólöf Sigfúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok56-57",
+      "label": "Rakel Sigfúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok56-53",
+      "label": "Rakel Gunnlaugsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1883
+    },
+    {
+      "id": "bok52-54",
+      "label": "María Gunnlaugsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1886
+    }
+  ],
+  "links": [
+    {
+      "source": "bok54-72",
+      "target": "bok57-150",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok54-72",
+      "target": "bok18-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-72",
+      "target": "bok56-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-188",
+      "target": "bok56-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-188",
+      "target": "bok52-54",
+      "type": "parent_of"
+    }
+  ]
+}

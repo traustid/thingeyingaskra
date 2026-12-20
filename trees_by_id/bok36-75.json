@@ -1,0 +1,137 @@
+{
+  "root_id": "bok36-75",
+  "nodes": [
+    {
+      "id": "bok36-75",
+      "label": "Jóhannes Hjálmarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok29-114",
+      "label": "Hjálmar Eiríksson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok11-137",
+      "label": "Eiríkur Bergmann Hjálmarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok42-78",
+      "label": "Jónas Bergmann Hjálmarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok11-169",
+      "label": "Eiríkur Þorleifsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok70-163",
+      "label": "Þorleifur Sæmundsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1749
+    },
+    {
+      "id": "bok69-141",
+      "label": "Þóra Ketilsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1747
+    },
+    {
+      "id": "bok11-122",
+      "label": "Einar Þorleifsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok7-172",
+      "label": "Bjarni Þorleifsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok11-123",
+      "label": "Einar Þorleifsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1780
+    }
+  ],
+  "links": [
+    {
+      "source": "bok29-114",
+      "target": "bok36-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-114",
+      "target": "bok11-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-114",
+      "target": "bok42-78",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-169",
+      "target": "bok29-114",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-163",
+      "target": "bok11-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-141",
+      "target": "bok11-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-163",
+      "target": "bok11-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-163",
+      "target": "bok7-172",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-163",
+      "target": "bok11-123",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-141",
+      "target": "bok11-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-141",
+      "target": "bok7-172",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-141",
+      "target": "bok11-123",
+      "type": "parent_of"
+    }
+  ]
+}

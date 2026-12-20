@@ -1,0 +1,62 @@
+{
+  "root_id": "bok17-80",
+  "nodes": [
+    {
+      "id": "bok17-80",
+      "label": "Guðmundur Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok48-50",
+      "label": "Kristján Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok32-54",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok39-53",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok52-131",
+      "label": "María Sæmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1794
+    }
+  ],
+  "links": [
+    {
+      "source": "bok48-50",
+      "target": "bok17-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-54",
+      "target": "bok17-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-53",
+      "target": "bok48-50",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-131",
+      "target": "bok48-50",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok23-26",
+  "nodes": [
+    {
+      "id": "bok23-26",
+      "label": "Guðrún Pálsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1723
+    },
+    {
+      "id": "bok16-39",
+      "label": "Guðlaug Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok70-192",
+      "label": "Þórður Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok32-47",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok25-297",
+      "label": "Hálfdan Þórðarson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1793
+    }
+  ],
+  "links": [
+    {
+      "source": "bok23-26",
+      "target": "bok16-39",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-26",
+      "target": "bok70-192",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-39",
+      "target": "bok32-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-192",
+      "target": "bok25-297",
+      "type": "parent_of"
+    }
+  ]
+}

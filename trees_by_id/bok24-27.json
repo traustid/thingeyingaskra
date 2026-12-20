@@ -1,0 +1,55 @@
+{
+  "root_id": "bok24-27",
+  "nodes": [
+    {
+      "id": "bok24-27",
+      "label": "Guðrún Þorgeirsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok70-19",
+      "label": "Þorgeir Stefánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1717
+    },
+    {
+      "id": "bok29-57",
+      "label": "Herdís Þorkelsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok32-157",
+      "label": "Ingibjörg Þorgeirsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1769
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-19",
+      "target": "bok24-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-57",
+      "target": "bok24-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-19",
+      "target": "bok32-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-57",
+      "target": "bok32-157",
+      "type": "parent_of"
+    }
+  ]
+}

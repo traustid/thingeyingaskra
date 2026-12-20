@@ -1,0 +1,161 @@
+{
+  "root_id": "bok31-134",
+  "nodes": [
+    {
+      "id": "bok31-134",
+      "label": "Ingibjörg Eiríksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok10-19",
+      "label": "Daníel Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok11-136",
+      "label": "Eiríkur Bárðarson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok16-44",
+      "label": "Guðlaug Kolbeinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok50-36",
+      "label": "Magnús Eiríksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok13-134",
+      "label": "Friðfinnur Eiríksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok52-192",
+      "label": "Matthildur Eiríksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok10-30",
+      "label": "Davíð Daníelsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok11-25",
+      "label": "Einar Daníelsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok10-9",
+      "label": "Dankbjörg Daníelsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok18-201",
+      "label": "Guðný-Sigurbjörg Davíðsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok69-11",
+      "label": "Þorbergur Davíðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1865
+    }
+  ],
+  "links": [
+    {
+      "source": "bok31-134",
+      "target": "bok10-19",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-136",
+      "target": "bok31-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-44",
+      "target": "bok31-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-136",
+      "target": "bok50-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-136",
+      "target": "bok13-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-136",
+      "target": "bok52-192",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-44",
+      "target": "bok50-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-44",
+      "target": "bok13-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-44",
+      "target": "bok52-192",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-134",
+      "target": "bok10-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-134",
+      "target": "bok11-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-134",
+      "target": "bok10-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-30",
+      "target": "bok18-201",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-30",
+      "target": "bok69-11",
+      "type": "parent_of"
+    }
+  ]
+}

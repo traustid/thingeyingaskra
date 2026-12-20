@@ -1,0 +1,50 @@
+{
+  "root_id": "bok57-48",
+  "nodes": [
+    {
+      "id": "bok57-48",
+      "label": "Sesselja Gísladóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok11-166",
+      "label": "Eiríkur Sveinsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok66-124",
+      "label": "Sveinn Eiríksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok14-74",
+      "label": "Gísli Eiríksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1811
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-48",
+      "target": "bok11-166",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok57-48",
+      "target": "bok66-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-48",
+      "target": "bok14-74",
+      "type": "parent_of"
+    }
+  ]
+}

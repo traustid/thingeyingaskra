@@ -1,0 +1,38 @@
+{
+  "root_id": "bok1-183",
+  "nodes": [
+    {
+      "id": "bok1-183",
+      "label": "Albert Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok41-138",
+      "label": "Jón Rafnsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok66-180",
+      "label": "Sveinsína Margrét Sveinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1862
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-138",
+      "target": "bok1-183",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-180",
+      "target": "bok1-183",
+      "type": "parent_of"
+    }
+  ]
+}

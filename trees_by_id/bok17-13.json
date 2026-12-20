@@ -1,0 +1,96 @@
+{
+  "root_id": "bok17-13",
+  "nodes": [
+    {
+      "id": "bok17-13",
+      "label": "Guðmundur Hallgrímsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok26-77",
+      "label": "Hallgrímur Hallgrímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok54-99",
+      "label": "Ólöf Illugadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok56-29",
+      "label": "Ragnhildur Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok14-8",
+      "label": "Gabríel Hallgrímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok53-135",
+      "label": "Ólafur Gabríelsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok54-86",
+      "label": "Ólöf Gabríelsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1821
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-77",
+      "target": "bok17-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-99",
+      "target": "bok17-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-77",
+      "target": "bok56-29",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-77",
+      "target": "bok14-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-99",
+      "target": "bok53-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-99",
+      "target": "bok54-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-99",
+      "target": "bok56-29",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-99",
+      "target": "bok14-8",
+      "type": "parent_of"
+    }
+  ]
+}

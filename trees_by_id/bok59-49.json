@@ -1,0 +1,62 @@
+{
+  "root_id": "bok59-49",
+  "nodes": [
+    {
+      "id": "bok59-49",
+      "label": "Sigríður Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok54-146",
+      "label": "Ólöf Ólafsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok31-75",
+      "label": "Inga Jakóbína Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok70-297",
+      "label": "Þóroddur Magnússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok69-62",
+      "label": "Þorbjörg Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1880
+    }
+  ],
+  "links": [
+    {
+      "source": "bok54-146",
+      "target": "bok59-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-146",
+      "target": "bok31-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-146",
+      "target": "bok70-297",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-146",
+      "target": "bok69-62",
+      "type": "parent_of"
+    }
+  ]
+}

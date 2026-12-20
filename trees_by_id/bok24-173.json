@@ -1,0 +1,86 @@
+{
+  "root_id": "bok24-173",
+  "nodes": [
+    {
+      "id": "bok24-173",
+      "label": "Gunnlaugur Stefánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok56-83",
+      "label": "Helga Rannveig Friðbjörnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok23-103",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok7-43",
+      "label": "Bergþóra Stefanía Stefánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok57-165",
+      "label": "Sigfús Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok20-153",
+      "label": "Guðrún Sigríður Gunnlaugsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok45-121",
+      "label": "Kristín Gunnlaugsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1898
+    }
+  ],
+  "links": [
+    {
+      "source": "bok24-173",
+      "target": "bok56-83",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok23-103",
+      "target": "bok24-173",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-103",
+      "target": "bok7-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-103",
+      "target": "bok57-165",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-173",
+      "target": "bok20-153",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-173",
+      "target": "bok45-121",
+      "type": "parent_of"
+    }
+  ]
+}

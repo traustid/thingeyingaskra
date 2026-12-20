@@ -1,0 +1,50 @@
+{
+  "root_id": "bok48-37",
+  "nodes": [
+    {
+      "id": "bok48-37",
+      "label": "Kristján Lúðvík Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok63-168",
+      "label": "Sigurlaug Benediktsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok41-280",
+      "label": "Jón Þorsteinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok28-191",
+      "label": "Helga Magnea Kristjánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1850
+    }
+  ],
+  "links": [
+    {
+      "source": "bok48-37",
+      "target": "bok63-168",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok41-280",
+      "target": "bok48-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-191",
+      "target": "bok48-37",
+      "type": "parent_of"
+    }
+  ]
+}

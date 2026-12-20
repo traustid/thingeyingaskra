@@ -1,0 +1,113 @@
+{
+  "root_id": "bok63-231",
+  "nodes": [
+    {
+      "id": "bok63-231",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok41-300",
+      "label": "Jón Torfason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok23-175",
+      "label": "Guðrún Þuríður Pétursdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok11-86",
+      "label": "Einar Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok36-110",
+      "label": "Jóhannes Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok63-236",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok67-53",
+      "label": "Torfi Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1762
+    },
+    {
+      "id": "bok63-191",
+      "label": "Sigurlaug Helgadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1769
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-300",
+      "target": "bok63-231",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-175",
+      "target": "bok63-231",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-300",
+      "target": "bok11-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-300",
+      "target": "bok36-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-300",
+      "target": "bok63-236",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-175",
+      "target": "bok11-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-175",
+      "target": "bok36-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-175",
+      "target": "bok63-236",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok67-53",
+      "target": "bok41-300",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-191",
+      "target": "bok41-300",
+      "type": "parent_of"
+    }
+  ]
+}

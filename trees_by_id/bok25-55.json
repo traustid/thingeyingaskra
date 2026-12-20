@@ -1,0 +1,86 @@
+{
+  "root_id": "bok25-55",
+  "nodes": [
+    {
+      "id": "bok25-55",
+      "label": "Halldór Halldórsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok24-43",
+      "label": "Guðrún Þorláksdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok70-122",
+      "label": "Þorlákur Halldórsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok38-83",
+      "label": "Jón Halldórsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok20-98",
+      "label": "Guðrún Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok25-58",
+      "label": "Halldór Halldórsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok24-45",
+      "label": "Guðrún Þorláksdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1823
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-55",
+      "target": "bok24-43",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok25-55",
+      "target": "bok70-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-55",
+      "target": "bok38-83",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-55",
+      "target": "bok20-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-55",
+      "target": "bok25-58",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-122",
+      "target": "bok24-45",
+      "type": "parent_of"
+    }
+  ]
+}

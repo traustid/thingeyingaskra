@@ -1,0 +1,38 @@
+{
+  "root_id": "bok5-33",
+  "nodes": [
+    {
+      "id": "bok5-33",
+      "label": "Ásgeir Vídalín Baldvinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok6-46",
+      "label": "Baldvin Helgason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok64-217",
+      "label": "Soffía Jósafatsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1831
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-46",
+      "target": "bok5-33",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-217",
+      "target": "bok5-33",
+      "type": "parent_of"
+    }
+  ]
+}

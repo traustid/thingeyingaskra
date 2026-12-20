@@ -1,0 +1,50 @@
+{
+  "root_id": "bok56-123",
+  "nodes": [
+    {
+      "id": "bok56-123",
+      "label": "Rebekka Davíðsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok7-160",
+      "label": "Bjarni Pálsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok10-27",
+      "label": "Davíð Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok18-224",
+      "label": "Guðný Þórarinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    }
+  ],
+  "links": [
+    {
+      "source": "bok56-123",
+      "target": "bok7-160",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok10-27",
+      "target": "bok56-123",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-224",
+      "target": "bok56-123",
+      "type": "parent_of"
+    }
+  ]
+}

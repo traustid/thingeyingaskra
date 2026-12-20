@@ -1,0 +1,50 @@
+{
+  "root_id": "bok41-250",
+  "nodes": [
+    {
+      "id": "bok41-250",
+      "label": "Jón Steinþórsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1891
+    },
+    {
+      "id": "bok66-7",
+      "label": "Steinþór Björnsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok8-164",
+      "label": "Björn Björnsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok35-58",
+      "label": "Jóhanna Jóhannesdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1823
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-7",
+      "target": "bok41-250",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-164",
+      "target": "bok66-7",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-58",
+      "target": "bok66-7",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok15-21",
+  "nodes": [
+    {
+      "id": "bok15-21",
+      "label": "Guðbjörg Áradóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok41-281",
+      "label": "Jón Þorsteinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok69-59",
+      "label": "Þorbjörg Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1891
+    },
+    {
+      "id": "bok44-83",
+      "label": "Karólína Soffía Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok15-21",
+      "target": "bok41-281",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-281",
+      "target": "bok69-59",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-281",
+      "target": "bok44-83",
+      "type": "parent_of"
+    }
+  ]
+}

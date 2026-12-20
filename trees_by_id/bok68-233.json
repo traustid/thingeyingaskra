@@ -1,0 +1,50 @@
+{
+  "root_id": "bok68-233",
+  "nodes": [
+    {
+      "id": "bok68-233",
+      "label": "Vilhjálmur Helgason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok28-197",
+      "label": "Helgi Pálsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok44-210",
+      "label": "Kristbjörg Einarsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok55-45",
+      "label": "Páll Bergsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1801
+    }
+  ],
+  "links": [
+    {
+      "source": "bok28-197",
+      "target": "bok68-233",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-210",
+      "target": "bok68-233",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-45",
+      "target": "bok28-197",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "root_id": "bok56-215",
+  "nodes": [
+    {
+      "id": "bok56-215",
+      "label": "Rósa Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok62-206",
+      "label": "Sigurður Þorsteinsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok62-142",
+      "label": "Sigurður Sigurðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok62-143",
+      "label": "Sigurður Sigurðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok34-151",
+      "label": "Jóhann Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok62-152",
+      "label": "Sigurður Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok56-201",
+      "label": "Rósa Margrét Sigurðardóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok54-23",
+      "label": "Óli Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1868
+    }
+  ],
+  "links": [
+    {
+      "source": "bok56-215",
+      "target": "bok62-206",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok56-215",
+      "target": "bok62-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-215",
+      "target": "bok62-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-142",
+      "target": "bok34-151",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-142",
+      "target": "bok62-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-142",
+      "target": "bok56-201",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-142",
+      "target": "bok54-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-143",
+      "target": "bok34-151",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-143",
+      "target": "bok62-152",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-143",
+      "target": "bok56-201",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-143",
+      "target": "bok54-23",
+      "type": "parent_of"
+    }
+  ]
+}

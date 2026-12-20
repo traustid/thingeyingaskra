@@ -1,0 +1,86 @@
+{
+  "root_id": "bok59-123",
+  "nodes": [
+    {
+      "id": "bok59-123",
+      "label": "Sigríður Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok53-97",
+      "label": "Oddur Kristjánsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok64-77",
+      "label": "Sigurveig Oddsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1879
+    },
+    {
+      "id": "bok50-114",
+      "label": "Magnús Oddsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1881
+    },
+    {
+      "id": "bok48-138",
+      "label": "Kristján Oddsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1885
+    },
+    {
+      "id": "bok71-95",
+      "label": "Þorsteinn Oddsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1886
+    },
+    {
+      "id": "bok62-102",
+      "label": "Sigurður Oddsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1890
+    }
+  ],
+  "links": [
+    {
+      "source": "bok59-123",
+      "target": "bok53-97",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok59-123",
+      "target": "bok64-77",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-123",
+      "target": "bok50-114",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-123",
+      "target": "bok48-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-123",
+      "target": "bok71-95",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-123",
+      "target": "bok62-102",
+      "type": "parent_of"
+    }
+  ]
+}

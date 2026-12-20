@@ -1,0 +1,38 @@
+{
+  "root_id": "bok12-181",
+  "nodes": [
+    {
+      "id": "bok12-181",
+      "label": "Þorbjörg Elísabet Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok5-153",
+      "label": "Ástríður Vernharðsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok68-96",
+      "label": "Vernharður Þorkelsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1784
+    }
+  ],
+  "links": [
+    {
+      "source": "bok5-153",
+      "target": "bok12-181",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-96",
+      "target": "bok5-153",
+      "type": "parent_of"
+    }
+  ]
+}

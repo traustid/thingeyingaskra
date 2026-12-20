@@ -1,0 +1,86 @@
+{
+  "root_id": "bok11-120",
+  "nodes": [
+    {
+      "id": "bok11-120",
+      "label": "Einar Þórarinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok59-56",
+      "label": "Sigríður Oddsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok59-57",
+      "label": "Sigríður Oddsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok53-71",
+      "label": "Oddný Gunnþórunn Einarsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok68-225",
+      "label": "Vilhjálmur Óli Einarsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok69-187",
+      "label": "Þórarinn Vilhjálmur Óli Einarsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok19-265",
+      "label": "Guðrún Vilhelmína Einarsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1875
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-120",
+      "target": "bok59-56",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-120",
+      "target": "bok59-57",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok11-120",
+      "target": "bok53-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-120",
+      "target": "bok68-225",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-120",
+      "target": "bok69-187",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-120",
+      "target": "bok19-265",
+      "type": "parent_of"
+    }
+  ]
+}

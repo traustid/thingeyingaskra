@@ -1,0 +1,190 @@
+{
+  "root_id": "bok63-20",
+  "nodes": [
+    {
+      "id": "bok63-20",
+      "label": "Sigurgeir Friðfinnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok7-15",
+      "label": "Bergljót Jónasdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok13-135",
+      "label": "Friðfinnur Finnbogason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok20-132",
+      "label": "Guðrún Hrólfsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok36-40",
+      "label": "Jóhannes Friðfinnsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok13-40",
+      "label": "Finnbogi Sveinsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok30-220",
+      "label": "Hrólfur Pálsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok22-150",
+      "label": "Guðrún Ólafsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok53-238",
+      "label": "Ólafur Tómasson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1738
+    },
+    {
+      "id": "bok21-70",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1747
+    },
+    {
+      "id": "bok62-106",
+      "label": "Sigurður Ólafsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok41-80",
+      "label": "Jón Ólafsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok67-32",
+      "label": "Tómas Ólafsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok51-175",
+      "label": "Sigríður Margrét Sigurgeirsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1884
+    }
+  ],
+  "links": [
+    {
+      "source": "bok63-20",
+      "target": "bok7-15",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok13-135",
+      "target": "bok63-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-132",
+      "target": "bok63-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-135",
+      "target": "bok36-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-132",
+      "target": "bok36-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-40",
+      "target": "bok13-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-220",
+      "target": "bok20-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-150",
+      "target": "bok20-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-238",
+      "target": "bok22-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-70",
+      "target": "bok22-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-238",
+      "target": "bok62-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-238",
+      "target": "bok41-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-238",
+      "target": "bok67-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-70",
+      "target": "bok62-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-70",
+      "target": "bok41-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-70",
+      "target": "bok67-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-20",
+      "target": "bok51-175",
+      "type": "parent_of"
+    }
+  ]
+}

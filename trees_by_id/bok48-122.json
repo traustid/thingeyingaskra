@@ -1,0 +1,161 @@
+{
+  "root_id": "bok48-122",
+  "nodes": [
+    {
+      "id": "bok48-122",
+      "label": "Karl Kristján Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1877
+    },
+    {
+      "id": "bok47-121",
+      "label": "Jónína Kristjana Kristjánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok22-95",
+      "label": "Guðrún Kristjánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1879
+    },
+    {
+      "id": "bok48-215",
+      "label": "Kristján Þorkelsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok21-158",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok70-105",
+      "label": "Þorkell Magnússon",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok41-313",
+      "label": "Jón Vigfússon",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok32-271",
+      "label": "Ingveldur Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok59-211",
+      "label": "Sigríður Þorkelsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok45-175",
+      "label": "Kristín Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok32-15",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok44-263",
+      "label": "Kristbjörg Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1835
+    }
+  ],
+  "links": [
+    {
+      "source": "bok47-121",
+      "target": "bok48-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-121",
+      "target": "bok22-95",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-215",
+      "target": "bok47-121",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-158",
+      "target": "bok47-121",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-105",
+      "target": "bok48-215",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-313",
+      "target": "bok21-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-271",
+      "target": "bok21-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-105",
+      "target": "bok59-211",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-313",
+      "target": "bok45-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-313",
+      "target": "bok32-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-313",
+      "target": "bok44-263",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-271",
+      "target": "bok45-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-271",
+      "target": "bok32-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-271",
+      "target": "bok44-263",
+      "type": "parent_of"
+    }
+  ]
+}

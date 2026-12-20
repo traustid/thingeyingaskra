@@ -1,0 +1,137 @@
+{
+  "root_id": "bok57-198",
+  "nodes": [
+    {
+      "id": "bok57-198",
+      "label": "Sigmundur Ívarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok19-67",
+      "label": "Guðrún Árnadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok32-298",
+      "label": "Ívar Vigfússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1742
+    },
+    {
+      "id": "bok12-79",
+      "label": "Elín Sigmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1750
+    },
+    {
+      "id": "bok31-188",
+      "label": "Ingibjörg Ívarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok71-56",
+      "label": "Þorsteinn Ívarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok61-131",
+      "label": "Sigurður Ívarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok4-154",
+      "label": "Árni Sigmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok41-160",
+      "label": "Jón Sigmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok23-52",
+      "label": "Guðrún Sigmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1806
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-198",
+      "target": "bok19-67",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok32-298",
+      "target": "bok57-198",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-79",
+      "target": "bok57-198",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-298",
+      "target": "bok31-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-298",
+      "target": "bok71-56",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-298",
+      "target": "bok61-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-79",
+      "target": "bok31-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-79",
+      "target": "bok71-56",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-79",
+      "target": "bok61-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-198",
+      "target": "bok4-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-198",
+      "target": "bok41-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-198",
+      "target": "bok23-52",
+      "type": "parent_of"
+    }
+  ]
+}

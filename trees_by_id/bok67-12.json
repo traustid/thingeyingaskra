@@ -1,0 +1,38 @@
+{
+  "root_id": "bok67-12",
+  "nodes": [
+    {
+      "id": "bok67-12",
+      "label": "Tómas Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok45-137",
+      "label": "Kristín Hinriksdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok64-249",
+      "label": "Sólborg Tómasdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1809
+    }
+  ],
+  "links": [
+    {
+      "source": "bok67-12",
+      "target": "bok45-137",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok67-12",
+      "target": "bok64-249",
+      "type": "parent_of"
+    }
+  ]
+}

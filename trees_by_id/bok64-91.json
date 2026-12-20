@@ -1,0 +1,62 @@
+{
+  "root_id": "bok64-91",
+  "nodes": [
+    {
+      "id": "bok64-91",
+      "label": "Sigurveig Vigfúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok5-6",
+      "label": "Ása Ásbjörnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok57-168",
+      "label": "Sigfús Vigfússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok3-54",
+      "label": "Anna Vigfúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok3-49",
+      "label": "Anna Þorbjörg Vigfúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1875
+    }
+  ],
+  "links": [
+    {
+      "source": "bok5-6",
+      "target": "bok64-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-6",
+      "target": "bok57-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-6",
+      "target": "bok3-54",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-6",
+      "target": "bok3-49",
+      "type": "parent_of"
+    }
+  ]
+}

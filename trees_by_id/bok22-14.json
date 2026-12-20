@@ -1,0 +1,62 @@
+{
+  "root_id": "bok22-14",
+  "nodes": [
+    {
+      "id": "bok22-14",
+      "label": "Guðrún Halldóra Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok50-47",
+      "label": "Magnús Grímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok25-255",
+      "label": "Halldóra Sigríður Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok14-191",
+      "label": "Grímur Magnússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok63-258",
+      "label": "Sigurlaug Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1827
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-47",
+      "target": "bok22-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-47",
+      "target": "bok25-255",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-47",
+      "target": "bok14-191",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-47",
+      "target": "bok63-258",
+      "type": "parent_of"
+    }
+  ]
+}

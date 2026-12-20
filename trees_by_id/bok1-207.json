@@ -1,0 +1,50 @@
+{
+  "root_id": "bok1-207",
+  "nodes": [
+    {
+      "id": "bok1-207",
+      "label": "Aldís Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok53-166",
+      "label": "Ólafur Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok53-200",
+      "label": "Ólafur Ólafsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok9-82",
+      "label": "Björn Ólafsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1797
+    }
+  ],
+  "links": [
+    {
+      "source": "bok1-207",
+      "target": "bok53-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-166",
+      "target": "bok53-200",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-166",
+      "target": "bok9-82",
+      "type": "parent_of"
+    }
+  ]
+}

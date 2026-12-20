@@ -1,0 +1,62 @@
+{
+  "root_id": "bok31-12",
+  "nodes": [
+    {
+      "id": "bok31-12",
+      "label": "Illugi Helgason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1738
+    },
+    {
+      "id": "bok20-30",
+      "label": "Guðrún Grímsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1740
+    },
+    {
+      "id": "bok14-176",
+      "label": "Grímur Illugason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok28-158",
+      "label": "Helgi Illugason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok58-180",
+      "label": "Sigríður Illugadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1778
+    }
+  ],
+  "links": [
+    {
+      "source": "bok31-12",
+      "target": "bok20-30",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok31-12",
+      "target": "bok14-176",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-12",
+      "target": "bok28-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-12",
+      "target": "bok58-180",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok19-172",
+  "nodes": [
+    {
+      "id": "bok19-172",
+      "label": "Guðrún Brynjólfsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok7-158",
+      "label": "Bjarni Pálsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok55-47",
+      "label": "Páll Bjarnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok1-21",
+      "label": "Aðalbjörg Bjarnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1835
+    }
+  ],
+  "links": [
+    {
+      "source": "bok19-172",
+      "target": "bok7-158",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok19-172",
+      "target": "bok55-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-172",
+      "target": "bok1-21",
+      "type": "parent_of"
+    }
+  ]
+}

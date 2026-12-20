@@ -1,0 +1,98 @@
+{
+  "root_id": "bok16-125",
+  "nodes": [
+    {
+      "id": "bok16-125",
+      "label": "Guðmundur Andrésson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok32-277",
+      "label": "Ingveldur Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok8-59",
+      "label": "Björg Ingjaldsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1730
+    },
+    {
+      "id": "bok32-201",
+      "label": "Ingjaldur Andrésson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1752
+    },
+    {
+      "id": "bok3-154",
+      "label": "Arngrímur Andrésson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok31-87",
+      "label": "Ingibjörg Andrésdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok61-86",
+      "label": "Sigurður Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok13-30",
+      "label": "Finnbogi Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1797
+    }
+  ],
+  "links": [
+    {
+      "source": "bok16-125",
+      "target": "bok32-277",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok8-59",
+      "target": "bok16-125",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-59",
+      "target": "bok32-201",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-59",
+      "target": "bok3-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-59",
+      "target": "bok31-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-125",
+      "target": "bok61-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-125",
+      "target": "bok13-30",
+      "type": "parent_of"
+    }
+  ]
+}

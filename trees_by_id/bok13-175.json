@@ -1,0 +1,79 @@
+{
+  "root_id": "bok13-175",
+  "nodes": [
+    {
+      "id": "bok13-175",
+      "label": "Friðný Friðriksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok13-179",
+      "label": "Friðrik Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok18-42",
+      "label": "Guðný Björnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok60-223",
+      "label": "Sigurbjörn Friðriksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok4-158",
+      "label": "Árni Sigurðsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1756
+    },
+    {
+      "id": "bok59-224",
+      "label": "Sigríður Þorsteinsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1765
+    }
+  ],
+  "links": [
+    {
+      "source": "bok13-179",
+      "target": "bok13-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-42",
+      "target": "bok13-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-179",
+      "target": "bok60-223",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-42",
+      "target": "bok60-223",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-158",
+      "target": "bok13-179",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-224",
+      "target": "bok13-179",
+      "type": "parent_of"
+    }
+  ]
+}

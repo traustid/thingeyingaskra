@@ -1,0 +1,38 @@
+{
+  "root_id": "bok39-36",
+  "nodes": [
+    {
+      "id": "bok39-36",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok3-112",
+      "label": "Arnfríður Benediktsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok59-215",
+      "label": "Sigríður Þorláksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1745
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-36",
+      "target": "bok3-112",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok59-215",
+      "target": "bok39-36",
+      "type": "parent_of"
+    }
+  ]
+}

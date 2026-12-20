@@ -1,0 +1,86 @@
+{
+  "root_id": "bok38-108",
+  "nodes": [
+    {
+      "id": "bok38-108",
+      "label": "Jón Hallgrímsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok32-146",
+      "label": "Ingibjörg Steinsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok36-119",
+      "label": "Jóhannes Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok16-30",
+      "label": "Guðlaug Jóhannesdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok6-171",
+      "label": "Benedikt Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok15-225",
+      "label": "Guðjón Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok28-163",
+      "label": "Helgi Jóhannesson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1857
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-108",
+      "target": "bok32-146",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok38-108",
+      "target": "bok36-119",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-119",
+      "target": "bok16-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-119",
+      "target": "bok6-171",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-119",
+      "target": "bok15-225",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-119",
+      "target": "bok28-163",
+      "type": "parent_of"
+    }
+  ]
+}

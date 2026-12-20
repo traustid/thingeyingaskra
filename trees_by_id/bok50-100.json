@@ -1,0 +1,38 @@
+{
+  "root_id": "bok50-100",
+  "nodes": [
+    {
+      "id": "bok50-100",
+      "label": "Magnús Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok56-40",
+      "label": "Ragnhildur Magnúsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok13-233",
+      "label": "Friðrika Magnúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1841
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-100",
+      "target": "bok56-40",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok50-100",
+      "target": "bok13-233",
+      "type": "parent_of"
+    }
+  ]
+}

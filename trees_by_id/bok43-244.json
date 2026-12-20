@@ -1,0 +1,188 @@
+{
+  "root_id": "bok43-244",
+  "nodes": [
+    {
+      "id": "bok43-244",
+      "label": "Guðni Jörgen Þorbergsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1900
+    },
+    {
+      "id": "bok69-11",
+      "label": "Þorbergur Davíðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok64-67",
+      "label": "Sigurveig Jónína Jónatansdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok29-56",
+      "label": "Herdís Þorbergsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1891
+    },
+    {
+      "id": "bok24-11",
+      "label": "Guðrún Jónína Þorbergsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok72-112",
+      "label": "Kristín Þuríður Þorbergsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok5-162",
+      "label": "Ásvaldur Þorbergsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1898
+    },
+    {
+      "id": "bok10-30",
+      "label": "Davíð Daníelsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok47-24",
+      "label": "Kristjana Björnsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok10-19",
+      "label": "Daníel Jónsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok31-134",
+      "label": "Ingibjörg Eiríksdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok11-25",
+      "label": "Einar Daníelsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok10-9",
+      "label": "Dankbjörg Daníelsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1829
+    }
+  ],
+  "links": [
+    {
+      "source": "bok69-11",
+      "target": "bok43-244",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-67",
+      "target": "bok43-244",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-11",
+      "target": "bok29-56",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-11",
+      "target": "bok24-11",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-11",
+      "target": "bok72-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-11",
+      "target": "bok5-162",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-67",
+      "target": "bok29-56",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-67",
+      "target": "bok24-11",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-67",
+      "target": "bok72-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-67",
+      "target": "bok5-162",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-30",
+      "target": "bok69-11",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-24",
+      "target": "bok69-11",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-19",
+      "target": "bok10-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-134",
+      "target": "bok10-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-19",
+      "target": "bok11-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-19",
+      "target": "bok10-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-134",
+      "target": "bok11-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-134",
+      "target": "bok10-9",
+      "type": "parent_of"
+    }
+  ]
+}

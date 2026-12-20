@@ -1,0 +1,62 @@
+{
+  "root_id": "bok64-107",
+  "nodes": [
+    {
+      "id": "bok64-107",
+      "label": "Sigvaldi Magnússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok68-16",
+      "label": "Valgerður Björnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok9-97",
+      "label": "Björn Sigvaldason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok57-177",
+      "label": "Siggeir Sigvaldason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok25-263",
+      "label": "Halldóra Sigvaldadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1856
+    }
+  ],
+  "links": [
+    {
+      "source": "bok64-107",
+      "target": "bok68-16",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok64-107",
+      "target": "bok9-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-107",
+      "target": "bok57-177",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-107",
+      "target": "bok25-263",
+      "type": "parent_of"
+    }
+  ]
+}

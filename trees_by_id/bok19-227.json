@@ -1,0 +1,86 @@
+{
+  "root_id": "bok19-227",
+  "nodes": [
+    {
+      "id": "bok19-227",
+      "label": "Guðrún Engilbertsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok27-8",
+      "label": "Helga Andrésdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1731
+    },
+    {
+      "id": "bok19-142",
+      "label": "Guðrún Björnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok3-97",
+      "label": "Arnbjörg Einarsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok11-17",
+      "label": "Einar Ásmundsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok25-137",
+      "label": "Halldóra Ásmundsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok2-12",
+      "label": "Anna Ásmundsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1833
+    }
+  ],
+  "links": [
+    {
+      "source": "bok27-8",
+      "target": "bok19-227",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-227",
+      "target": "bok19-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-142",
+      "target": "bok3-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-142",
+      "target": "bok11-17",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-142",
+      "target": "bok25-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-142",
+      "target": "bok2-12",
+      "type": "parent_of"
+    }
+  ]
+}

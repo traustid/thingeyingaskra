@@ -1,0 +1,96 @@
+{
+  "root_id": "bok47-69",
+  "nodes": [
+    {
+      "id": "bok47-69",
+      "label": "Kristjana Karólína Jóhannesdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok36-169",
+      "label": "Jóhannes Ólafsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok58-302",
+      "label": "Sigríður Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok26-239",
+      "label": "Haraldur Valdimar Jóhannesson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok43-68",
+      "label": "Jónína Sigurbjörg Jóhannesdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok37-64",
+      "label": "Jón Ásmundsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok5-10",
+      "label": "Ása Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1805
+    }
+  ],
+  "links": [
+    {
+      "source": "bok36-169",
+      "target": "bok47-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-302",
+      "target": "bok47-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-169",
+      "target": "bok26-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-169",
+      "target": "bok43-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-302",
+      "target": "bok26-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-302",
+      "target": "bok43-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-64",
+      "target": "bok58-302",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-10",
+      "target": "bok58-302",
+      "type": "parent_of"
+    }
+  ]
+}

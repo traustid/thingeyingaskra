@@ -1,0 +1,110 @@
+{
+  "root_id": "bok57-44",
+  "nodes": [
+    {
+      "id": "bok57-44",
+      "label": "Sesselja Finnbogadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok34-82",
+      "label": "Jóhann Hrólfsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok13-40",
+      "label": "Finnbogi Sveinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok55-53",
+      "label": "Páll Finnbogason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok13-135",
+      "label": "Friðfinnur Finnbogason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok37-190",
+      "label": "Jón Finnbogason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok58-214",
+      "label": "Sigríður Jóhannesdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok34-88",
+      "label": "Jóhann Jóhannsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok14-199",
+      "label": "Jóhann Geir Jóhannsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1882
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-44",
+      "target": "bok34-82",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok13-40",
+      "target": "bok57-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-40",
+      "target": "bok55-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-40",
+      "target": "bok13-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-40",
+      "target": "bok37-190",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-44",
+      "target": "bok58-214",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-44",
+      "target": "bok34-88",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-88",
+      "target": "bok14-199",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok41-81",
+  "nodes": [
+    {
+      "id": "bok41-81",
+      "label": "Jón Ólafsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok60-115",
+      "label": "Sigurbjörg Halldórsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok18-164",
+      "label": "Guðný Kristbjörg Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok57-239",
+      "label": "Signý Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok57-240",
+      "label": "Signý Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1874
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-81",
+      "target": "bok60-115",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok41-81",
+      "target": "bok18-164",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-81",
+      "target": "bok57-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-81",
+      "target": "bok57-240",
+      "type": "parent_of"
+    }
+  ]
+}

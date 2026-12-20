@@ -1,0 +1,38 @@
+{
+  "root_id": "bok55-222",
+  "nodes": [
+    {
+      "id": "bok55-222",
+      "label": "Pétur Pétursson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok29-35",
+      "label": "Herdís Hannesdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok60-170",
+      "label": "Sigurbjörg Pétursdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1832
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-222",
+      "target": "bok29-35",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok55-222",
+      "target": "bok60-170",
+      "type": "parent_of"
+    }
+  ]
+}

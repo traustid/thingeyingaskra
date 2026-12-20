@@ -1,0 +1,62 @@
+{
+  "root_id": "bok71-113",
+  "nodes": [
+    {
+      "id": "bok71-113",
+      "label": "Þorsteinn Snorrason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok64-61",
+      "label": "Sigurveig Jóhannesdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok46-76",
+      "label": "Kristín Þorsteinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok35-170",
+      "label": "Jóhanna Þorsteinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok64-168",
+      "label": "Guðrún Snjólaug Þorsteinsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1874
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-113",
+      "target": "bok64-61",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok71-113",
+      "target": "bok46-76",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-113",
+      "target": "bok35-170",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-113",
+      "target": "bok64-168",
+      "type": "parent_of"
+    }
+  ]
+}

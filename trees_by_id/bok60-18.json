@@ -1,0 +1,72 @@
+{
+  "root_id": "bok60-18",
+  "nodes": [
+    {
+      "id": "bok60-18",
+      "label": "Sigtryggur Davíðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1887
+    },
+    {
+      "id": "bok10-34",
+      "label": "Davíð Davíðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok23-106",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok57-179",
+      "label": "Sigmar Davíðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1885
+    },
+    {
+      "id": "bok67-63",
+      "label": "Tryggvi Davíðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1887
+    }
+  ],
+  "links": [
+    {
+      "source": "bok10-34",
+      "target": "bok60-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-106",
+      "target": "bok60-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-34",
+      "target": "bok57-179",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-34",
+      "target": "bok67-63",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-106",
+      "target": "bok57-179",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-106",
+      "target": "bok67-63",
+      "type": "parent_of"
+    }
+  ]
+}

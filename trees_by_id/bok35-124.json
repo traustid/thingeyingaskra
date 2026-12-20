@@ -1,0 +1,127 @@
+{
+  "root_id": "bok35-124",
+  "nodes": [
+    {
+      "id": "bok35-124",
+      "label": "Jóhanna Nímadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1885
+    },
+    {
+      "id": "bok1-36",
+      "label": "Aðalbjörg Guðmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok69-17",
+      "label": "Þorbergur Aðalbjörn Númason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok28-26",
+      "label": "Helga Númadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1883
+    },
+    {
+      "id": "bok56-206",
+      "label": "Rósa Níelsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1888
+    },
+    {
+      "id": "bok17-128",
+      "label": "Guðmundur Þórðarson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok21-157",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok70-193",
+      "label": "Þórður Jónsson.",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok64-326",
+      "label": "Sólveig Vigfúsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok72-122",
+      "label": "Þuríður Þórðardóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1809
+    }
+  ],
+  "links": [
+    {
+      "source": "bok1-36",
+      "target": "bok35-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-36",
+      "target": "bok69-17",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-36",
+      "target": "bok28-26",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-36",
+      "target": "bok56-206",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-128",
+      "target": "bok1-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-157",
+      "target": "bok1-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-193",
+      "target": "bok17-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-326",
+      "target": "bok17-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-193",
+      "target": "bok72-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-326",
+      "target": "bok72-122",
+      "type": "parent_of"
+    }
+  ]
+}

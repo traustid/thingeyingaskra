@@ -1,0 +1,74 @@
+{
+  "root_id": "bok1-102",
+  "nodes": [
+    {
+      "id": "bok1-102",
+      "label": "Aðalbjörg Sveinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok41-273",
+      "label": "Jón Þorsteinsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok69-139",
+      "label": "Þóra Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok71-87",
+      "label": "Þorsteinn Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1879
+    },
+    {
+      "id": "bok47-91",
+      "label": "Kristjana Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1881
+    },
+    {
+      "id": "bok52-205",
+      "label": "Matthildur Ingibjörg Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1883
+    }
+  ],
+  "links": [
+    {
+      "source": "bok1-102",
+      "target": "bok41-273",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok1-102",
+      "target": "bok69-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-102",
+      "target": "bok71-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-102",
+      "target": "bok47-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-102",
+      "target": "bok52-205",
+      "type": "parent_of"
+    }
+  ]
+}

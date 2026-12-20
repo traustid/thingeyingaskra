@@ -1,0 +1,50 @@
+{
+  "root_id": "bok44-306",
+  "nodes": [
+    {
+      "id": "bok44-306",
+      "label": "Kristbjörg Tómasdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok67-42",
+      "label": "Tómas Tómasson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok4-189",
+      "label": "Árni Tómasson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok7-177",
+      "label": "Bjarni Tómasson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1803
+    }
+  ],
+  "links": [
+    {
+      "source": "bok67-42",
+      "target": "bok44-306",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok67-42",
+      "target": "bok4-189",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok67-42",
+      "target": "bok7-177",
+      "type": "parent_of"
+    }
+  ]
+}

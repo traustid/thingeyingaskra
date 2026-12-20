@@ -1,0 +1,38 @@
+{
+  "root_id": "bok46-165",
+  "nodes": [
+    {
+      "id": "bok46-165",
+      "label": "Kristján Brynjólfsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok19-52",
+      "label": "Guðrún Andrésdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok43-219",
+      "label": "Júlíana Steinunn Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1851
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-165",
+      "target": "bok19-52",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok46-165",
+      "target": "bok43-219",
+      "type": "parent_of"
+    }
+  ]
+}

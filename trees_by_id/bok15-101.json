@@ -1,0 +1,103 @@
+{
+  "root_id": "bok15-101",
+  "nodes": [
+    {
+      "id": "bok15-101",
+      "label": "Guðbjörg Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok29-134",
+      "label": "Hjálmar Magnússon",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok26-67",
+      "label": "Hallgrímur Gíslason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok18-200",
+      "label": "Guðný Kristjánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok35-132",
+      "label": "Petrea Jóhanna Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok48-195",
+      "label": "Kristján Stefánsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok35-81",
+      "label": "Jóhanna Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok34-21",
+      "label": "Jóel Friðgeir Hjálmarsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok15-101",
+      "target": "bok29-134",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok26-67",
+      "target": "bok15-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-200",
+      "target": "bok15-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-67",
+      "target": "bok35-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-200",
+      "target": "bok35-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok48-195",
+      "target": "bok18-200",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-81",
+      "target": "bok18-200",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-101",
+      "target": "bok34-21",
+      "type": "parent_of"
+    }
+  ]
+}

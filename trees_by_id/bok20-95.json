@@ -1,0 +1,89 @@
+{
+  "root_id": "bok20-95",
+  "nodes": [
+    {
+      "id": "bok20-95",
+      "label": "Guðrún Halldórsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1783
+    },
+    {
+      "id": "bok25-129",
+      "label": "Halldór Þórðarson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1749
+    },
+    {
+      "id": "bok19-72",
+      "label": "Guðrún Árnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok4-66",
+      "label": "Árni Halldórsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1785
+    },
+    {
+      "id": "bok26-74",
+      "label": "Hallgrímur Halldórsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok42-265",
+      "label": "Jónatan Halldórsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1794
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-129",
+      "target": "bok20-95",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-72",
+      "target": "bok20-95",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-129",
+      "target": "bok4-66",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-129",
+      "target": "bok26-74",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-129",
+      "target": "bok42-265",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-72",
+      "target": "bok4-66",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-72",
+      "target": "bok26-74",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-72",
+      "target": "bok42-265",
+      "type": "parent_of"
+    }
+  ]
+}

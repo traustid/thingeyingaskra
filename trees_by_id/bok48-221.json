@@ -1,0 +1,38 @@
+{
+  "root_id": "bok48-221",
+  "nodes": [
+    {
+      "id": "bok48-221",
+      "label": "Kristján Þorsteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok69-90",
+      "label": "Þorbjörg Þórarinsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok26-121",
+      "label": "Hallgrímur Kristjánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1818
+    }
+  ],
+  "links": [
+    {
+      "source": "bok48-221",
+      "target": "bok69-90",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok48-221",
+      "target": "bok26-121",
+      "type": "parent_of"
+    }
+  ]
+}

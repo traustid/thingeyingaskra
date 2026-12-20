@@ -1,0 +1,62 @@
+{
+  "root_id": "bok60-82",
+  "nodes": [
+    {
+      "id": "bok60-82",
+      "label": "Sigurbjörg Eyjólfsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok58-12",
+      "label": "Sigríður Aradóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok2-30",
+      "label": "Anna Eyjólfsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok72-25",
+      "label": "Þuríður Eyjólfsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok61-70",
+      "label": "Sigurður Eyjólfsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1827
+    }
+  ],
+  "links": [
+    {
+      "source": "bok58-12",
+      "target": "bok60-82",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-12",
+      "target": "bok2-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-12",
+      "target": "bok72-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-12",
+      "target": "bok61-70",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok54-71",
+  "nodes": [
+    {
+      "id": "bok54-71",
+      "label": "Ólöf Daníelsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok10-15",
+      "label": "Daníel Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok51-116",
+      "label": "Margrét Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok20-90",
+      "label": "Guðrún Halldórsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1734
+    },
+    {
+      "id": "bok45-11",
+      "label": "Kristín Andrésdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1739
+    }
+  ],
+  "links": [
+    {
+      "source": "bok10-15",
+      "target": "bok54-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-116",
+      "target": "bok54-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-90",
+      "target": "bok10-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-11",
+      "target": "bok51-116",
+      "type": "parent_of"
+    }
+  ]
+}

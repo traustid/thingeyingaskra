@@ -1,0 +1,86 @@
+{
+  "root_id": "bok38-88",
+  "nodes": [
+    {
+      "id": "bok38-88",
+      "label": "Jón Halldórsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok31-141",
+      "label": "Ingibjörg Erlendsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok56-38",
+      "label": "Ragnhildur Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok63-281",
+      "label": "Sigurlína Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok62-54",
+      "label": "Sigurður Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok10-171",
+      "label": "Jóhann Egill Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok1-127",
+      "label": "Aðalgeir Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1897
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-88",
+      "target": "bok31-141",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok38-88",
+      "target": "bok56-38",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-88",
+      "target": "bok63-281",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-88",
+      "target": "bok62-54",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-54",
+      "target": "bok10-171",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-54",
+      "target": "bok1-127",
+      "type": "parent_of"
+    }
+  ]
+}

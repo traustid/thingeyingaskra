@@ -1,0 +1,38 @@
+{
+  "root_id": "bok23-129",
+  "nodes": [
+    {
+      "id": "bok23-129",
+      "label": "Guðrún Sólveig Sölvadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok50-126",
+      "label": "Magnús Sigurðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok65-191",
+      "label": "Sölvi Steinarr Magnússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1894
+    }
+  ],
+  "links": [
+    {
+      "source": "bok23-129",
+      "target": "bok50-126",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok23-129",
+      "target": "bok65-191",
+      "type": "parent_of"
+    }
+  ]
+}

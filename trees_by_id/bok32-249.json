@@ -1,0 +1,86 @@
+{
+  "root_id": "bok32-249",
+  "nodes": [
+    {
+      "id": "bok32-249",
+      "label": "Ingunn Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok70-76",
+      "label": "Þorgrímur Þorgrímsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok59-208",
+      "label": "Sigríður Þorgrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok46-70",
+      "label": "Kristín Þorgrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok24-28",
+      "label": "Guðrún Þorgrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok59-94",
+      "label": "Sigríður Sigmundsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok23-54",
+      "label": "Guðrún Sigmundsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1851
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-249",
+      "target": "bok70-76",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok32-249",
+      "target": "bok59-208",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-249",
+      "target": "bok46-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-249",
+      "target": "bok24-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-70",
+      "target": "bok59-94",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-70",
+      "target": "bok23-54",
+      "type": "parent_of"
+    }
+  ]
+}

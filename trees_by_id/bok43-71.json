@@ -1,0 +1,62 @@
+{
+  "root_id": "bok43-71",
+  "nodes": [
+    {
+      "id": "bok43-71",
+      "label": "Jónína Jóhannesdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok22-37",
+      "label": "Guðrún Jóhannesdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok39-197",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok51-79",
+      "label": "Margrét Jóhannesdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok2-75",
+      "label": "Anna Jóhannesdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1851
+    }
+  ],
+  "links": [
+    {
+      "source": "bok22-37",
+      "target": "bok43-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-37",
+      "target": "bok39-197",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-37",
+      "target": "bok51-79",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-37",
+      "target": "bok2-75",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "root_id": "bok61-37",
+  "nodes": [
+    {
+      "id": "bok61-37",
+      "label": "Sigurður Bjarnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok65-120",
+      "label": "Stefán Sigurðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok19-33",
+      "label": "Guðríður Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok9-101",
+      "label": "Björn Stefánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok59-159",
+      "label": "Sigríður Stefánsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok18-138",
+      "label": "Guðný Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok4-103",
+      "label": "Árni Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok51-134",
+      "label": "Margrét Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok64-97",
+      "label": "Sigurvin Marinó Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1900
+    }
+  ],
+  "links": [
+    {
+      "source": "bok61-37",
+      "target": "bok65-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-37",
+      "target": "bok19-33",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-120",
+      "target": "bok9-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-120",
+      "target": "bok59-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-33",
+      "target": "bok18-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-33",
+      "target": "bok4-103",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-33",
+      "target": "bok51-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-33",
+      "target": "bok64-97",
+      "type": "parent_of"
+    }
+  ]
+}

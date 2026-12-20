@@ -1,0 +1,55 @@
+{
+  "root_id": "bok34-45",
+  "nodes": [
+    {
+      "id": "bok34-45",
+      "label": "Jóhann Árni Helgason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok28-118",
+      "label": "Helgi Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok64-292",
+      "label": "Sólveig Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok57-59",
+      "label": "Sesselja Helgadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1845
+    }
+  ],
+  "links": [
+    {
+      "source": "bok28-118",
+      "target": "bok34-45",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-292",
+      "target": "bok34-45",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-118",
+      "target": "bok57-59",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-292",
+      "target": "bok57-59",
+      "type": "parent_of"
+    }
+  ]
+}

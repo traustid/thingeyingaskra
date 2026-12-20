@@ -1,0 +1,74 @@
+{
+  "root_id": "bok27-120",
+  "nodes": [
+    {
+      "id": "bok27-120",
+      "label": "Helga Jónatansdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok65-200",
+      "label": "Steingrímur Bjarnason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok63-74",
+      "label": "Sigurhanna Steingrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok18-166",
+      "label": "Guðný Kristín Steingrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok47-142",
+      "label": "Kristjana Sigurbjörg Steingrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok7-68",
+      "label": "Bjarney Guðrún Steingrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok27-120",
+      "target": "bok65-200",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok27-120",
+      "target": "bok63-74",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-120",
+      "target": "bok18-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-120",
+      "target": "bok47-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-120",
+      "target": "bok7-68",
+      "type": "parent_of"
+    }
+  ]
+}

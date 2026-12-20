@@ -1,0 +1,106 @@
+{
+  "root_id": "bok65-21",
+  "nodes": [
+    {
+      "id": "bok65-21",
+      "label": "Stefán Bjarnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok7-163",
+      "label": "Bjarni Rafnsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok18-215",
+      "label": "Guðný Stefánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok8-139",
+      "label": "Björn Bjarnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok24-87",
+      "label": "Gunnar Bjarnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok69-98",
+      "label": "Þóra Sigríður Bjarnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok35-10",
+      "label": "Jóhanna Bjarnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1838
+    }
+  ],
+  "links": [
+    {
+      "source": "bok7-163",
+      "target": "bok65-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-215",
+      "target": "bok65-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-163",
+      "target": "bok8-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-163",
+      "target": "bok24-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-163",
+      "target": "bok69-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-163",
+      "target": "bok35-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-215",
+      "target": "bok8-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-215",
+      "target": "bok24-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-215",
+      "target": "bok69-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-215",
+      "target": "bok35-10",
+      "type": "parent_of"
+    }
+  ]
+}

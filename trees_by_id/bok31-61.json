@@ -1,0 +1,144 @@
+{
+  "root_id": "bok31-61",
+  "nodes": [
+    {
+      "id": "bok31-61",
+      "label": "Indriði Ólafsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok30-92",
+      "label": "Hólmfríður Jónasdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok63-175",
+      "label": "Sigurlaug Guðlaugsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok53-197",
+      "label": "Ólafur Ólafsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok22-136",
+      "label": "Guðrún Oddsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok53-201",
+      "label": "Ólafur Ólafsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok53-101",
+      "label": "Oddur Ólafsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok58-183",
+      "label": "Sigríður Indriðadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok30-142",
+      "label": "Hólmfríður Magnúsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok63-260",
+      "label": "Sigurlaug Magnúsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok64-76",
+      "label": "Sigurveig Magnúsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1857
+    }
+  ],
+  "links": [
+    {
+      "source": "bok31-61",
+      "target": "bok30-92",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok31-61",
+      "target": "bok63-175",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok53-197",
+      "target": "bok31-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-136",
+      "target": "bok31-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-197",
+      "target": "bok53-201",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-197",
+      "target": "bok53-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-136",
+      "target": "bok53-201",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-136",
+      "target": "bok53-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-61",
+      "target": "bok58-183",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-183",
+      "target": "bok30-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-183",
+      "target": "bok63-260",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-183",
+      "target": "bok64-76",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "root_id": "bok12-210",
+  "nodes": [
+    {
+      "id": "bok12-210",
+      "label": "Engilbjörg Andrésdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok40-21",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok1-235",
+      "label": "Andrés Eiríksson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok26-9",
+      "label": "Hallfríður Bessadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok45-10",
+      "label": "Kristín Andrésdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok1-14",
+      "label": "Aðalbjörg Andrésdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok7-63",
+      "label": "Bessi Sigurðsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok70-283",
+      "label": "Þórlaug Gunnarsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok13-10",
+      "label": "Fanný Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok40-112",
+      "label": "Jón Reinholt Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok14-6",
+      "label": "Andrés Geir Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok45-181",
+      "label": "Kristín Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1865
+    }
+  ],
+  "links": [
+    {
+      "source": "bok12-210",
+      "target": "bok40-21",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok1-235",
+      "target": "bok12-210",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-9",
+      "target": "bok12-210",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-235",
+      "target": "bok45-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-235",
+      "target": "bok1-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-9",
+      "target": "bok45-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-9",
+      "target": "bok1-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-63",
+      "target": "bok26-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-283",
+      "target": "bok26-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-210",
+      "target": "bok13-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-210",
+      "target": "bok40-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-210",
+      "target": "bok14-6",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-210",
+      "target": "bok45-181",
+      "type": "parent_of"
+    }
+  ]
+}

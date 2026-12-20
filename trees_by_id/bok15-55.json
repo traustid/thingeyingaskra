@@ -1,0 +1,50 @@
+{
+  "root_id": "bok15-55",
+  "nodes": [
+    {
+      "id": "bok15-55",
+      "label": "Guðbjörg Hannesdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok17-118",
+      "label": "Guðmundur Stefánsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok65-51",
+      "label": "Stefán Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok63-186",
+      "label": "Sigurlaug Einara Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1862
+    }
+  ],
+  "links": [
+    {
+      "source": "bok15-55",
+      "target": "bok17-118",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok15-55",
+      "target": "bok65-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-55",
+      "target": "bok63-186",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok21-55",
+  "nodes": [
+    {
+      "id": "bok21-55",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok44-23",
+      "label": "Karítas Pétursdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok25-213",
+      "label": "Halldóra Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok7-141",
+      "label": "Bjarni Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1805
+    }
+  ],
+  "links": [
+    {
+      "source": "bok44-23",
+      "target": "bok21-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-23",
+      "target": "bok25-213",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-23",
+      "target": "bok7-141",
+      "type": "parent_of"
+    }
+  ]
+}

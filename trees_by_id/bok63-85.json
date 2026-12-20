@@ -1,0 +1,50 @@
+{
+  "root_id": "bok63-85",
+  "nodes": [
+    {
+      "id": "bok63-85",
+      "label": "Sigurjón Björnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok45-76",
+      "label": "Sigríður Kristín Einarsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok41-218",
+      "label": "Jón Sigurjónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1880
+    },
+    {
+      "id": "bok54-166",
+      "label": "Ólöf Jakobína Sigurjónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1884
+    }
+  ],
+  "links": [
+    {
+      "source": "bok63-85",
+      "target": "bok45-76",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok63-85",
+      "target": "bok41-218",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-85",
+      "target": "bok54-166",
+      "type": "parent_of"
+    }
+  ]
+}

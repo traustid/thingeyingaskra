@@ -1,0 +1,38 @@
+{
+  "root_id": "bok67-13",
+  "nodes": [
+    {
+      "id": "bok67-13",
+      "label": "Tómas (Björnsson) Bech",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1762
+    },
+    {
+      "id": "bok9-119",
+      "label": "Björn Tómasson Bech",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok65-324",
+      "label": "Steinunn Tómasdóttir Bech",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1804
+    }
+  ],
+  "links": [
+    {
+      "source": "bok67-13",
+      "target": "bok9-119",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok67-13",
+      "target": "bok65-324",
+      "type": "parent_of"
+    }
+  ]
+}

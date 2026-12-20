@@ -1,0 +1,50 @@
+{
+  "root_id": "bok15-217",
+  "nodes": [
+    {
+      "id": "bok15-217",
+      "label": "Guðjón Grímsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok14-156",
+      "label": "Grímur Bjarnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok20-131",
+      "label": "Guðrún Hrólfsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok30-221",
+      "label": "Hrólfur Þórðarson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1754
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-156",
+      "target": "bok15-217",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-131",
+      "target": "bok15-217",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-221",
+      "target": "bok20-131",
+      "type": "parent_of"
+    }
+  ]
+}

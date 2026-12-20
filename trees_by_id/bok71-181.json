@@ -1,0 +1,50 @@
+{
+  "root_id": "bok71-181",
+  "nodes": [
+    {
+      "id": "bok71-181",
+      "label": "Þórunn Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1782
+    },
+    {
+      "id": "bok41-200",
+      "label": "Jón Sigurðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok39-89",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1744
+    },
+    {
+      "id": "bok39-122",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1778
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-181",
+      "target": "bok41-200",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-89",
+      "target": "bok71-181",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-89",
+      "target": "bok39-122",
+      "type": "parent_of"
+    }
+  ]
+}

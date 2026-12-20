@@ -1,0 +1,50 @@
+{
+  "root_id": "bok53-199",
+  "nodes": [
+    {
+      "id": "bok53-199",
+      "label": "Ólafur Ólafsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok23-44",
+      "label": "Guðrún Rafnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok52-116",
+      "label": "María Ólafsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok16-118",
+      "label": "Guðleif Ólafsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1797
+    }
+  ],
+  "links": [
+    {
+      "source": "bok23-44",
+      "target": "bok53-199",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-44",
+      "target": "bok52-116",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-44",
+      "target": "bok16-118",
+      "type": "parent_of"
+    }
+  ]
+}

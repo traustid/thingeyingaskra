@@ -1,0 +1,38 @@
+{
+  "root_id": "bok65-70",
+  "nodes": [
+    {
+      "id": "bok65-70",
+      "label": "Stefán Jakobsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok59-39",
+      "label": "Sigríður Magnúsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok3-8",
+      "label": "Anna Guðrún Stefánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1842
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-70",
+      "target": "bok59-39",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok65-70",
+      "target": "bok3-8",
+      "type": "parent_of"
+    }
+  ]
+}

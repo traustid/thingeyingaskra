@@ -1,0 +1,38 @@
+{
+  "root_id": "bok44-204",
+  "nodes": [
+    {
+      "id": "bok44-204",
+      "label": "Kristbjörg Bjarnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok25-58",
+      "label": "Halldór Halldórsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok16-50",
+      "label": "Guðlaug Ólafsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1764
+    }
+  ],
+  "links": [
+    {
+      "source": "bok44-204",
+      "target": "bok25-58",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok16-50",
+      "target": "bok44-204",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "root_id": "bok15-137",
+  "nodes": [
+    {
+      "id": "bok15-137",
+      "label": "Guðfinna Daníelsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok41-89",
+      "label": "Jón Ólafsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok10-23",
+      "label": "Daniel Sveinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok13-62",
+      "label": "Freygerður Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok37-130",
+      "label": "Jón Daníelsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok66-123",
+      "label": "Sveinn Brandsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1741
+    },
+    {
+      "id": "bok23-48",
+      "label": "Guðrún Runólfsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1758
+    },
+    {
+      "id": "bok21-7",
+      "label": "Guðrún Freygærður Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok45-198",
+      "label": "Kristín Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1849
+    }
+  ],
+  "links": [
+    {
+      "source": "bok15-137",
+      "target": "bok41-89",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok10-23",
+      "target": "bok15-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-62",
+      "target": "bok15-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-23",
+      "target": "bok37-130",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-62",
+      "target": "bok37-130",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-123",
+      "target": "bok10-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-48",
+      "target": "bok10-23",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-137",
+      "target": "bok21-7",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-137",
+      "target": "bok45-198",
+      "type": "parent_of"
+    }
+  ]
+}

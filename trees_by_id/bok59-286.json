@@ -1,0 +1,72 @@
+{
+  "root_id": "bok59-286",
+  "nodes": [
+    {
+      "id": "bok59-286",
+      "label": "Sigrún Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok62-52",
+      "label": "Sigurður Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok23-23",
+      "label": "Guðrún Metta Sveinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok47-151",
+      "label": "Kristjana Sigurðardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok64-43",
+      "label": "Sigursveinn Sigurðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok62-52",
+      "target": "bok59-286",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-23",
+      "target": "bok59-286",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-52",
+      "target": "bok47-151",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-52",
+      "target": "bok64-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-23",
+      "target": "bok47-151",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-23",
+      "target": "bok64-43",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "root_id": "bok53-150",
+  "nodes": [
+    {
+      "id": "bok53-150",
+      "label": "Ólafur Gunnarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok53-149",
+      "label": "Ólafur Gunnar Gunnarsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok3-19",
+      "label": "Anna Petrea Pétursdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok6-44",
+      "label": "Baldvin Gunnarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok24-126",
+      "label": "Gunnar Ólafsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok54-141",
+      "label": "Ólöf Magnúsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok53-231",
+      "label": "Ólafur Þorleifsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok70-162",
+      "label": "Þorleifur Ólafsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1806
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-149",
+      "target": "bok53-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-19",
+      "target": "bok53-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-149",
+      "target": "bok6-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-19",
+      "target": "bok6-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-126",
+      "target": "bok53-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-141",
+      "target": "bok53-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-231",
+      "target": "bok24-126",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-231",
+      "target": "bok70-162",
+      "type": "parent_of"
+    }
+  ]
+}

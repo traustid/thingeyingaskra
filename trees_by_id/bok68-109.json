@@ -1,0 +1,72 @@
+{
+  "root_id": "bok68-109",
+  "nodes": [
+    {
+      "id": "bok68-109",
+      "label": "Vigdís (Flóventsdóttir)",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok13-54",
+      "label": "Flóvent Þorsteinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok15-23",
+      "label": "Guðbjörg Árnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok58-95",
+      "label": "Sigríður Flóventsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok19-240",
+      "label": "Guðrún Flóventsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1800
+    }
+  ],
+  "links": [
+    {
+      "source": "bok13-54",
+      "target": "bok68-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-23",
+      "target": "bok68-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-54",
+      "target": "bok58-95",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-54",
+      "target": "bok19-240",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-23",
+      "target": "bok58-95",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-23",
+      "target": "bok19-240",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok34-52",
+  "nodes": [
+    {
+      "id": "bok34-52",
+      "label": "Jóhann Caspar Kröyer",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok34-93",
+      "label": "Jóhann Jóhannesson Kröyer",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok43-242",
+      "label": "Jörgen Jóhannsson Kröyer",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok25-90",
+      "label": "Halldór Kröyer Jóhannsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1808
+    }
+  ],
+  "links": [
+    {
+      "source": "bok34-52",
+      "target": "bok34-93",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-52",
+      "target": "bok43-242",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-52",
+      "target": "bok25-90",
+      "type": "parent_of"
+    }
+  ]
+}

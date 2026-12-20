@@ -1,0 +1,62 @@
+{
+  "root_id": "bok28-123",
+  "nodes": [
+    {
+      "id": "bok28-123",
+      "label": "Helgi Ásmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok56-22",
+      "label": "Ragnhildur Andrésdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok1-240",
+      "label": "Andrés Helgason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok45-135",
+      "label": "Kristín Helgadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok18-102",
+      "label": "Guðný Helgadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    }
+  ],
+  "links": [
+    {
+      "source": "bok28-123",
+      "target": "bok56-22",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok28-123",
+      "target": "bok1-240",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-123",
+      "target": "bok45-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-123",
+      "target": "bok18-102",
+      "type": "parent_of"
+    }
+  ]
+}

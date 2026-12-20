@@ -1,0 +1,108 @@
+{
+  "root_id": "bok13-142",
+  "nodes": [
+    {
+      "id": "bok13-142",
+      "label": "Friðfinnur Halldórsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok25-92",
+      "label": "Halldór Ólafsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok13-75",
+      "label": "Friðbjörg Halldórsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok65-57",
+      "label": "Stefán Halldórsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok25-273",
+      "label": "Halldóra Vigdís Halldórsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok53-194",
+      "label": "Ólafur Ólafsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1754
+    },
+    {
+      "id": "bok68-111",
+      "label": "Vigdís Halldórsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok23-27",
+      "label": "Guðrún Pálsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1779
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-92",
+      "target": "bok13-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-75",
+      "target": "bok13-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-92",
+      "target": "bok65-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-92",
+      "target": "bok25-273",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-75",
+      "target": "bok65-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-75",
+      "target": "bok25-273",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-194",
+      "target": "bok25-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-111",
+      "target": "bok25-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-27",
+      "target": "bok13-75",
+      "type": "parent_of"
+    }
+  ]
+}

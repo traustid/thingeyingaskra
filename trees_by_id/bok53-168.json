@@ -1,0 +1,38 @@
+{
+  "root_id": "bok53-168",
+  "nodes": [
+    {
+      "id": "bok53-168",
+      "label": "Ólafur Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok39-72",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok39-193",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1821
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-72",
+      "target": "bok53-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-72",
+      "target": "bok39-193",
+      "type": "parent_of"
+    }
+  ]
+}

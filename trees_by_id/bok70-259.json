@@ -1,0 +1,74 @@
+{
+  "root_id": "bok70-259",
+  "nodes": [
+    {
+      "id": "bok70-259",
+      "label": "Þórhallur Hermannsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1882
+    },
+    {
+      "id": "bok29-63",
+      "label": "Hermann Hjálmarsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok44-104",
+      "label": "Kirstín Hermannsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1877
+    },
+    {
+      "id": "bok55-194",
+      "label": "Pétur Hermannsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok29-123",
+      "label": "Hjálmar Hermannsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok52-57",
+      "label": "María Hermannsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1880
+    }
+  ],
+  "links": [
+    {
+      "source": "bok29-63",
+      "target": "bok70-259",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-63",
+      "target": "bok44-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-63",
+      "target": "bok55-194",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-63",
+      "target": "bok29-123",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-63",
+      "target": "bok52-57",
+      "type": "parent_of"
+    }
+  ]
+}

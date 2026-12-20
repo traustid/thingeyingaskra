@@ -1,0 +1,50 @@
+{
+  "root_id": "bok17-32",
+  "nodes": [
+    {
+      "id": "bok17-32",
+      "label": "Guðmundur Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok38-128",
+      "label": "Jón Helgason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok51-49",
+      "label": "Margrét Guðmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok56-47",
+      "label": "Ragnhildur Sigmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1767
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-128",
+      "target": "bok17-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-49",
+      "target": "bok17-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-47",
+      "target": "bok51-49",
+      "type": "parent_of"
+    }
+  ]
+}

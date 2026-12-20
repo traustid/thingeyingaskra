@@ -1,0 +1,50 @@
+{
+  "root_id": "bok29-150",
+  "nodes": [
+    {
+      "id": "bok29-150",
+      "label": "Hjörtur Sigurðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok52-127",
+      "label": "María Aðalbjörg Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok59-260",
+      "label": "Sigrún Hjartardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok27-90",
+      "label": "Málfríður Helga Hjartardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1882
+    }
+  ],
+  "links": [
+    {
+      "source": "bok29-150",
+      "target": "bok52-127",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok29-150",
+      "target": "bok59-260",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-150",
+      "target": "bok27-90",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok30-158",
+  "nodes": [
+    {
+      "id": "bok30-158",
+      "label": "Hólmfríður Sæmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok48-158",
+      "label": "Kristján Sigurðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok62-77",
+      "label": "Sigurður Kristjánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1840
+    }
+  ],
+  "links": [
+    {
+      "source": "bok30-158",
+      "target": "bok48-158",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok30-158",
+      "target": "bok62-77",
+      "type": "parent_of"
+    }
+  ]
+}

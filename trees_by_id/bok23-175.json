@@ -1,0 +1,74 @@
+{
+  "root_id": "bok23-175",
+  "nodes": [
+    {
+      "id": "bok23-175",
+      "label": "Guðrún Þuríður Pétursdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok41-300",
+      "label": "Jón Torfason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok11-86",
+      "label": "Einar Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok63-231",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok36-110",
+      "label": "Jóhannes Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok63-236",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1844
+    }
+  ],
+  "links": [
+    {
+      "source": "bok23-175",
+      "target": "bok41-300",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok23-175",
+      "target": "bok11-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-175",
+      "target": "bok63-231",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-175",
+      "target": "bok36-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-175",
+      "target": "bok63-236",
+      "type": "parent_of"
+    }
+  ]
+}

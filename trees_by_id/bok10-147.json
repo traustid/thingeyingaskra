@@ -1,0 +1,74 @@
+{
+  "root_id": "bok10-147",
+  "nodes": [
+    {
+      "id": "bok10-147",
+      "label": "Egill Halldórsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok64-61",
+      "label": "Sigurveig Jóhannesdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok25-67",
+      "label": "Halldór-Jóhannes Egilsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok44-179",
+      "label": "Konráð Egilsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok42-43",
+      "label": "Jónas Egilsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok4-201",
+      "label": "Arnór Egilsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1855
+    }
+  ],
+  "links": [
+    {
+      "source": "bok10-147",
+      "target": "bok64-61",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok10-147",
+      "target": "bok25-67",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-147",
+      "target": "bok44-179",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-147",
+      "target": "bok42-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-147",
+      "target": "bok4-201",
+      "type": "parent_of"
+    }
+  ]
+}

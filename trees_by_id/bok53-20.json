@@ -1,0 +1,154 @@
+{
+  "root_id": "bok53-20",
+  "nodes": [
+    {
+      "id": "bok53-20",
+      "label": "Nanna Saffía Arngrímsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok3-160",
+      "label": "Arngrímur Gíslason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok51-153",
+      "label": "Margrét Magnúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok43-198",
+      "label": "Júlía Guðrún Arngrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok14-85",
+      "label": "Gísli Gíslason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok14-66",
+      "label": "Gísli Arngrímsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok69-119",
+      "label": "Þóra Indriðadóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok32-193",
+      "label": "Ingiríður Gísladóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok58-110",
+      "label": "Sigríður Gísladóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok4-51",
+      "label": "Árni Gíslason",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok58-111",
+      "label": "Sigríður Gísladóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1797
+    }
+  ],
+  "links": [
+    {
+      "source": "bok3-160",
+      "target": "bok53-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-153",
+      "target": "bok53-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-160",
+      "target": "bok43-198",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-153",
+      "target": "bok43-198",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-85",
+      "target": "bok3-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-66",
+      "target": "bok14-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-119",
+      "target": "bok14-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-66",
+      "target": "bok32-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-66",
+      "target": "bok58-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-66",
+      "target": "bok4-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-66",
+      "target": "bok58-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-119",
+      "target": "bok58-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-119",
+      "target": "bok4-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-119",
+      "target": "bok58-111",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok10-27",
+  "nodes": [
+    {
+      "id": "bok10-27",
+      "label": "Davíð Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok18-224",
+      "label": "Guðný Þórarinsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok56-123",
+      "label": "Rebekka Davíðsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1807
+    }
+  ],
+  "links": [
+    {
+      "source": "bok10-27",
+      "target": "bok18-224",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok10-27",
+      "target": "bok56-123",
+      "type": "parent_of"
+    }
+  ]
+}

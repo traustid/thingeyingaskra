@@ -1,0 +1,163 @@
+{
+  "root_id": "bok44-282",
+  "nodes": [
+    {
+      "id": "bok44-282",
+      "label": "Kristbjörg Kristjánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok18-115",
+      "label": "Guðný Jónasdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok48-93",
+      "label": "Kristján Kristjánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok42-48",
+      "label": "Jónas Einarsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok11-10",
+      "label": "Einar Árnason",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1722
+    },
+    {
+      "id": "bok7-11",
+      "label": "Bergljót Gottskálksdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1725
+    },
+    {
+      "id": "bok58-76",
+      "label": "Sigríður Einarsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1752
+    },
+    {
+      "id": "bok5-142",
+      "label": "Ásta Sigurbjörnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok18-193",
+      "label": "Guðný Rósa Sigurbjörnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok44-304",
+      "label": "Kristbjörg Stefánsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1887
+    },
+    {
+      "id": "bok32-233",
+      "label": "Ingólfur Stefánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1889
+    },
+    {
+      "id": "bok60-264",
+      "label": "Sigurbjörn Stefánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1891
+    },
+    {
+      "id": "bok33-145",
+      "label": "Jakobína Stefánsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1894
+    }
+  ],
+  "links": [
+    {
+      "source": "bok18-115",
+      "target": "bok44-282",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-115",
+      "target": "bok48-93",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-48",
+      "target": "bok18-115",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-10",
+      "target": "bok42-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-11",
+      "target": "bok42-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-10",
+      "target": "bok58-76",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-11",
+      "target": "bok58-76",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-282",
+      "target": "bok5-142",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-282",
+      "target": "bok18-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-142",
+      "target": "bok44-304",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-142",
+      "target": "bok32-233",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-142",
+      "target": "bok60-264",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-142",
+      "target": "bok33-145",
+      "type": "parent_of"
+    }
+  ]
+}

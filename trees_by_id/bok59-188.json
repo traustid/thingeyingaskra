@@ -1,0 +1,38 @@
+{
+  "root_id": "bok59-188",
+  "nodes": [
+    {
+      "id": "bok59-188",
+      "label": "Sigríður Tómasdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok67-31",
+      "label": "Tómas Ólafsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok51-189",
+      "label": "Margrét Stefánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1791
+    }
+  ],
+  "links": [
+    {
+      "source": "bok67-31",
+      "target": "bok59-188",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-189",
+      "target": "bok59-188",
+      "type": "parent_of"
+    }
+  ]
+}

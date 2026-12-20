@@ -1,0 +1,137 @@
+{
+  "root_id": "bok18-239",
+  "nodes": [
+    {
+      "id": "bok18-239",
+      "label": "Þóra Guðný Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok71-61",
+      "label": "Þorsteinn Jóhannesson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok21-21",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok36-166",
+      "label": "Jóhannes Oddsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok30-13",
+      "label": "Hólmfríður Aradóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok3-71",
+      "label": "Ari Árnason",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok65-334",
+      "label": "Steinunn Þorsteinsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok61-7",
+      "label": "Sigurður Arason",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok71-8",
+      "label": "Þorsteinn Arason",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok43-155",
+      "label": "Jósef Arason",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1831
+    }
+  ],
+  "links": [
+    {
+      "source": "bok71-61",
+      "target": "bok18-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-21",
+      "target": "bok18-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-166",
+      "target": "bok71-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-13",
+      "target": "bok21-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-71",
+      "target": "bok30-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-334",
+      "target": "bok30-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-71",
+      "target": "bok61-7",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-71",
+      "target": "bok71-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-71",
+      "target": "bok43-155",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-334",
+      "target": "bok61-7",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-334",
+      "target": "bok71-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-334",
+      "target": "bok43-155",
+      "type": "parent_of"
+    }
+  ]
+}

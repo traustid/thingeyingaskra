@@ -1,0 +1,38 @@
+{
+  "root_id": "bok46-202",
+  "nodes": [
+    {
+      "id": "bok46-202",
+      "label": "Kristján Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok12-173",
+      "label": "Elísabet Sigmundsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok22-104",
+      "label": "Guðrún Kristjánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1874
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-202",
+      "target": "bok12-173",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok46-202",
+      "target": "bok22-104",
+      "type": "parent_of"
+    }
+  ]
+}

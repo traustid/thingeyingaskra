@@ -1,0 +1,110 @@
+{
+  "root_id": "bok15-128",
+  "nodes": [
+    {
+      "id": "bok15-128",
+      "label": "Guðfinna Pétursdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok68-104",
+      "label": "Vigdís Björnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok23-35",
+      "label": "Guðrún Pétursdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok41-122",
+      "label": "Jón Pétursson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok69-65",
+      "label": "Þorbjörg Pétursdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok59-80",
+      "label": "Sigríður Pétursdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok71-203",
+      "label": "Þórunn Pétursdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok8-152",
+      "label": "Björn Björnsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok23-89",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1759
+    }
+  ],
+  "links": [
+    {
+      "source": "bok68-104",
+      "target": "bok15-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-104",
+      "target": "bok23-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-104",
+      "target": "bok41-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-104",
+      "target": "bok69-65",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-104",
+      "target": "bok59-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-104",
+      "target": "bok71-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-152",
+      "target": "bok68-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-89",
+      "target": "bok68-104",
+      "type": "parent_of"
+    }
+  ]
+}

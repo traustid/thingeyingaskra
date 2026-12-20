@@ -1,0 +1,89 @@
+{
+  "root_id": "bok50-77",
+  "nodes": [
+    {
+      "id": "bok50-77",
+      "label": "Magnús Jón Sigurðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok62-41",
+      "label": "Sigurður Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok2-18",
+      "label": "Anna Baldvinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok62-154",
+      "label": "Sigurður Jón Sigurðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok6-68",
+      "label": "Baldvin Sigurðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok23-78",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1878
+    }
+  ],
+  "links": [
+    {
+      "source": "bok62-41",
+      "target": "bok50-77",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-18",
+      "target": "bok50-77",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-41",
+      "target": "bok62-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-41",
+      "target": "bok6-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-41",
+      "target": "bok23-78",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-18",
+      "target": "bok62-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-18",
+      "target": "bok6-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-18",
+      "target": "bok23-78",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok44-145",
+  "nodes": [
+    {
+      "id": "bok44-145",
+      "label": "Kjartan Einarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok15-115",
+      "label": "Guðbjörg Sveinbjörnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1855
+    },
+    {
+      "id": "bok66-112",
+      "label": "Sveinbjörn Kjartansson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1882
+    },
+    {
+      "id": "bok59-10",
+      "label": "Sigríður Kjartansdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1885
+    }
+  ],
+  "links": [
+    {
+      "source": "bok44-145",
+      "target": "bok15-115",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok44-145",
+      "target": "bok66-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-145",
+      "target": "bok59-10",
+      "type": "parent_of"
+    }
+  ]
+}

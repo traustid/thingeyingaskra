@@ -1,0 +1,72 @@
+{
+  "root_id": "bok59-249",
+  "nodes": [
+    {
+      "id": "bok59-249",
+      "label": "Sigrún Friðfinnsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1879
+    },
+    {
+      "id": "bok13-155",
+      "label": "Friðfinnur Þorkelsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok72-55",
+      "label": "Þuríður Jónasdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok43-16",
+      "label": "Jónína Guðrún Friðfinnsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok58-99",
+      "label": "Sigríður Helga Friðfinnsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1875
+    }
+  ],
+  "links": [
+    {
+      "source": "bok13-155",
+      "target": "bok59-249",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-55",
+      "target": "bok59-249",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-155",
+      "target": "bok43-16",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-155",
+      "target": "bok58-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-55",
+      "target": "bok43-16",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-55",
+      "target": "bok58-99",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "root_id": "bok50-166",
+  "nodes": [
+    {
+      "id": "bok50-166",
+      "label": "Málfríður Oddsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok51-32",
+      "label": "Margrét Ebenesersdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok30-30",
+      "label": "Hólmfríður Ebenezersdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok53-92",
+      "label": "Oddur Ebenesersson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok58-74",
+      "label": "Sigríður Ebenesersdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok42-172",
+      "label": "Jónas Kristjánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1850
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-166",
+      "target": "bok51-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-166",
+      "target": "bok30-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-166",
+      "target": "bok53-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-166",
+      "target": "bok58-74",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-30",
+      "target": "bok42-172",
+      "type": "parent_of"
+    }
+  ]
+}

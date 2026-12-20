@@ -1,0 +1,38 @@
+{
+  "root_id": "bok13-97",
+  "nodes": [
+    {
+      "id": "bok13-97",
+      "label": "Friðbjörn Friðriksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok57-119",
+      "label": "Sigfríður Einarsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok72-26",
+      "label": "Þuríður Friðbjörnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1882
+    }
+  ],
+  "links": [
+    {
+      "source": "bok13-97",
+      "target": "bok57-119",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok13-97",
+      "target": "bok72-26",
+      "type": "parent_of"
+    }
+  ]
+}

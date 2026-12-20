@@ -1,0 +1,50 @@
+{
+  "root_id": "bok42-297",
+  "nodes": [
+    {
+      "id": "bok42-297",
+      "label": "Jónatan Jósefsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok43-169",
+      "label": "Jósef Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok41-181",
+      "label": "Jón Sigurðsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1747
+    },
+    {
+      "id": "bok23-45",
+      "label": "Guðrún Rafnsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1761
+    }
+  ],
+  "links": [
+    {
+      "source": "bok43-169",
+      "target": "bok42-297",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-181",
+      "target": "bok43-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-45",
+      "target": "bok43-169",
+      "type": "parent_of"
+    }
+  ]
+}

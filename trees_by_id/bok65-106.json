@@ -1,0 +1,38 @@
+{
+  "root_id": "bok65-106",
+  "nodes": [
+    {
+      "id": "bok65-106",
+      "label": "Stefán Ólafsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok53-175",
+      "label": "Ólafur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok23-144",
+      "label": "Guðrún Stefánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1834
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-175",
+      "target": "bok65-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-144",
+      "target": "bok65-106",
+      "type": "parent_of"
+    }
+  ]
+}

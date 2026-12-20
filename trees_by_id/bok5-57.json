@@ -1,0 +1,74 @@
+{
+  "root_id": "bok5-57",
+  "nodes": [
+    {
+      "id": "bok5-57",
+      "label": "Ásgrímur Ljónharður Jóhannesson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok69-240",
+      "label": "Þórdís Konráðsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok5-58",
+      "label": "Ásgrímur Jóhannesson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok44-182",
+      "label": "Konráð Jóhannesson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1880
+    },
+    {
+      "id": "bok56-85",
+      "label": "Rannveig Jóhannesdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1882
+    },
+    {
+      "id": "bok44-184",
+      "label": "Konráð Jóhannesson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1884
+    }
+  ],
+  "links": [
+    {
+      "source": "bok69-240",
+      "target": "bok5-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-240",
+      "target": "bok5-58",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-240",
+      "target": "bok44-182",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-240",
+      "target": "bok56-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-240",
+      "target": "bok44-184",
+      "type": "parent_of"
+    }
+  ]
+}

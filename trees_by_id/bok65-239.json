@@ -1,0 +1,50 @@
+{
+  "root_id": "bok65-239",
+  "nodes": [
+    {
+      "id": "bok65-239",
+      "label": "Steinunn Bergþórsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok32-243",
+      "label": "Ingunn Magnúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1735
+    },
+    {
+      "id": "bok43-125",
+      "label": "Jórunn Bergþórsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok30-212",
+      "label": "Hrólfur Bergþórsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1769
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-243",
+      "target": "bok65-239",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-243",
+      "target": "bok43-125",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-243",
+      "target": "bok30-212",
+      "type": "parent_of"
+    }
+  ]
+}

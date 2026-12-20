@@ -1,0 +1,86 @@
+{
+  "root_id": "bok34-101",
+  "nodes": [
+    {
+      "id": "bok34-101",
+      "label": "Jóhann Jónatansson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok15-140",
+      "label": "Guðfinna Einarsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok34-90",
+      "label": "Jóhann Jóhannsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok1-56",
+      "label": "Aðalbjörg Jóhannsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1887
+    },
+    {
+      "id": "bok58-219",
+      "label": "Sigríður Jóhannesdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1887
+    },
+    {
+      "id": "bok58-221",
+      "label": "Sigríður Jóhannsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1888
+    },
+    {
+      "id": "bok1-113",
+      "label": "Aðalbjörn Jóhannsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1891
+    }
+  ],
+  "links": [
+    {
+      "source": "bok34-101",
+      "target": "bok15-140",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok34-101",
+      "target": "bok34-90",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-101",
+      "target": "bok1-56",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-101",
+      "target": "bok58-219",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-101",
+      "target": "bok58-221",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-101",
+      "target": "bok1-113",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "root_id": "bok32-147",
+  "nodes": [
+    {
+      "id": "bok32-147",
+      "label": "Ingibjörg Sveinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok64-105",
+      "label": "Sigvaldi Kristjánsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok66-139",
+      "label": "Sveinn Jóelsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok34-28",
+      "label": "Jóel Sveinsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok21-76",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok1-99",
+      "label": "Aðalbjörg Sigvaldadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok46-44",
+      "label": "Kristín Matthildur Sigvaldadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1882
+    },
+    {
+      "id": "bok48-186",
+      "label": "Kristján Karl Sigvaldason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1889
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-147",
+      "target": "bok64-105",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok66-139",
+      "target": "bok32-147",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-28",
+      "target": "bok66-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-76",
+      "target": "bok66-139",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-147",
+      "target": "bok1-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-147",
+      "target": "bok46-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-147",
+      "target": "bok48-186",
+      "type": "parent_of"
+    }
+  ]
+}

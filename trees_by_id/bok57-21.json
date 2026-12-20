@@ -1,0 +1,98 @@
+{
+  "root_id": "bok57-21",
+  "nodes": [
+    {
+      "id": "bok57-21",
+      "label": "Salómon Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok39-70",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok21-58",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok65-292",
+      "label": "Steinunn Ingveldur Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok43-211",
+      "label": "Júlíana Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok13-38",
+      "label": "Finnbogi Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok13-222",
+      "label": "Friðrika Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok39-123",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1779
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-70",
+      "target": "bok57-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-70",
+      "target": "bok21-58",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-70",
+      "target": "bok65-292",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-70",
+      "target": "bok43-211",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-70",
+      "target": "bok13-38",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-70",
+      "target": "bok13-222",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-123",
+      "target": "bok39-70",
+      "type": "parent_of"
+    }
+  ]
+}

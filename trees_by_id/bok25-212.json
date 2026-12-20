@@ -1,0 +1,74 @@
+{
+  "root_id": "bok25-212",
+  "nodes": [
+    {
+      "id": "bok25-212",
+      "label": "Halldóra Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok39-59",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok3-166",
+      "label": "Arngrímur Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok51-105",
+      "label": "Margrét Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok41-84",
+      "label": "Jón Ólafsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1742
+    },
+    {
+      "id": "bok25-219",
+      "label": "Halldóra Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1771
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-59",
+      "target": "bok25-212",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-59",
+      "target": "bok3-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-59",
+      "target": "bok51-105",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-84",
+      "target": "bok39-59",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-219",
+      "target": "bok39-59",
+      "type": "parent_of"
+    }
+  ]
+}

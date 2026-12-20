@@ -1,0 +1,91 @@
+{
+  "root_id": "bok64-106",
+  "nodes": [
+    {
+      "id": "bok64-106",
+      "label": "Sigvaldi Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok46-170",
+      "label": "Kristján Davíðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok10-47",
+      "label": "Davíð Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok58-290",
+      "label": "Sigríður Jósefsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok38-45",
+      "label": "Jón Guðmundsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok64-286",
+      "label": "Sólveig Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok50-86",
+      "label": "Magnús Jónsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1806
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-170",
+      "target": "bok64-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-47",
+      "target": "bok46-170",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-290",
+      "target": "bok46-170",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-45",
+      "target": "bok10-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-286",
+      "target": "bok10-47",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-45",
+      "target": "bok50-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-286",
+      "target": "bok50-86",
+      "type": "parent_of"
+    }
+  ]
+}

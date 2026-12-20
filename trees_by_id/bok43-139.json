@@ -1,0 +1,74 @@
+{
+  "root_id": "bok43-139",
+  "nodes": [
+    {
+      "id": "bok43-139",
+      "label": "Jórunn Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok39-197",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok39-72",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok36-117",
+      "label": "Jóhannes Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok53-7",
+      "label": "Nanna Alfhildur Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok44-249",
+      "label": "Kristbjörg Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1863
+    }
+  ],
+  "links": [
+    {
+      "source": "bok43-139",
+      "target": "bok39-197",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok43-139",
+      "target": "bok39-72",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok43-139",
+      "target": "bok36-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok43-139",
+      "target": "bok53-7",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok43-139",
+      "target": "bok44-249",
+      "type": "parent_of"
+    }
+  ]
+}

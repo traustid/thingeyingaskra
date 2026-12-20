@@ -1,0 +1,62 @@
+{
+  "root_id": "bok19-230",
+  "nodes": [
+    {
+      "id": "bok19-230",
+      "label": "Guðrún Erlendsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok69-103",
+      "label": "Þóra Einarsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok12-51",
+      "label": "Elín Jónína Erlendsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1892
+    },
+    {
+      "id": "bok11-118",
+      "label": "Einar Sveinn Erlendsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok24-139",
+      "label": "Gunnhildur Erlendsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok69-103",
+      "target": "bok19-230",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-103",
+      "target": "bok12-51",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-103",
+      "target": "bok11-118",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-103",
+      "target": "bok24-139",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok23-158",
+  "nodes": [
+    {
+      "id": "bok23-158",
+      "label": "Guðrún Sveinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok14-108",
+      "label": "Gísli Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok71-164",
+      "label": "Þórunn Sigríður Gísladóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1884
+    },
+    {
+      "id": "bok29-117",
+      "label": "Hjálmar Gíslason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1897
+    }
+  ],
+  "links": [
+    {
+      "source": "bok23-158",
+      "target": "bok14-108",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok23-158",
+      "target": "bok71-164",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-158",
+      "target": "bok29-117",
+      "type": "parent_of"
+    }
+  ]
+}

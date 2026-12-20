@@ -1,0 +1,108 @@
+{
+  "root_id": "bok14-82",
+  "nodes": [
+    {
+      "id": "bok14-82",
+      "label": "Gísli Gestsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok14-49",
+      "label": "Gestur Magnússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok52-95",
+      "label": "María Jósafatsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok20-13",
+      "label": "Guðrún Gestsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok57-194",
+      "label": "Sigmundur Gestsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok50-43",
+      "label": "Magnús Gíslason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1756
+    },
+    {
+      "id": "bok44-112",
+      "label": "Katrín Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok43-149",
+      "label": "Jósafat Finnbogason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1765
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-49",
+      "target": "bok14-82",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-95",
+      "target": "bok14-82",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-49",
+      "target": "bok20-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-49",
+      "target": "bok57-194",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-95",
+      "target": "bok20-13",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-95",
+      "target": "bok57-194",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-43",
+      "target": "bok14-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-112",
+      "target": "bok14-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok43-149",
+      "target": "bok52-95",
+      "type": "parent_of"
+    }
+  ]
+}

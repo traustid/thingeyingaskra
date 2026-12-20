@@ -1,0 +1,38 @@
+{
+  "root_id": "bok68-142",
+  "nodes": [
+    {
+      "id": "bok68-142",
+      "label": "Vigfús Halldórsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1758
+    },
+    {
+      "id": "bok3-22",
+      "label": "Anna Rafnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok41-317",
+      "label": "Jón Vigfússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1800
+    }
+  ],
+  "links": [
+    {
+      "source": "bok68-142",
+      "target": "bok3-22",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok68-142",
+      "target": "bok41-317",
+      "type": "parent_of"
+    }
+  ]
+}

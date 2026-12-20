@@ -1,0 +1,50 @@
+{
+  "root_id": "bok18-15",
+  "nodes": [
+    {
+      "id": "bok18-15",
+      "label": "Guðný Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok27-101",
+      "label": "Helga Jensdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok27-17",
+      "label": "Helga Árnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok19-71",
+      "label": "Guðrún Árnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1879
+    }
+  ],
+  "links": [
+    {
+      "source": "bok27-101",
+      "target": "bok18-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-101",
+      "target": "bok27-17",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-101",
+      "target": "bok19-71",
+      "type": "parent_of"
+    }
+  ]
+}

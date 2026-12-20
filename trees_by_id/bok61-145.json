@@ -1,0 +1,50 @@
+{
+  "root_id": "bok61-145",
+  "nodes": [
+    {
+      "id": "bok61-145",
+      "label": "Sigurður Jóhannesson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok1-66",
+      "label": "Aðalbjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok1-95",
+      "label": "Aðalbjörg Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok13-210",
+      "label": "Friðrik Vilhelm Sigurðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    }
+  ],
+  "links": [
+    {
+      "source": "bok61-145",
+      "target": "bok1-66",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok61-145",
+      "target": "bok1-95",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok61-145",
+      "target": "bok13-210",
+      "type": "parent_of"
+    }
+  ]
+}

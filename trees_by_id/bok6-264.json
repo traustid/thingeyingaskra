@@ -1,0 +1,38 @@
+{
+  "root_id": "bok6-264",
+  "nodes": [
+    {
+      "id": "bok6-264",
+      "label": "Benjamín Þorgeirsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok15-16",
+      "label": "Gróa Stefánsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1783
+    },
+    {
+      "id": "bok61-33",
+      "label": "Sigurður Benjamínsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1801
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-264",
+      "target": "bok15-16",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok6-264",
+      "target": "bok61-33",
+      "type": "parent_of"
+    }
+  ]
+}

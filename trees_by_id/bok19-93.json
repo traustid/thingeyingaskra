@@ -1,0 +1,50 @@
+{
+  "root_id": "bok19-93",
+  "nodes": [
+    {
+      "id": "bok19-93",
+      "label": "Guðrún Ásmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok1-200",
+      "label": "Aldís Einarsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1734
+    },
+    {
+      "id": "bok37-60",
+      "label": "Jón Ásmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok28-122",
+      "label": "Helgi Ásmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1768
+    }
+  ],
+  "links": [
+    {
+      "source": "bok1-200",
+      "target": "bok19-93",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-200",
+      "target": "bok37-60",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-200",
+      "target": "bok28-122",
+      "type": "parent_of"
+    }
+  ]
+}

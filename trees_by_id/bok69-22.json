@@ -1,0 +1,62 @@
+{
+  "root_id": "bok69-22",
+  "nodes": [
+    {
+      "id": "bok69-22",
+      "label": "Þorbjörg Arngrímsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1730
+    },
+    {
+      "id": "bok24-184",
+      "label": "Gunnvör Vigfúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1752
+    },
+    {
+      "id": "bok71-122",
+      "label": "Þorsteinn Vigfússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok58-75",
+      "label": "Sigríður Egilsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok42-223",
+      "label": "Jónas Þorsteinsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1831
+    }
+  ],
+  "links": [
+    {
+      "source": "bok69-22",
+      "target": "bok24-184",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-22",
+      "target": "bok71-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-184",
+      "target": "bok58-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-122",
+      "target": "bok42-223",
+      "type": "parent_of"
+    }
+  ]
+}

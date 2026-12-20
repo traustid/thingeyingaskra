@@ -1,0 +1,67 @@
+{
+  "root_id": "bok20-109",
+  "nodes": [
+    {
+      "id": "bok20-109",
+      "label": "Guðrún Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok26-123",
+      "label": "Hallgrímur Magnússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok12-184",
+      "label": "Elísabet Þórðardóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok46-225",
+      "label": "Kristján Hallgrímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok51-63",
+      "label": "Margrét Hallgrímsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1740
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-123",
+      "target": "bok20-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-184",
+      "target": "bok20-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-123",
+      "target": "bok46-225",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-184",
+      "target": "bok46-225",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-63",
+      "target": "bok26-123",
+      "type": "parent_of"
+    }
+  ]
+}

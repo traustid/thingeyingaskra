@@ -1,0 +1,67 @@
+{
+  "root_id": "bok4-37",
+  "nodes": [
+    {
+      "id": "bok4-37",
+      "label": "Árni Dínusson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok10-76",
+      "label": "Dínus Þorláksson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1743
+    },
+    {
+      "id": "bok70-287",
+      "label": "Þórlaug Oddsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1742
+    },
+    {
+      "id": "bok8-22",
+      "label": "Björg Dínusdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok8-92",
+      "label": "Björg Nikulásdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1711
+    }
+  ],
+  "links": [
+    {
+      "source": "bok10-76",
+      "target": "bok4-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-287",
+      "target": "bok4-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-76",
+      "target": "bok8-22",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-287",
+      "target": "bok8-22",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-92",
+      "target": "bok70-287",
+      "type": "parent_of"
+    }
+  ]
+}

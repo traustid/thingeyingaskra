@@ -1,0 +1,171 @@
+{
+  "root_id": "bok70-136",
+  "nodes": [
+    {
+      "id": "bok70-136",
+      "label": "Þorlákur Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok51-208",
+      "label": "Margrét Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok41-72",
+      "label": "Jón Nikulásson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok71-156",
+      "label": "Þórunn Bessadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1755
+    },
+    {
+      "id": "bok5-102",
+      "label": "Ásmundur Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok2-94",
+      "label": "Anna Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok39-52",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok32-28",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok6-256",
+      "label": "Benjamín Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok71-127",
+      "label": "Þorsteinn Þorláksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok5-124",
+      "label": "Ásmundur Þorláksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok33-122",
+      "label": "Jakobína Margrét Þorsteinsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1861
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-136",
+      "target": "bok51-208",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok41-72",
+      "target": "bok70-136",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-156",
+      "target": "bok70-136",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-72",
+      "target": "bok5-102",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-72",
+      "target": "bok2-94",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-72",
+      "target": "bok39-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-72",
+      "target": "bok32-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-72",
+      "target": "bok6-256",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-156",
+      "target": "bok5-102",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-156",
+      "target": "bok2-94",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-156",
+      "target": "bok39-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-156",
+      "target": "bok32-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-156",
+      "target": "bok6-256",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-136",
+      "target": "bok71-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-136",
+      "target": "bok5-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-127",
+      "target": "bok33-122",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok48-96",
+  "nodes": [
+    {
+      "id": "bok48-96",
+      "label": "Kristján Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok48-104",
+      "label": "Kristján Kristjánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok46-128",
+      "label": "Kristján Árnason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok19-244",
+      "label": "Guðrún Friðfinnsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1790
+    }
+  ],
+  "links": [
+    {
+      "source": "bok48-104",
+      "target": "bok48-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-128",
+      "target": "bok48-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-244",
+      "target": "bok48-104",
+      "type": "parent_of"
+    }
+  ]
+}

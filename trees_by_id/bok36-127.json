@@ -1,0 +1,74 @@
+{
+  "root_id": "bok36-127",
+  "nodes": [
+    {
+      "id": "bok36-127",
+      "label": "Jóhannes Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok32-157",
+      "label": "Ingibjörg Þorgeirsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok1-54",
+      "label": "Aðalbjörg Jóhannesdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok11-75",
+      "label": "Einar Jóhannesson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok69-89",
+      "label": "Þorbjörg Þorvarðsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok1-28",
+      "label": "Aðalbjörg Einarsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1837
+    }
+  ],
+  "links": [
+    {
+      "source": "bok36-127",
+      "target": "bok32-157",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok36-127",
+      "target": "bok1-54",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-127",
+      "target": "bok11-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-54",
+      "target": "bok69-89",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-75",
+      "target": "bok1-28",
+      "type": "parent_of"
+    }
+  ]
+}

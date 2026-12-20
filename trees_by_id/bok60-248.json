@@ -1,0 +1,122 @@
+{
+  "root_id": "bok60-248",
+  "nodes": [
+    {
+      "id": "bok60-248",
+      "label": "Sigurbjörn Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok68-116",
+      "label": "Vigdís Ísleifsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok48-46",
+      "label": "Kristján Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok46-7",
+      "label": "Kristín Sighvatsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok39-117",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok1-8",
+      "label": "Abigael Finnbogadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok20-91",
+      "label": "Guðrún Halldórsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1742
+    },
+    {
+      "id": "bok47-144",
+      "label": "Kristjana Sigurbjörnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok46-40",
+      "label": "Kristín Jakobína Sigurbjörnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok35-155",
+      "label": "Jóhanna Steinunn Sigurbjörnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1860
+    }
+  ],
+  "links": [
+    {
+      "source": "bok60-248",
+      "target": "bok68-116",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok48-46",
+      "target": "bok60-248",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-7",
+      "target": "bok60-248",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-117",
+      "target": "bok48-46",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-8",
+      "target": "bok48-46",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-91",
+      "target": "bok1-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-248",
+      "target": "bok47-144",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-248",
+      "target": "bok46-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-248",
+      "target": "bok35-155",
+      "type": "parent_of"
+    }
+  ]
+}

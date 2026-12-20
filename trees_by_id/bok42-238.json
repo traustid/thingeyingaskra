@@ -1,0 +1,62 @@
+{
+  "root_id": "bok42-238",
+  "nodes": [
+    {
+      "id": "bok42-238",
+      "label": "Jónasína Dómhildur Jóhannsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1881
+    },
+    {
+      "id": "bok34-55",
+      "label": "Jóhann Einarsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok69-48",
+      "label": "Þorbjörg Jóhannsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1892
+    },
+    {
+      "id": "bok11-41",
+      "label": "Einar Erlendsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok59-230",
+      "label": "Sigríður Þorsteinsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1818
+    }
+  ],
+  "links": [
+    {
+      "source": "bok34-55",
+      "target": "bok42-238",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-55",
+      "target": "bok69-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-41",
+      "target": "bok34-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-230",
+      "target": "bok34-55",
+      "type": "parent_of"
+    }
+  ]
+}

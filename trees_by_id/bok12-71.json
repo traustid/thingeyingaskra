@@ -1,0 +1,103 @@
+{
+  "root_id": "bok12-71",
+  "nodes": [
+    {
+      "id": "bok12-71",
+      "label": "Elín Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok50-129",
+      "label": "Magnús Stefánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok58-177",
+      "label": "Sigríður Helgadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok28-194",
+      "label": "Helgi Magnússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok65-103",
+      "label": "Stefán Magnússon",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok12-40",
+      "label": "Elín Helgadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok69-26",
+      "label": "Þorbjörg Benediktsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok19-236",
+      "label": "Guðrún Finnbogadóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1801
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-129",
+      "target": "bok12-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-177",
+      "target": "bok12-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-129",
+      "target": "bok28-194",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-177",
+      "target": "bok28-194",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-103",
+      "target": "bok50-129",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-40",
+      "target": "bok50-129",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-26",
+      "target": "bok65-103",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-236",
+      "target": "bok12-40",
+      "type": "parent_of"
+    }
+  ]
+}

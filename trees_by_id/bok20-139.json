@@ -1,0 +1,74 @@
+{
+  "root_id": "bok20-139",
+  "nodes": [
+    {
+      "id": "bok20-139",
+      "label": "Guðrún Ingimundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1762
+    },
+    {
+      "id": "bok17-71",
+      "label": "Guðmundur Kolbeinsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok38-40",
+      "label": "Jón Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok30-48",
+      "label": "Hólmfríður Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok65-43",
+      "label": "Stefán Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok10-11",
+      "label": "Daníel Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1800
+    }
+  ],
+  "links": [
+    {
+      "source": "bok20-139",
+      "target": "bok17-71",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok20-139",
+      "target": "bok38-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-139",
+      "target": "bok30-48",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-139",
+      "target": "bok65-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-139",
+      "target": "bok10-11",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "root_id": "bok53-143",
+  "nodes": [
+    {
+      "id": "bok53-143",
+      "label": "Ólafur Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok16-152",
+      "label": "Guðmundur Eyjólfsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok72-109",
+      "label": "Þuríður Stefánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok58-130",
+      "label": "Sigríður Guðmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1807
+    }
+  ],
+  "links": [
+    {
+      "source": "bok16-152",
+      "target": "bok53-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-109",
+      "target": "bok53-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-152",
+      "target": "bok58-130",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-109",
+      "target": "bok58-130",
+      "type": "parent_of"
+    }
+  ]
+}

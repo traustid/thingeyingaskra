@@ -1,0 +1,62 @@
+{
+  "root_id": "bok65-110",
+  "nodes": [
+    {
+      "id": "bok65-110",
+      "label": "Stefán Pétursson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok21-175",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok1-264",
+      "label": "Kristrún Aðalbjörg Stefánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok41-232",
+      "label": "Jón Stefánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok4-172",
+      "label": "Árni Stefánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1881
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-110",
+      "target": "bok21-175",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok65-110",
+      "target": "bok1-264",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-110",
+      "target": "bok41-232",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-110",
+      "target": "bok4-172",
+      "type": "parent_of"
+    }
+  ]
+}

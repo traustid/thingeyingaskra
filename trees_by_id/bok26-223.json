@@ -1,0 +1,38 @@
+{
+  "root_id": "bok26-223",
+  "nodes": [
+    {
+      "id": "bok26-223",
+      "label": "Hansína Pálsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1874
+    },
+    {
+      "id": "bok55-121",
+      "label": "Páll Pálsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok32-67",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1842
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-121",
+      "target": "bok26-223",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-67",
+      "target": "bok26-223",
+      "type": "parent_of"
+    }
+  ]
+}

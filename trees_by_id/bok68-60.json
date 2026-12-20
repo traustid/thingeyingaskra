@@ -1,0 +1,38 @@
+{
+  "root_id": "bok68-60",
+  "nodes": [
+    {
+      "id": "bok68-60",
+      "label": "Valgerður Jóna Pálmadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok12-89",
+      "label": "Elín Þorsteinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok59-66",
+      "label": "Sigríður Pálmadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1892
+    }
+  ],
+  "links": [
+    {
+      "source": "bok12-89",
+      "target": "bok68-60",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-89",
+      "target": "bok59-66",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "root_id": "bok18-176",
+  "nodes": [
+    {
+      "id": "bok18-176",
+      "label": "Guðný Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok50-117",
+      "label": "Magnús Ólafsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok27-138",
+      "label": "Helga Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok41-60",
+      "label": "Jón Magnússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok53-187",
+      "label": "Ólafur Magnússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1837
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-117",
+      "target": "bok18-176",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-138",
+      "target": "bok18-176",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-117",
+      "target": "bok41-60",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-117",
+      "target": "bok53-187",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-138",
+      "target": "bok41-60",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-138",
+      "target": "bok53-187",
+      "type": "parent_of"
+    }
+  ]
+}

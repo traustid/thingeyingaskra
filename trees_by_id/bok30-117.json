@@ -1,0 +1,38 @@
+{
+  "root_id": "bok30-117",
+  "nodes": [
+    {
+      "id": "bok30-117",
+      "label": "Hólmfríður Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok70-151",
+      "label": "Þorlákur Sveinsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1751
+    },
+    {
+      "id": "bok72-115",
+      "label": "Þuríður Þorláksdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1797
+    }
+  ],
+  "links": [
+    {
+      "source": "bok30-117",
+      "target": "bok70-151",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok30-117",
+      "target": "bok72-115",
+      "type": "parent_of"
+    }
+  ]
+}

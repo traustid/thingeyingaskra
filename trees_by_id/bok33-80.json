@@ -1,0 +1,62 @@
+{
+  "root_id": "bok33-80",
+  "nodes": [
+    {
+      "id": "bok33-80",
+      "label": "Jakobína Ragnheiður Baldvinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok60-251",
+      "label": "Sigurbjörn Kristjánsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok70-295",
+      "label": "Þórný Sigurbjörnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok53-112",
+      "label": "Ólafía Sigurbjörnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1898
+    },
+    {
+      "id": "bok6-10",
+      "label": "Baldína Elín Sigurbjörnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok33-80",
+      "target": "bok60-251",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok33-80",
+      "target": "bok70-295",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-80",
+      "target": "bok53-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-80",
+      "target": "bok6-10",
+      "type": "parent_of"
+    }
+  ]
+}

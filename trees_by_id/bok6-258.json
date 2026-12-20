@@ -1,0 +1,38 @@
+{
+  "root_id": "bok6-258",
+  "nodes": [
+    {
+      "id": "bok6-258",
+      "label": "Benjamín Jónsson \"sterki\"",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok31-176",
+      "label": "Ingibjörg Hallsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok54-6",
+      "label": "Ólífer Pétursson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    }
+  ],
+  "links": [
+    {
+      "source": "bok31-176",
+      "target": "bok6-258",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-176",
+      "target": "bok54-6",
+      "type": "parent_of"
+    }
+  ]
+}

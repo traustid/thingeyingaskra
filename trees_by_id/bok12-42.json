@@ -1,0 +1,38 @@
+{
+  "root_id": "bok12-42",
+  "nodes": [
+    {
+      "id": "bok12-42",
+      "label": "Elín Illugadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok66-24",
+      "label": "Steinvör Hjaltadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1740
+    },
+    {
+      "id": "bok47-66",
+      "label": "Kristjana Illugadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1783
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-24",
+      "target": "bok12-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-24",
+      "target": "bok47-66",
+      "type": "parent_of"
+    }
+  ]
+}

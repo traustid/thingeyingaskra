@@ -1,0 +1,79 @@
+{
+  "root_id": "bok33-75",
+  "nodes": [
+    {
+      "id": "bok33-75",
+      "label": "Jakobína Magnea Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1881
+    },
+    {
+      "id": "bok50-63",
+      "label": "Magnús Gunnlaugsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok60-112",
+      "label": "Sigurbjörg Halldórsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok25-36",
+      "label": "Halldór Eiríksson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok54-120",
+      "label": "Ósk Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok52-55",
+      "label": "María Halldórsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1824
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-63",
+      "target": "bok33-75",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-112",
+      "target": "bok50-63",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-36",
+      "target": "bok60-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-120",
+      "target": "bok60-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-36",
+      "target": "bok52-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-120",
+      "target": "bok52-55",
+      "type": "parent_of"
+    }
+  ]
+}

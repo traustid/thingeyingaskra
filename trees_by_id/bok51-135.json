@@ -1,0 +1,38 @@
+{
+  "root_id": "bok51-135",
+  "nodes": [
+    {
+      "id": "bok51-135",
+      "label": "Margrét Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok50-18",
+      "label": "Magnús Benediktsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok65-104",
+      "label": "Stefán Magnússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1887
+    }
+  ],
+  "links": [
+    {
+      "source": "bok51-135",
+      "target": "bok50-18",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok51-135",
+      "target": "bok65-104",
+      "type": "parent_of"
+    }
+  ]
+}

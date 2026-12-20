@@ -1,0 +1,38 @@
+{
+  "root_id": "bok19-259",
+  "nodes": [
+    {
+      "id": "bok19-259",
+      "label": "Guðrún Ragnheiður Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok4-138",
+      "label": "Árni Kristjánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok27-178",
+      "label": "Helga Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1833
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-138",
+      "target": "bok19-259",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-178",
+      "target": "bok19-259",
+      "type": "parent_of"
+    }
+  ]
+}

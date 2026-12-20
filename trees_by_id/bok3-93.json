@@ -1,0 +1,86 @@
+{
+  "root_id": "bok3-93",
+  "nodes": [
+    {
+      "id": "bok3-93",
+      "label": "Arnbjörg Aradóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok39-208",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok5-104",
+      "label": "Ásmundur Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok7-57",
+      "label": "Bergvin Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok3-5",
+      "label": "Arína Kristjana Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok58-353",
+      "label": "Sigríður Margrét Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1879
+    },
+    {
+      "id": "bok59-271",
+      "label": "Sigrún Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1880
+    }
+  ],
+  "links": [
+    {
+      "source": "bok3-93",
+      "target": "bok39-208",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok3-93",
+      "target": "bok5-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-93",
+      "target": "bok7-57",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-93",
+      "target": "bok3-5",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-93",
+      "target": "bok58-353",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-93",
+      "target": "bok59-271",
+      "type": "parent_of"
+    }
+  ]
+}

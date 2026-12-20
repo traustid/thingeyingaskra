@@ -1,0 +1,55 @@
+{
+  "root_id": "bok57-19",
+  "nodes": [
+    {
+      "id": "bok57-19",
+      "label": "Salómon Davíðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok10-26",
+      "label": "Davíð Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1745
+    },
+    {
+      "id": "bok32-195",
+      "label": "Ingiríður Halldórsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1742
+    },
+    {
+      "id": "bok52-28",
+      "label": "Maria Davíðsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1772
+    }
+  ],
+  "links": [
+    {
+      "source": "bok10-26",
+      "target": "bok57-19",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-195",
+      "target": "bok57-19",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-26",
+      "target": "bok52-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-195",
+      "target": "bok52-28",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "root_id": "bok53-201",
+  "nodes": [
+    {
+      "id": "bok53-201",
+      "label": "Ólafur Ólafsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok53-197",
+      "label": "Ólafur Ólafsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok22-136",
+      "label": "Guðrún Oddsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok31-61",
+      "label": "Indriði Ólafsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok53-101",
+      "label": "Oddur Ólafsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1802
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-197",
+      "target": "bok53-201",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-136",
+      "target": "bok53-201",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-197",
+      "target": "bok31-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-197",
+      "target": "bok53-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-136",
+      "target": "bok31-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-136",
+      "target": "bok53-101",
+      "type": "parent_of"
+    }
+  ]
+}

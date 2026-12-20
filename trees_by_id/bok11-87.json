@@ -1,0 +1,79 @@
+{
+  "root_id": "bok11-87",
+  "nodes": [
+    {
+      "id": "bok11-87",
+      "label": "Einar Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok37-154",
+      "label": "Jón Einarsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok47-170",
+      "label": "Kristlaug Grímsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok54-124",
+      "label": "Ólöf Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok14-157",
+      "label": "Grímur Björnsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1716
+    },
+    {
+      "id": "bok26-16",
+      "label": "Hallfríður Einarsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1733
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-154",
+      "target": "bok11-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-170",
+      "target": "bok11-87",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-154",
+      "target": "bok54-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-170",
+      "target": "bok54-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-157",
+      "target": "bok47-170",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-16",
+      "target": "bok47-170",
+      "type": "parent_of"
+    }
+  ]
+}

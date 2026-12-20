@@ -1,0 +1,50 @@
+{
+  "root_id": "bok39-127",
+  "nodes": [
+    {
+      "id": "bok39-127",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok19-207",
+      "label": "Guðrún Eiríksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1726
+    },
+    {
+      "id": "bok25-217",
+      "label": "Halldóra Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok39-116",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1771
+    }
+  ],
+  "links": [
+    {
+      "source": "bok19-207",
+      "target": "bok39-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-207",
+      "target": "bok25-217",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-207",
+      "target": "bok39-116",
+      "type": "parent_of"
+    }
+  ]
+}

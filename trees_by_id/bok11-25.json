@@ -1,0 +1,144 @@
+{
+  "root_id": "bok11-25",
+  "nodes": [
+    {
+      "id": "bok11-25",
+      "label": "Einar Daníelsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok10-19",
+      "label": "Daníel Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok31-134",
+      "label": "Ingibjörg Eiríksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok10-30",
+      "label": "Davíð Daníelsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok10-9",
+      "label": "Dankbjörg Daníelsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok41-161",
+      "label": "Jón Sigmundsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok59-104",
+      "label": "Sigríður Sigurðardóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1762
+    },
+    {
+      "id": "bok11-136",
+      "label": "Eiríkur Bárðarson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok16-44",
+      "label": "Guðlaug Kolbeinsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok57-201",
+      "label": "Sigmundur Jónsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1730
+    },
+    {
+      "id": "bok3-24",
+      "label": "Anna Sigmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1771
+    }
+  ],
+  "links": [
+    {
+      "source": "bok10-19",
+      "target": "bok11-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-134",
+      "target": "bok11-25",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-19",
+      "target": "bok10-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-19",
+      "target": "bok10-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-134",
+      "target": "bok10-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-134",
+      "target": "bok10-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-161",
+      "target": "bok10-19",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-104",
+      "target": "bok10-19",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-136",
+      "target": "bok31-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-44",
+      "target": "bok31-134",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-201",
+      "target": "bok41-161",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-201",
+      "target": "bok3-24",
+      "type": "parent_of"
+    }
+  ]
+}

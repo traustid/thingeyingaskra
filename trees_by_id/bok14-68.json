@@ -1,0 +1,50 @@
+{
+  "root_id": "bok14-68",
+  "nodes": [
+    {
+      "id": "bok14-68",
+      "label": "Gísli Auðunarson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok65-38",
+      "label": "Stefán Gíslason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok47-234",
+      "label": "Kristrún Stefánsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok9-10",
+      "label": "Björn Stefánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1849
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-68",
+      "target": "bok65-38",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-38",
+      "target": "bok47-234",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-38",
+      "target": "bok9-10",
+      "type": "parent_of"
+    }
+  ]
+}

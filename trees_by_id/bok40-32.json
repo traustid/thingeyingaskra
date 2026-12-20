@@ -1,0 +1,72 @@
+{
+  "root_id": "bok40-32",
+  "nodes": [
+    {
+      "id": "bok40-32",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok39-85",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1739
+    },
+    {
+      "id": "bok20-53",
+      "label": "Guðrún Guðmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1746
+    },
+    {
+      "id": "bok69-53",
+      "label": "Þorbjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok39-203",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1829
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-85",
+      "target": "bok40-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-53",
+      "target": "bok40-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-85",
+      "target": "bok69-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-85",
+      "target": "bok39-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-53",
+      "target": "bok69-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-53",
+      "target": "bok39-203",
+      "type": "parent_of"
+    }
+  ]
+}

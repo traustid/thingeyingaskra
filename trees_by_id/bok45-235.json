@@ -1,0 +1,86 @@
+{
+  "root_id": "bok45-235",
+  "nodes": [
+    {
+      "id": "bok45-235",
+      "label": "Kristín Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok25-73",
+      "label": "Halldór Jóhannesson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok38-97",
+      "label": "Jón Halldórsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok18-86",
+      "label": "Guðný Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok36-69",
+      "label": "Jóhannes Guðni Halldórsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok71-89",
+      "label": "Þorsteinn Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok25-81",
+      "label": "Halldór Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1896
+    }
+  ],
+  "links": [
+    {
+      "source": "bok45-235",
+      "target": "bok25-73",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok45-235",
+      "target": "bok38-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-235",
+      "target": "bok18-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-235",
+      "target": "bok36-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-97",
+      "target": "bok71-89",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-97",
+      "target": "bok25-81",
+      "type": "parent_of"
+    }
+  ]
+}

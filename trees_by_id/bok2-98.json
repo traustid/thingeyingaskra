@@ -1,0 +1,38 @@
+{
+  "root_id": "bok2-98",
+  "nodes": [
+    {
+      "id": "bok2-98",
+      "label": "Anna Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok37-114",
+      "label": "Jón Björnsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok39-121",
+      "label": "Jón Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1776
+    }
+  ],
+  "links": [
+    {
+      "source": "bok2-98",
+      "target": "bok37-114",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok2-98",
+      "target": "bok39-121",
+      "type": "parent_of"
+    }
+  ]
+}

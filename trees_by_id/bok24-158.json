@@ -1,0 +1,108 @@
+{
+  "root_id": "bok24-158",
+  "nodes": [
+    {
+      "id": "bok24-158",
+      "label": "Gunnlaugur Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok21-120",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok41-75",
+      "label": "Jón Oddsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok72-63",
+      "label": "Þuríður Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok66-148",
+      "label": "Sveinn Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok58-296",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok72-38",
+      "label": "Þuríður Gunnlaugsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok63-97",
+      "label": "Sigurjón Gunnlaugsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1844
+    }
+  ],
+  "links": [
+    {
+      "source": "bok24-158",
+      "target": "bok21-120",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok41-75",
+      "target": "bok24-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-63",
+      "target": "bok24-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-75",
+      "target": "bok66-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-75",
+      "target": "bok58-296",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-63",
+      "target": "bok66-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-63",
+      "target": "bok58-296",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-158",
+      "target": "bok72-38",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-158",
+      "target": "bok63-97",
+      "type": "parent_of"
+    }
+  ]
+}

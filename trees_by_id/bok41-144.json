@@ -1,0 +1,98 @@
+{
+  "root_id": "bok41-144",
+  "nodes": [
+    {
+      "id": "bok41-144",
+      "label": "Jón Sæmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok70-292",
+      "label": "Þórný Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok36-183",
+      "label": "Jóhannes Sæmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok13-205",
+      "label": "Friðrik Sæmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok48-200",
+      "label": "Kristján Sæmundsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok24-117",
+      "label": "Gunnar Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1884
+    },
+    {
+      "id": "bok54-19",
+      "label": "Óli Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1886
+    },
+    {
+      "id": "bok33-110",
+      "label": "Jakobína Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1889
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-292",
+      "target": "bok41-144",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-292",
+      "target": "bok36-183",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-292",
+      "target": "bok13-205",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-292",
+      "target": "bok48-200",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-144",
+      "target": "bok24-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-144",
+      "target": "bok54-19",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-144",
+      "target": "bok33-110",
+      "type": "parent_of"
+    }
+  ]
+}

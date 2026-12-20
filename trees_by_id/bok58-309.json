@@ -1,0 +1,122 @@
+{
+  "root_id": "bok58-309",
+  "nodes": [
+    {
+      "id": "bok58-309",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok50-44",
+      "label": "Magnús Gíslason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok19-215",
+      "label": "Guðrún Eiríksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok18-118",
+      "label": "Guðný Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok65-289",
+      "label": "Steinunn Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok64-214",
+      "label": "Soffía Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok11-157",
+      "label": "Eiríkur Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok22-109",
+      "label": "Guðrún Magnúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok14-125",
+      "label": "Gísli Magnússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok48-130",
+      "label": "Kristján Magnússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1866
+    }
+  ],
+  "links": [
+    {
+      "source": "bok58-309",
+      "target": "bok50-44",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok19-215",
+      "target": "bok58-309",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-215",
+      "target": "bok18-118",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-215",
+      "target": "bok65-289",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-215",
+      "target": "bok64-214",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-215",
+      "target": "bok11-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-309",
+      "target": "bok22-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-309",
+      "target": "bok14-125",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-309",
+      "target": "bok48-130",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "root_id": "bok35-167",
+  "nodes": [
+    {
+      "id": "bok35-167",
+      "label": "Jóhanna Þórarinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok9-50",
+      "label": "Björn Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok69-192",
+      "label": "Þórarinn Hallgrímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok16-12",
+      "label": "Guðlaug Benediktsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1792
+    },
+    {
+      "id": "bok68-82",
+      "label": "Valgerður Þórarinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok25-296",
+      "label": "Hálfdan Þórarinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok24-69",
+      "label": "Guðrún Þórarinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok26-60",
+      "label": "Hallgrímur Björnsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok32-278",
+      "label": "Ingveldur Þórarinsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok21-60",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1732
+    },
+    {
+      "id": "bok16-64",
+      "label": "Guðlaug Þórarinsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok35-122",
+      "label": "Jóhanna María Björnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok2-83",
+      "label": "Anna Jónasína Björnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1857
+    }
+  ],
+  "links": [
+    {
+      "source": "bok35-167",
+      "target": "bok9-50",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok69-192",
+      "target": "bok35-167",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-12",
+      "target": "bok35-167",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-192",
+      "target": "bok68-82",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-192",
+      "target": "bok25-296",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-192",
+      "target": "bok24-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-12",
+      "target": "bok68-82",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-12",
+      "target": "bok25-296",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-12",
+      "target": "bok24-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-60",
+      "target": "bok69-192",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-278",
+      "target": "bok69-192",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-60",
+      "target": "bok32-278",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-60",
+      "target": "bok16-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-167",
+      "target": "bok35-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-167",
+      "target": "bok2-83",
+      "type": "parent_of"
+    }
+  ]
+}

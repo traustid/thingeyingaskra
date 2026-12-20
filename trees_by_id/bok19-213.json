@@ -1,0 +1,122 @@
+{
+  "root_id": "bok19-213",
+  "nodes": [
+    {
+      "id": "bok19-213",
+      "label": "Guðrún Eiríksdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok10-70",
+      "label": "Davíð Sigurðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok47-169",
+      "label": "Kristlaug Davíðsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok1-232",
+      "label": "Andrés Davíðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok10-73",
+      "label": "Davíð Valdimarsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok16-99",
+      "label": "Guðlaugur Valdimarsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1861
+    },
+    {
+      "id": "bok16-98",
+      "label": "Guðlaugur Valdimarsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok44-308",
+      "label": "Kristbjörg Valdimarsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok67-97",
+      "label": "Tryggvi Valdimarsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok46-67",
+      "label": "Kristín Valdimarsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1868
+    }
+  ],
+  "links": [
+    {
+      "source": "bok19-213",
+      "target": "bok10-70",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok19-213",
+      "target": "bok47-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-213",
+      "target": "bok1-232",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-169",
+      "target": "bok10-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-169",
+      "target": "bok16-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-169",
+      "target": "bok16-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-169",
+      "target": "bok44-308",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-169",
+      "target": "bok67-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-169",
+      "target": "bok46-67",
+      "type": "parent_of"
+    }
+  ]
+}

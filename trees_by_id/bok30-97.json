@@ -1,0 +1,38 @@
+{
+  "root_id": "bok30-97",
+  "nodes": [
+    {
+      "id": "bok30-97",
+      "label": "Hólmfríður Jónína Halldórsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok12-78",
+      "label": "Elín Sigfúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok60-119",
+      "label": "Sigurbjörg Halldórsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1862
+    }
+  ],
+  "links": [
+    {
+      "source": "bok12-78",
+      "target": "bok30-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-78",
+      "target": "bok60-119",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok51-189",
+  "nodes": [
+    {
+      "id": "bok51-189",
+      "label": "Margrét Stefánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok67-31",
+      "label": "Tómas Ólafsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok59-188",
+      "label": "Sigríður Tómasdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1829
+    }
+  ],
+  "links": [
+    {
+      "source": "bok51-189",
+      "target": "bok67-31",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok51-189",
+      "target": "bok59-188",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok41-226",
+  "nodes": [
+    {
+      "id": "bok41-226",
+      "label": "Jón Snorrason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok64-174",
+      "label": "Snorri Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok62-170",
+      "label": "Sigurður Snorrason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1870
+    }
+  ],
+  "links": [
+    {
+      "source": "bok64-174",
+      "target": "bok41-226",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-174",
+      "target": "bok62-170",
+      "type": "parent_of"
+    }
+  ]
+}

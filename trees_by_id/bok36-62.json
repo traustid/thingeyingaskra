@@ -1,0 +1,38 @@
+{
+  "root_id": "bok36-62",
+  "nodes": [
+    {
+      "id": "bok36-62",
+      "label": "Jóhannes Gunnarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok60-132",
+      "label": "Sigurbjörg Jóhannesdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok22-88",
+      "label": "Guðrún Kristbjörg Jóhannesdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1871
+    }
+  ],
+  "links": [
+    {
+      "source": "bok36-62",
+      "target": "bok60-132",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok36-62",
+      "target": "bok22-88",
+      "type": "parent_of"
+    }
+  ]
+}

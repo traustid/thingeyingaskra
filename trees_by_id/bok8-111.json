@@ -1,0 +1,38 @@
+{
+  "root_id": "bok8-111",
+  "nodes": [
+    {
+      "id": "bok8-111",
+      "label": "Björg Stefanía Sigfúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok57-135",
+      "label": "Sigfús Guðmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok52-211",
+      "label": "Matthildur Torfadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1836
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-135",
+      "target": "bok8-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok52-211",
+      "target": "bok8-111",
+      "type": "parent_of"
+    }
+  ]
+}

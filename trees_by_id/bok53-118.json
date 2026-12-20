@@ -1,0 +1,96 @@
+{
+  "root_id": "bok53-118",
+  "nodes": [
+    {
+      "id": "bok53-118",
+      "label": "Ólafur Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok4-150",
+      "label": "Árni Ólafsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok21-86",
+      "label": "Guðrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok37-27",
+      "label": "Jón Árnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok18-22",
+      "label": "Guðný Árnadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok39-99",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok65-330",
+      "label": "Steinunn Þorsteinsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1738
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-150",
+      "target": "bok53-118",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-86",
+      "target": "bok53-118",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-150",
+      "target": "bok37-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-150",
+      "target": "bok18-22",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-86",
+      "target": "bok37-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-86",
+      "target": "bok18-22",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-99",
+      "target": "bok21-86",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-330",
+      "target": "bok21-86",
+      "type": "parent_of"
+    }
+  ]
+}

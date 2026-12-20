@@ -1,0 +1,38 @@
+{
+  "root_id": "bok32-38",
+  "nodes": [
+    {
+      "id": "bok32-38",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1762
+    },
+    {
+      "id": "bok61-129",
+      "label": "Sigurður Ingjaldsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok44-144",
+      "label": "Ketilríður Sigurðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1805
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-38",
+      "target": "bok61-129",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok32-38",
+      "target": "bok44-144",
+      "type": "parent_of"
+    }
+  ]
+}

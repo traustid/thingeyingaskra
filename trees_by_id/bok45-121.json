@@ -1,0 +1,50 @@
+{
+  "root_id": "bok45-121",
+  "nodes": [
+    {
+      "id": "bok45-121",
+      "label": "Kristín Gunnlaugsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1898
+    },
+    {
+      "id": "bok24-173",
+      "label": "Gunnlaugur Stefánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok20-153",
+      "label": "Guðrún Sigríður Gunnlaugsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok23-103",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1829
+    }
+  ],
+  "links": [
+    {
+      "source": "bok24-173",
+      "target": "bok45-121",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-173",
+      "target": "bok20-153",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-103",
+      "target": "bok24-173",
+      "type": "parent_of"
+    }
+  ]
+}

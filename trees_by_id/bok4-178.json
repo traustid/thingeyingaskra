@@ -1,0 +1,84 @@
+{
+  "root_id": "bok4-178",
+  "nodes": [
+    {
+      "id": "bok4-178",
+      "label": "Árni Þórarinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok69-183",
+      "label": "Þórarinn Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok2-100",
+      "label": "Anna Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok24-67",
+      "label": "Guðrún Þórarinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok70-243",
+      "label": "Þórey Þórarinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok24-70",
+      "label": "Guðrún Þórarinsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1725
+    }
+  ],
+  "links": [
+    {
+      "source": "bok69-183",
+      "target": "bok4-178",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-100",
+      "target": "bok4-178",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-183",
+      "target": "bok24-67",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-183",
+      "target": "bok70-243",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-100",
+      "target": "bok24-67",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-100",
+      "target": "bok70-243",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-70",
+      "target": "bok69-183",
+      "type": "parent_of"
+    }
+  ]
+}

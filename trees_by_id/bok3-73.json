@@ -1,0 +1,38 @@
+{
+  "root_id": "bok3-73",
+  "nodes": [
+    {
+      "id": "bok3-73",
+      "label": "Ari Bjarnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok7-76",
+      "label": "Bjarni Arason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok57-125",
+      "label": "Sigfús Hermann Bjarnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1897
+    }
+  ],
+  "links": [
+    {
+      "source": "bok7-76",
+      "target": "bok3-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-76",
+      "target": "bok57-125",
+      "type": "parent_of"
+    }
+  ]
+}

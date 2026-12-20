@@ -1,0 +1,216 @@
+{
+  "root_id": "bok17-200",
+  "nodes": [
+    {
+      "id": "bok17-200",
+      "label": "Guðni Þorkelsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok70-109",
+      "label": "Þorkell Torfason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok44-262",
+      "label": "Kristbjörg Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok64-92",
+      "label": "Sigurveig Þorkelsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok62-203",
+      "label": "Sigurður Þorkelsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok38-153",
+      "label": "Jón Ingjaldsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok19-53",
+      "label": "Guðrún Andrésdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok1-234",
+      "label": "Andrés Eiríksson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1728
+    },
+    {
+      "id": "bok71-7",
+      "label": "Þorsteinn Andrésson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1756
+    },
+    {
+      "id": "bok47-50",
+      "label": "Kristjana Pálína Guðnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok44-223",
+      "label": "Kristbjörg Guðnadóttir (Rósa)",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok34-120",
+      "label": "Jóhann Guðnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok20-158",
+      "label": "Guðrún Sigurveig Guðnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok18-197",
+      "label": "Guðný Guðnadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok60-227",
+      "label": "Sigurbjörn Guðnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok10-171",
+      "label": "Jóhann Egill Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok1-127",
+      "label": "Aðalgeir Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1897
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-109",
+      "target": "bok17-200",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-262",
+      "target": "bok17-200",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-109",
+      "target": "bok64-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-109",
+      "target": "bok62-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-262",
+      "target": "bok64-92",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-262",
+      "target": "bok62-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-153",
+      "target": "bok44-262",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-53",
+      "target": "bok44-262",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-234",
+      "target": "bok19-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-234",
+      "target": "bok71-7",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-200",
+      "target": "bok47-50",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-200",
+      "target": "bok44-223",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-200",
+      "target": "bok34-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-200",
+      "target": "bok20-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-200",
+      "target": "bok18-197",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-200",
+      "target": "bok60-227",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-158",
+      "target": "bok10-171",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-158",
+      "target": "bok1-127",
+      "type": "parent_of"
+    }
+  ]
+}

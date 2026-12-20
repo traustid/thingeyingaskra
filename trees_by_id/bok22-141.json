@@ -1,0 +1,74 @@
+{
+  "root_id": "bok22-141",
+  "nodes": [
+    {
+      "id": "bok22-141",
+      "label": "Guðrún Ólafsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok66-42",
+      "label": "Steinvör Þorláksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok11-105",
+      "label": "Einar Ólafsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok13-204",
+      "label": "Friðrik Ólafsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok32-108",
+      "label": "Ingibjörg Ólafsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok66-30",
+      "label": "Steinvör Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1733
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-42",
+      "target": "bok22-141",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-42",
+      "target": "bok11-105",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-42",
+      "target": "bok13-204",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-42",
+      "target": "bok32-108",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-30",
+      "target": "bok66-42",
+      "type": "parent_of"
+    }
+  ]
+}

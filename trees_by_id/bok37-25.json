@@ -1,0 +1,38 @@
+{
+  "root_id": "bok37-25",
+  "nodes": [
+    {
+      "id": "bok37-25",
+      "label": "Jón Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1779
+    },
+    {
+      "id": "bok19-154",
+      "label": "Guðrún Björnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1754
+    },
+    {
+      "id": "bok19-156",
+      "label": "Guðrún Björnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1763
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-25",
+      "target": "bok19-154",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok37-25",
+      "target": "bok19-156",
+      "type": "spouse_of"
+    }
+  ]
+}

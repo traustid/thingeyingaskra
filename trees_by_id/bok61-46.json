@@ -1,0 +1,38 @@
+{
+  "root_id": "bok61-46",
+  "nodes": [
+    {
+      "id": "bok61-46",
+      "label": "Sigurður Björnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1791
+    },
+    {
+      "id": "bok52-131",
+      "label": "María Sæmundsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok36-187",
+      "label": "Jóhannes Sigurðsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1816
+    }
+  ],
+  "links": [
+    {
+      "source": "bok61-46",
+      "target": "bok52-131",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok61-46",
+      "target": "bok36-187",
+      "type": "parent_of"
+    }
+  ]
+}

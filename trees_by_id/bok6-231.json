@@ -1,0 +1,72 @@
+{
+  "root_id": "bok6-231",
+  "nodes": [
+    {
+      "id": "bok6-231",
+      "label": "Benedikt Þorgrímsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok70-75",
+      "label": "Þorgrímur Þorgrímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1750
+    },
+    {
+      "id": "bok25-138",
+      "label": "Halldóra Benediktsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok70-76",
+      "label": "Þorgrímur Þorgrímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok60-191",
+      "label": "Sigurbjörg Þorgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1788
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-75",
+      "target": "bok6-231",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-138",
+      "target": "bok6-231",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-75",
+      "target": "bok70-76",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-75",
+      "target": "bok60-191",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-138",
+      "target": "bok70-76",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-138",
+      "target": "bok60-191",
+      "type": "parent_of"
+    }
+  ]
+}

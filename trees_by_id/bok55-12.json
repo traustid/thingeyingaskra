@@ -1,0 +1,62 @@
+{
+  "root_id": "bok55-12",
+  "nodes": [
+    {
+      "id": "bok55-12",
+      "label": "Pálína Grímsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok14-181",
+      "label": "Grímur Jóhannesson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok36-45",
+      "label": "Jóhannes Grímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok67-141",
+      "label": "Valdimar Grímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok12-99",
+      "label": "Elína Grímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1865
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-181",
+      "target": "bok55-12",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-181",
+      "target": "bok36-45",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-181",
+      "target": "bok67-141",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-181",
+      "target": "bok12-99",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "root_id": "bok35-128",
+  "nodes": [
+    {
+      "id": "bok35-128",
+      "label": "Jóhanna Ólína Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok4-28",
+      "label": "Árni Bjarnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok20-134",
+      "label": "Guðrún Indriðadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1826
+    },
+    {
+      "id": "bok34-122",
+      "label": "Jóhann Arnason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1855
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-28",
+      "target": "bok35-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-134",
+      "target": "bok35-128",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-28",
+      "target": "bok34-122",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-134",
+      "target": "bok34-122",
+      "type": "parent_of"
+    }
+  ]
+}

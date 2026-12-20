@@ -1,0 +1,50 @@
+{
+  "root_id": "bok39-42",
+  "nodes": [
+    {
+      "id": "bok39-42",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok32-199",
+      "label": "Ingiríður Þorkelsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok39-66",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok39-163",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    }
+  ],
+  "links": [
+    {
+      "source": "bok32-199",
+      "target": "bok39-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-199",
+      "target": "bok39-66",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-199",
+      "target": "bok39-163",
+      "type": "parent_of"
+    }
+  ]
+}

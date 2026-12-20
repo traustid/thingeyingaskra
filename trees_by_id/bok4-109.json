@@ -1,0 +1,89 @@
+{
+  "root_id": "bok4-109",
+  "nodes": [
+    {
+      "id": "bok4-109",
+      "label": "Árni Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1782
+    },
+    {
+      "id": "bok39-86",
+      "label": "Jón Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1740
+    },
+    {
+      "id": "bok50-147",
+      "label": "Málfríður Árnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1750
+    },
+    {
+      "id": "bok64-286",
+      "label": "Sólveig Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok50-81",
+      "label": "Magnús Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok39-39",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1792
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-86",
+      "target": "bok4-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-147",
+      "target": "bok4-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-86",
+      "target": "bok64-286",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-86",
+      "target": "bok50-81",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-86",
+      "target": "bok39-39",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-147",
+      "target": "bok64-286",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-147",
+      "target": "bok50-81",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-147",
+      "target": "bok39-39",
+      "type": "parent_of"
+    }
+  ]
+}

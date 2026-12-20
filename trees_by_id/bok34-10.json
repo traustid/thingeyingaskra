@@ -1,0 +1,50 @@
+{
+  "root_id": "bok34-10",
+  "nodes": [
+    {
+      "id": "bok34-10",
+      "label": "Jóakim Jóakimsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1886
+    },
+    {
+      "id": "bok34-11",
+      "label": "Jóakim Jóakimsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1844
+    },
+    {
+      "id": "bok34-6",
+      "label": "Jóakim Björnsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok58-48",
+      "label": "Sigríður Benjamínsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1808
+    }
+  ],
+  "links": [
+    {
+      "source": "bok34-11",
+      "target": "bok34-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-6",
+      "target": "bok34-11",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok58-48",
+      "target": "bok34-11",
+      "type": "parent_of"
+    }
+  ]
+}

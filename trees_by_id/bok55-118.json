@@ -1,0 +1,38 @@
+{
+  "root_id": "bok55-118",
+  "nodes": [
+    {
+      "id": "bok55-118",
+      "label": "Páll Pálsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok55-131",
+      "label": "Páll Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok44-22",
+      "label": "Karítas Pálsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1803
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-131",
+      "target": "bok55-118",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-131",
+      "target": "bok44-22",
+      "type": "parent_of"
+    }
+  ]
+}

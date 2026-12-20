@@ -1,0 +1,89 @@
+{
+  "root_id": "bok64-136",
+  "nodes": [
+    {
+      "id": "bok64-136",
+      "label": "Skúli Vigfússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok68-141",
+      "label": "Vigfús Halldórsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok19-98",
+      "label": "Guðrún Bárðardóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok65-327",
+      "label": "Steinunn Vigfúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok24-20",
+      "label": "Guðrún Vigfúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok41-312",
+      "label": "Jón Vigfússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1797
+    }
+  ],
+  "links": [
+    {
+      "source": "bok68-141",
+      "target": "bok64-136",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-98",
+      "target": "bok64-136",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-141",
+      "target": "bok65-327",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-141",
+      "target": "bok24-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-141",
+      "target": "bok41-312",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-98",
+      "target": "bok65-327",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-98",
+      "target": "bok24-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-98",
+      "target": "bok41-312",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "root_id": "bok33-130",
+  "nodes": [
+    {
+      "id": "bok33-130",
+      "label": "Jakobína Sigfúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1888
+    },
+    {
+      "id": "bok57-168",
+      "label": "Sigfús Vigfússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok18-213",
+      "label": "Guðný Soffía Guðjónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok68-154",
+      "label": "Vigfús Sigfússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1893
+    },
+    {
+      "id": "bok9-85",
+      "label": "Björn Sigfússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok35-138",
+      "label": "Jóhanna Sigfúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1899
+    },
+    {
+      "id": "bok5-6",
+      "label": "Ása Ásbjörnsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok15-216",
+      "label": "Guðjón Eiríksson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok35-152",
+      "label": "Jóhanna Soffía Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1829
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-168",
+      "target": "bok33-130",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-213",
+      "target": "bok33-130",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-168",
+      "target": "bok68-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-168",
+      "target": "bok9-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-168",
+      "target": "bok35-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-213",
+      "target": "bok68-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-213",
+      "target": "bok9-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-213",
+      "target": "bok35-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-6",
+      "target": "bok57-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok15-216",
+      "target": "bok18-213",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok35-152",
+      "target": "bok18-213",
+      "type": "parent_of"
+    }
+  ]
+}

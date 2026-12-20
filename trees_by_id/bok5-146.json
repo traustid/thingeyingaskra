@@ -1,0 +1,38 @@
+{
+  "root_id": "bok5-146",
+  "nodes": [
+    {
+      "id": "bok5-146",
+      "label": "Ástríður Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok11-24",
+      "label": "Einar Brynjólfsson Sivertsen",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok23-25",
+      "label": "Guðrún Pálsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1819
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-24",
+      "target": "bok5-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-25",
+      "target": "bok5-146",
+      "type": "parent_of"
+    }
+  ]
+}

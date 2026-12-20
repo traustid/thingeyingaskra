@@ -1,0 +1,38 @@
+{
+  "root_id": "bok20-69",
+  "nodes": [
+    {
+      "id": "bok20-69",
+      "label": "Guðrún Guðnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok53-101",
+      "label": "Oddur Ólafsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok22-132",
+      "label": "Guðrún Oddsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1829
+    }
+  ],
+  "links": [
+    {
+      "source": "bok20-69",
+      "target": "bok53-101",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok20-69",
+      "target": "bok22-132",
+      "type": "parent_of"
+    }
+  ]
+}

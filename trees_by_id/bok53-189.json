@@ -1,0 +1,50 @@
+{
+  "root_id": "bok53-189",
+  "nodes": [
+    {
+      "id": "bok53-189",
+      "label": "Ólafur Oddsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok10-98",
+      "label": "Dýrleif Jóhannesdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok60-168",
+      "label": "Sigurbjörg Ólafsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok56-236",
+      "label": "Rósída Ólafsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1859
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-189",
+      "target": "bok10-98",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok53-189",
+      "target": "bok60-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-189",
+      "target": "bok56-236",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok72-117",
+  "nodes": [
+    {
+      "id": "bok72-117",
+      "label": "Þuríður Þorsteinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1779
+    },
+    {
+      "id": "bok48-169",
+      "label": "Kristján Sigurðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1782
+    },
+    {
+      "id": "bok62-72",
+      "label": "Sigurður Kristjánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1813
+    }
+  ],
+  "links": [
+    {
+      "source": "bok72-117",
+      "target": "bok48-169",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok72-117",
+      "target": "bok62-72",
+      "type": "parent_of"
+    }
+  ]
+}

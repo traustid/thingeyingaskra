@@ -1,0 +1,214 @@
+{
+  "root_id": "bok64-68",
+  "nodes": [
+    {
+      "id": "bok64-68",
+      "label": "Sigurveig Jónatansdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok38-143",
+      "label": "Jón Indriðason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok42-271",
+      "label": "Jónatan Ísleifsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok47-201",
+      "label": "Kristrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok32-291",
+      "label": "Ísleifur Magnússon",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok12-55",
+      "label": "Elín Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok50-46",
+      "label": "Magnús Grímsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok9-148",
+      "label": "Bríet Rafnsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok41-88",
+      "label": "Jón Ólafsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok54-67",
+      "label": "Ólöf Bjarnadóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok6-263",
+      "label": "Benjamín Magnússon",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok62-19",
+      "label": "Sigurður Jónsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1803
+    },
+    {
+      "id": "bok36-113",
+      "label": "Jóhannes Jónsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok17-39",
+      "label": "Guðmundur Jónsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok69-60",
+      "label": "Þorbjörg Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok47-199",
+      "label": "Kristrún Jóna Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1896
+    }
+  ],
+  "links": [
+    {
+      "source": "bok64-68",
+      "target": "bok38-143",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok42-271",
+      "target": "bok64-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-201",
+      "target": "bok64-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-291",
+      "target": "bok42-271",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-55",
+      "target": "bok42-271",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-46",
+      "target": "bok32-291",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-148",
+      "target": "bok32-291",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-88",
+      "target": "bok12-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-67",
+      "target": "bok12-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-46",
+      "target": "bok6-263",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-148",
+      "target": "bok6-263",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-88",
+      "target": "bok62-19",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-88",
+      "target": "bok36-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-88",
+      "target": "bok17-39",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-67",
+      "target": "bok62-19",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-67",
+      "target": "bok36-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-67",
+      "target": "bok17-39",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-68",
+      "target": "bok69-60",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-68",
+      "target": "bok47-199",
+      "type": "parent_of"
+    }
+  ]
+}

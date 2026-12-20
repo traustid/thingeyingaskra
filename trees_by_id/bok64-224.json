@@ -1,0 +1,50 @@
+{
+  "root_id": "bok64-224",
+  "nodes": [
+    {
+      "id": "bok64-224",
+      "label": "Soffía Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok50-22",
+      "label": "Magnús Björnsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok9-108",
+      "label": "Björn Þorgeirsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok63-164",
+      "label": "Sigurlaug Arngrímsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1759
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-22",
+      "target": "bok64-224",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-108",
+      "target": "bok50-22",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok63-164",
+      "target": "bok50-22",
+      "type": "parent_of"
+    }
+  ]
+}

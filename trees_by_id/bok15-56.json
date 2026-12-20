@@ -1,0 +1,50 @@
+{
+  "root_id": "bok15-56",
+  "nodes": [
+    {
+      "id": "bok15-56",
+      "label": "Guðbjörg Hannesdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok26-186",
+      "label": "Hannes Oddsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok53-66",
+      "label": "Oddi Markússon",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1754
+    },
+    {
+      "id": "bok71-208",
+      "label": "Þórunn Þorláksdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1759
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-186",
+      "target": "bok15-56",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-66",
+      "target": "bok26-186",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-208",
+      "target": "bok26-186",
+      "type": "parent_of"
+    }
+  ]
+}

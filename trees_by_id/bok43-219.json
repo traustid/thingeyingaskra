@@ -1,0 +1,38 @@
+{
+  "root_id": "bok43-219",
+  "nodes": [
+    {
+      "id": "bok43-219",
+      "label": "Júlíana Steinunn Kristjánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok46-165",
+      "label": "Kristján Brynjólfsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1811
+    },
+    {
+      "id": "bok19-52",
+      "label": "Guðrún Andrésdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1826
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-165",
+      "target": "bok43-219",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-52",
+      "target": "bok43-219",
+      "type": "parent_of"
+    }
+  ]
+}

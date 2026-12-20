@@ -1,0 +1,197 @@
+{
+  "root_id": "bok29-129",
+  "nodes": [
+    {
+      "id": "bok29-129",
+      "label": "Hjálmar Jónasson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok58-294",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok42-44",
+      "label": "Jónas Einarsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok32-108",
+      "label": "Ingibjörg Ólafsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok58-225",
+      "label": "Sigríður Jónasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok51-85",
+      "label": "Margrét Jónasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok53-164",
+      "label": "Ólafur Jónasson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok11-33",
+      "label": "Einar Einarsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok28-30",
+      "label": "Helga Ólafsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok66-42",
+      "label": "Steinvör Þorláksdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok66-30",
+      "label": "Steinvör Jónsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok38-138",
+      "label": "Jón Hjálmarsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok20-127",
+      "label": "Guðrún Hjálmarsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok29-124",
+      "label": "Hjálmar Hjálmarsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok29-130",
+      "label": "Hjálmar Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1872
+    }
+  ],
+  "links": [
+    {
+      "source": "bok29-129",
+      "target": "bok58-294",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok42-44",
+      "target": "bok29-129",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-108",
+      "target": "bok29-129",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-44",
+      "target": "bok58-225",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-44",
+      "target": "bok51-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok42-44",
+      "target": "bok53-164",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-108",
+      "target": "bok58-225",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-108",
+      "target": "bok51-85",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-108",
+      "target": "bok53-164",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-33",
+      "target": "bok42-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-30",
+      "target": "bok42-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-42",
+      "target": "bok32-108",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-30",
+      "target": "bok66-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-129",
+      "target": "bok38-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-129",
+      "target": "bok20-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-129",
+      "target": "bok29-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-138",
+      "target": "bok29-130",
+      "type": "parent_of"
+    }
+  ]
+}

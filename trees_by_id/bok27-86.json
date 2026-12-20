@@ -1,0 +1,86 @@
+{
+  "root_id": "bok27-86",
+  "nodes": [
+    {
+      "id": "bok27-86",
+      "label": "Helga Hallsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1745
+    },
+    {
+      "id": "bok51-9",
+      "label": "Margrét Andrésdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok45-12",
+      "label": "Kristín Andrésdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok72-5",
+      "label": "Þuríður Andrésdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1785
+    },
+    {
+      "id": "bok32-169",
+      "label": "Ingibjörg Vigfúsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok28-107",
+      "label": "Helga Vigfúsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok48-210",
+      "label": "Kristján Vigfússon",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1826
+    }
+  ],
+  "links": [
+    {
+      "source": "bok27-86",
+      "target": "bok51-9",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-86",
+      "target": "bok45-12",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-86",
+      "target": "bok72-5",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-12",
+      "target": "bok32-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-12",
+      "target": "bok28-107",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-12",
+      "target": "bok48-210",
+      "type": "parent_of"
+    }
+  ]
+}

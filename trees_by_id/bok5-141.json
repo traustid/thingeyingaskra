@@ -1,0 +1,74 @@
+{
+  "root_id": "bok5-141",
+  "nodes": [
+    {
+      "id": "bok5-141",
+      "label": "Ásta María Haraldsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok26-238",
+      "label": "Haraldur Þorláksson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1848
+    },
+    {
+      "id": "bok29-157",
+      "label": "Lovísa Henríetta Níelsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok21-195",
+      "label": "Guðrún Jónsdóttir Nielsen",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok26-222",
+      "label": "Hansine Nielsen",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok66-186",
+      "label": "Sylvia Nielsína Nielsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1819
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-238",
+      "target": "bok5-141",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-157",
+      "target": "bok26-238",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-195",
+      "target": "bok29-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-195",
+      "target": "bok26-222",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok21-195",
+      "target": "bok66-186",
+      "type": "parent_of"
+    }
+  ]
+}

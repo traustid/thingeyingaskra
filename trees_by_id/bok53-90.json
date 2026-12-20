@@ -1,0 +1,50 @@
+{
+  "root_id": "bok53-90",
+  "nodes": [
+    {
+      "id": "bok53-90",
+      "label": "Oddur Bjarnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok56-214",
+      "label": "Rósa Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok35-119",
+      "label": "Jóhanna Margrét Oddsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok62-100",
+      "label": "Sigurður Oddsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1825
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-90",
+      "target": "bok56-214",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok53-90",
+      "target": "bok35-119",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-90",
+      "target": "bok62-100",
+      "type": "parent_of"
+    }
+  ]
+}

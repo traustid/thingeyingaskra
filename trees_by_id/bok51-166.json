@@ -1,0 +1,89 @@
+{
+  "root_id": "bok51-166",
+  "nodes": [
+    {
+      "id": "bok51-166",
+      "label": "Margrét Pétursdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok55-248",
+      "label": "Pétur Þorláksson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok32-165",
+      "label": "Ingibjörg Þorsteinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok31-62",
+      "label": "Indriði Pétursson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok70-149",
+      "label": "Þorlákur Pétursson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok41-124",
+      "label": "Jón Pétursson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1792
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-248",
+      "target": "bok51-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-165",
+      "target": "bok51-166",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-248",
+      "target": "bok31-62",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-248",
+      "target": "bok70-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-248",
+      "target": "bok41-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-165",
+      "target": "bok31-62",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-165",
+      "target": "bok70-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-165",
+      "target": "bok41-124",
+      "type": "parent_of"
+    }
+  ]
+}

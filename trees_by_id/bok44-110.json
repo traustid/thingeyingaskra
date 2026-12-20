@@ -1,0 +1,96 @@
+{
+  "root_id": "bok44-110",
+  "nodes": [
+    {
+      "id": "bok44-110",
+      "label": "Katrín Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1899
+    },
+    {
+      "id": "bok37-20",
+      "label": "Jón Arason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok19-30",
+      "label": "Guðríður Ólafsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok53-183",
+      "label": "Ólafur Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1889
+    },
+    {
+      "id": "bok44-16",
+      "label": "Karítas Halldóra Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok3-76",
+      "label": "Ari Jochumsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok44-116",
+      "label": "Katrín Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1824
+    }
+  ],
+  "links": [
+    {
+      "source": "bok37-20",
+      "target": "bok44-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-30",
+      "target": "bok44-110",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-20",
+      "target": "bok53-183",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok37-20",
+      "target": "bok44-16",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-30",
+      "target": "bok53-183",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-30",
+      "target": "bok44-16",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok3-76",
+      "target": "bok37-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-116",
+      "target": "bok37-20",
+      "type": "parent_of"
+    }
+  ]
+}

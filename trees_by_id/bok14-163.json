@@ -1,0 +1,38 @@
+{
+  "root_id": "bok14-163",
+  "nodes": [
+    {
+      "id": "bok14-163",
+      "label": "Grímur Grímsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok58-187",
+      "label": "Sigríður Ingiríðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok45-96",
+      "label": "Kristín Grímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1846
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-163",
+      "target": "bok58-187",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok14-163",
+      "target": "bok45-96",
+      "type": "parent_of"
+    }
+  ]
+}

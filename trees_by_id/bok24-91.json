@@ -1,0 +1,106 @@
+{
+  "root_id": "bok24-91",
+  "nodes": [
+    {
+      "id": "bok24-91",
+      "label": "Gunnar Einarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok11-41",
+      "label": "Einar Erlendsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok59-230",
+      "label": "Sigríður Þorsteinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok31-133",
+      "label": "Sigríður Ingibjörg Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok34-55",
+      "label": "Jóhann Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok24-149",
+      "label": "Gunnlaugur Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1853
+    },
+    {
+      "id": "bok10-78",
+      "label": "Dómhildur Ingibj. Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1860
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-41",
+      "target": "bok24-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-230",
+      "target": "bok24-91",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-41",
+      "target": "bok31-133",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-41",
+      "target": "bok34-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-41",
+      "target": "bok24-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-41",
+      "target": "bok10-78",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-230",
+      "target": "bok31-133",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-230",
+      "target": "bok34-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-230",
+      "target": "bok24-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-230",
+      "target": "bok10-78",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "root_id": "bok47-248",
+  "nodes": [
+    {
+      "id": "bok47-248",
+      "label": "Kristveig Marteinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok42-193",
+      "label": "Jónas Sigmundsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok52-171",
+      "label": "Marteinn Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok26-18",
+      "label": "Hallfríður Einarsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok66-29",
+      "label": "Steinvör Jónasdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok26-28",
+      "label": "Hallfríður Jónasdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok9-11",
+      "label": "Björn Hálfdanarson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok6-148",
+      "label": "Benedikt Hálfdanarson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1843
+    },
+    {
+      "id": "bok26-20",
+      "label": "Hallfríður Hálfdanardóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok69-117",
+      "label": "Þóra Hálfdanardóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok25-285",
+      "label": "Hálfdán Hálfdánarson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1854
+    }
+  ],
+  "links": [
+    {
+      "source": "bok47-248",
+      "target": "bok42-193",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok52-171",
+      "target": "bok47-248",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-18",
+      "target": "bok47-248",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-248",
+      "target": "bok66-29",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-248",
+      "target": "bok26-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-28",
+      "target": "bok9-11",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-28",
+      "target": "bok6-148",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-28",
+      "target": "bok26-20",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-28",
+      "target": "bok69-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-28",
+      "target": "bok25-285",
+      "type": "parent_of"
+    }
+  ]
+}

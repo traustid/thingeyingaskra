@@ -1,0 +1,72 @@
+{
+  "root_id": "bok4-115",
+  "nodes": [
+    {
+      "id": "bok4-115",
+      "label": "Árni Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok41-34",
+      "label": "Jón Kristjánsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok32-50",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok71-187",
+      "label": "Þórunn Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok62-37",
+      "label": "Sigurður Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1842
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-34",
+      "target": "bok4-115",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-50",
+      "target": "bok4-115",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-34",
+      "target": "bok71-187",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-34",
+      "target": "bok62-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-50",
+      "target": "bok71-187",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-50",
+      "target": "bok62-37",
+      "type": "parent_of"
+    }
+  ]
+}

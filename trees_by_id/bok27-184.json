@@ -1,0 +1,50 @@
+{
+  "root_id": "bok27-184",
+  "nodes": [
+    {
+      "id": "bok27-184",
+      "label": "Helga Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok6-62",
+      "label": "Baldvin Sigurðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok37-69",
+      "label": "Jón Baldvinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok37-71",
+      "label": "Jón Þorgrímur Baldvinsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1871
+    }
+  ],
+  "links": [
+    {
+      "source": "bok27-184",
+      "target": "bok6-62",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok27-184",
+      "target": "bok37-69",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-184",
+      "target": "bok37-71",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "root_id": "bok31-71",
+  "nodes": [
+    {
+      "id": "bok31-71",
+      "label": "Indriði Þorsteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok69-131",
+      "label": "Andrea Nikólína Þóra Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok69-142",
+      "label": "Þóra Kristjánsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok71-132",
+      "label": "Þorsteinn Þorsteinsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1786
+    },
+    {
+      "id": "bok68-31",
+      "label": "Valgerður Indriðadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1785
+    },
+    {
+      "id": "bok29-135",
+      "label": "Hjálmar Þorsteinsson, pr.",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1814
+    },
+    {
+      "id": "bok71-36",
+      "label": "Þorsteinn Grímsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1750
+    },
+    {
+      "id": "bok1-216",
+      "label": "Aldís Þorláksdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1755
+    },
+    {
+      "id": "bok31-55",
+      "label": "Indriði Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1755
+    },
+    {
+      "id": "bok43-138",
+      "label": "Jórunn Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1756
+    },
+    {
+      "id": "bok44-102",
+      "label": "Katrín Hallgrímsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1726
+    },
+    {
+      "id": "bok71-176",
+      "label": "Þórunn Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok25-214",
+      "label": "Halldóra Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok63-211",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok71-179",
+      "label": "Þórunn Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1772
+    }
+  ],
+  "links": [
+    {
+      "source": "bok31-71",
+      "target": "bok69-131",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok31-71",
+      "target": "bok69-142",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok71-132",
+      "target": "bok31-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-31",
+      "target": "bok31-71",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-132",
+      "target": "bok29-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-31",
+      "target": "bok29-135",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-36",
+      "target": "bok71-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-216",
+      "target": "bok71-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-55",
+      "target": "bok68-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok43-138",
+      "target": "bok68-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-102",
+      "target": "bok43-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-102",
+      "target": "bok71-176",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-102",
+      "target": "bok25-214",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-102",
+      "target": "bok63-211",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok44-102",
+      "target": "bok71-179",
+      "type": "parent_of"
+    }
+  ]
+}

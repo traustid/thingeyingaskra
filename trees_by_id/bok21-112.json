@@ -1,0 +1,55 @@
+{
+  "root_id": "bok21-112",
+  "nodes": [
+    {
+      "id": "bok21-112",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok41-345",
+      "label": "Jón Þorvarðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1755
+    },
+    {
+      "id": "bok20-41",
+      "label": "Guðrún Guðlaugsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok15-14",
+      "label": "Gróa Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    }
+  ],
+  "links": [
+    {
+      "source": "bok41-345",
+      "target": "bok21-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-41",
+      "target": "bok21-112",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-345",
+      "target": "bok15-14",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-41",
+      "target": "bok15-14",
+      "type": "parent_of"
+    }
+  ]
+}

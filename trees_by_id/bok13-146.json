@@ -1,0 +1,62 @@
+{
+  "root_id": "bok13-146",
+  "nodes": [
+    {
+      "id": "bok13-146",
+      "label": "Jónas Friðfinnur Jónasson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok23-104",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok23-73",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1817
+    },
+    {
+      "id": "bok2-34",
+      "label": "Anna Friðfinnsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok27-116",
+      "label": "Helga Jónasdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1836
+    }
+  ],
+  "links": [
+    {
+      "source": "bok13-146",
+      "target": "bok23-104",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok13-146",
+      "target": "bok23-73",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok2-34",
+      "target": "bok13-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-34",
+      "target": "bok27-116",
+      "type": "parent_of"
+    }
+  ]
+}

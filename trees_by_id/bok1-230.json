@@ -1,0 +1,110 @@
+{
+  "root_id": "bok1-230",
+  "nodes": [
+    {
+      "id": "bok1-230",
+      "label": "Andrés Arngrímsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok3-153",
+      "label": "Arngrímur Andrésson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok51-155",
+      "label": "Margrét Magnúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok50-131",
+      "label": "Magnús Sæmundsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok27-88",
+      "label": "Helga Helgadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok18-13",
+      "label": "Guðný Aradóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok51-10",
+      "label": "Margrét Aradóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok24-175",
+      "label": "Gunnlaugur Sæmundsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok32-276",
+      "label": "Ingveldur Sæmundsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1801
+    }
+  ],
+  "links": [
+    {
+      "source": "bok3-153",
+      "target": "bok1-230",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-155",
+      "target": "bok1-230",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-131",
+      "target": "bok51-155",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-88",
+      "target": "bok51-155",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-13",
+      "target": "bok50-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-10",
+      "target": "bok27-88",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-13",
+      "target": "bok24-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok18-13",
+      "target": "bok32-276",
+      "type": "parent_of"
+    }
+  ]
+}

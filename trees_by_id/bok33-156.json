@@ -1,0 +1,62 @@
+{
+  "root_id": "bok33-156",
+  "nodes": [
+    {
+      "id": "bok33-156",
+      "label": "Jarþrúður Halldórsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok33-157",
+      "label": "Jarþrúður Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok61-106",
+      "label": "Sigurður Halldórsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok33-155",
+      "label": "Jarþrúður Gísladóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1771
+    },
+    {
+      "id": "bok24-75",
+      "label": "Guðrún Þórðardóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1735
+    }
+  ],
+  "links": [
+    {
+      "source": "bok33-157",
+      "target": "bok33-156",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-157",
+      "target": "bok61-106",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-155",
+      "target": "bok33-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok24-75",
+      "target": "bok33-155",
+      "type": "parent_of"
+    }
+  ]
+}

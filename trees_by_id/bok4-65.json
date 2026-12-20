@@ -1,0 +1,62 @@
+{
+  "root_id": "bok4-65",
+  "nodes": [
+    {
+      "id": "bok4-65",
+      "label": "Árni Halldórsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok4-12",
+      "label": "Árni Árnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok4-21",
+      "label": "Árni Árnason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok4-22",
+      "label": "Árni Árnason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok27-15",
+      "label": "Helga Árnadóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1830
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-65",
+      "target": "bok4-12",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-12",
+      "target": "bok4-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-12",
+      "target": "bok4-22",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-12",
+      "target": "bok27-15",
+      "type": "parent_of"
+    }
+  ]
+}

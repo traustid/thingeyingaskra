@@ -1,0 +1,79 @@
+{
+  "root_id": "bok15-143",
+  "nodes": [
+    {
+      "id": "bok15-143",
+      "label": "Guðfinna Erlendsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok12-214",
+      "label": "Erlendur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok59-171",
+      "label": "Sigríður Sveinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok61-67",
+      "label": "Sigurður Erlendsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok66-175",
+      "label": "Sveinn Tómasson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1736
+    },
+    {
+      "id": "bok2-99",
+      "label": "Anna Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1742
+    }
+  ],
+  "links": [
+    {
+      "source": "bok12-214",
+      "target": "bok15-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-171",
+      "target": "bok15-143",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-214",
+      "target": "bok61-67",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-171",
+      "target": "bok61-67",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-175",
+      "target": "bok59-171",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok2-99",
+      "target": "bok59-171",
+      "type": "parent_of"
+    }
+  ]
+}

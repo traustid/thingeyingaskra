@@ -1,0 +1,50 @@
+{
+  "root_id": "bok57-165",
+  "nodes": [
+    {
+      "id": "bok57-165",
+      "label": "Sigfús Stefánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1865
+    },
+    {
+      "id": "bok23-103",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok7-43",
+      "label": "Bergþóra Stefanía Stefánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok24-173",
+      "label": "Gunnlaugur Stefánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1868
+    }
+  ],
+  "links": [
+    {
+      "source": "bok23-103",
+      "target": "bok57-165",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-103",
+      "target": "bok7-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-103",
+      "target": "bok24-173",
+      "type": "parent_of"
+    }
+  ]
+}

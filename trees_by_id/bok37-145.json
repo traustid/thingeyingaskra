@@ -1,0 +1,84 @@
+{
+  "root_id": "bok37-145",
+  "nodes": [
+    {
+      "id": "bok37-145",
+      "label": "Jón Einarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok11-128",
+      "label": "Einar Vigfússon",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1739
+    },
+    {
+      "id": "bok20-40",
+      "label": "Guðrún Guðlaugsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok31-7",
+      "label": "Illugi Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok37-150",
+      "label": "Jón Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1794
+    },
+    {
+      "id": "bok27-52",
+      "label": "Helga Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-128",
+      "target": "bok37-145",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-40",
+      "target": "bok37-145",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-128",
+      "target": "bok31-7",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-128",
+      "target": "bok37-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-128",
+      "target": "bok27-52",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-40",
+      "target": "bok37-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-40",
+      "target": "bok27-52",
+      "type": "parent_of"
+    }
+  ]
+}

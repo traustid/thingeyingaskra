@@ -1,0 +1,38 @@
+{
+  "root_id": "bok55-249",
+  "nodes": [
+    {
+      "id": "bok55-249",
+      "label": "Pétur Þorsteinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok69-251",
+      "label": "Þórdís Þórðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok48-143",
+      "label": "Kristján Pétursson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1790
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-249",
+      "target": "bok69-251",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok55-249",
+      "target": "bok48-143",
+      "type": "parent_of"
+    }
+  ]
+}

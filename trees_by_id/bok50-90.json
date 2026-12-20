@@ -1,0 +1,98 @@
+{
+  "root_id": "bok50-90",
+  "nodes": [
+    {
+      "id": "bok50-90",
+      "label": "Magnús Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok68-183",
+      "label": "Vilborg Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1829
+    },
+    {
+      "id": "bok41-53",
+      "label": "Jón Magnússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok59-45",
+      "label": "Sigríður Magnúsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok32-97",
+      "label": "Ingibjörg Magnúsdóttir.",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok62-96",
+      "label": "Sigurður Magnússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok50-27",
+      "label": "Magnús Björnsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok8-162",
+      "label": "Björn Björnsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1897
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-90",
+      "target": "bok68-183",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok50-90",
+      "target": "bok41-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-90",
+      "target": "bok59-45",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-90",
+      "target": "bok32-97",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-90",
+      "target": "bok62-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-97",
+      "target": "bok50-27",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-97",
+      "target": "bok8-162",
+      "type": "parent_of"
+    }
+  ]
+}

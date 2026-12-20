@@ -1,0 +1,101 @@
+{
+  "root_id": "bok4-40",
+  "nodes": [
+    {
+      "id": "bok4-40",
+      "label": "Árni Eiríksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok11-152",
+      "label": "Eiríkur Hallgrímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok27-13",
+      "label": "Helga Árnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok25-151",
+      "label": "Halldóra Eiríksdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok7-60",
+      "label": "Bessi Eiríksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok16-70",
+      "label": "Guðlaugur Eiríksson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok4-185",
+      "label": "Árni Þorláksson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1729
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-152",
+      "target": "bok4-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-13",
+      "target": "bok4-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-152",
+      "target": "bok25-151",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-152",
+      "target": "bok7-60",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-152",
+      "target": "bok16-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-13",
+      "target": "bok25-151",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-13",
+      "target": "bok7-60",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-13",
+      "target": "bok16-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-185",
+      "target": "bok27-13",
+      "type": "parent_of"
+    }
+  ]
+}

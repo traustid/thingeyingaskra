@@ -1,0 +1,106 @@
+{
+  "root_id": "bok66-168",
+  "nodes": [
+    {
+      "id": "bok66-168",
+      "label": "Sveinn Sveinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok66-121",
+      "label": "Sveinn Andrésson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok59-11",
+      "label": "Sigríður Kolbeinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok1-252",
+      "label": "Andrés Sveinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok59-175",
+      "label": "Sigríður Sveinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok18-222",
+      "label": "Guðný Sveinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok44-176",
+      "label": "Kolbeinn Sveinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1809
+    }
+  ],
+  "links": [
+    {
+      "source": "bok66-121",
+      "target": "bok66-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-11",
+      "target": "bok66-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-121",
+      "target": "bok1-252",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-121",
+      "target": "bok59-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-121",
+      "target": "bok18-222",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-121",
+      "target": "bok44-176",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-11",
+      "target": "bok1-252",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-11",
+      "target": "bok59-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-11",
+      "target": "bok18-222",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-11",
+      "target": "bok44-176",
+      "type": "parent_of"
+    }
+  ]
+}

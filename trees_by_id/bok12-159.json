@@ -1,0 +1,79 @@
+{
+  "root_id": "bok12-159",
+  "nodes": [
+    {
+      "id": "bok12-159",
+      "label": "Elísabet Jóhannesdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1891
+    },
+    {
+      "id": "bok34-87",
+      "label": "Jóhann Jóakimsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok26-167",
+      "label": "Hanna Gísladóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok65-195",
+      "label": "Steindór Jóhannsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1892
+    },
+    {
+      "id": "bok14-103",
+      "label": "Gísli Jónasson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok56-54",
+      "label": "Rakel Jóhanna Jóhannsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1839
+    }
+  ],
+  "links": [
+    {
+      "source": "bok34-87",
+      "target": "bok12-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-167",
+      "target": "bok12-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok34-87",
+      "target": "bok65-195",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-167",
+      "target": "bok65-195",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-103",
+      "target": "bok26-167",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-54",
+      "target": "bok26-167",
+      "type": "parent_of"
+    }
+  ]
+}

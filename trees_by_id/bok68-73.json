@@ -1,0 +1,79 @@
+{
+  "root_id": "bok68-73",
+  "nodes": [
+    {
+      "id": "bok68-73",
+      "label": "Valgerður Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok62-145",
+      "label": "Sigurður Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok22-42",
+      "label": "Guðrún Jóhannesdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1852
+    },
+    {
+      "id": "bok62-159",
+      "label": "Sigurður Þorgrímur Sigurðsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1880
+    },
+    {
+      "id": "bok36-164",
+      "label": "Jóhannes Nikulásson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok71-194",
+      "label": "Þórunn Jósefsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1809
+    }
+  ],
+  "links": [
+    {
+      "source": "bok62-145",
+      "target": "bok68-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-42",
+      "target": "bok68-73",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok62-145",
+      "target": "bok62-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok22-42",
+      "target": "bok62-159",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-164",
+      "target": "bok22-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-194",
+      "target": "bok22-42",
+      "type": "parent_of"
+    }
+  ]
+}

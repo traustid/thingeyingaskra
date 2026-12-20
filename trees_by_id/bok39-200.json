@@ -1,0 +1,50 @@
+{
+  "root_id": "bok39-200",
+  "nodes": [
+    {
+      "id": "bok39-200",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok63-233",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok63-240",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok12-60",
+      "label": "Elín Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1864
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-200",
+      "target": "bok63-233",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-200",
+      "target": "bok63-240",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-200",
+      "target": "bok12-60",
+      "type": "parent_of"
+    }
+  ]
+}

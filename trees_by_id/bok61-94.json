@@ -1,0 +1,38 @@
+{
+  "root_id": "bok61-94",
+  "nodes": [
+    {
+      "id": "bok61-94",
+      "label": "Sigurður Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1883
+    },
+    {
+      "id": "bok69-242",
+      "label": "Þórdís Níelsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1847
+    },
+    {
+      "id": "bok53-39",
+      "label": "Níelsína Valdimarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1892
+    }
+  ],
+  "links": [
+    {
+      "source": "bok69-242",
+      "target": "bok61-94",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-242",
+      "target": "bok53-39",
+      "type": "parent_of"
+    }
+  ]
+}

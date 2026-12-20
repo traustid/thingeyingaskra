@@ -1,0 +1,55 @@
+{
+  "root_id": "bok38-104",
+  "nodes": [
+    {
+      "id": "bok38-104",
+      "label": "Jón Hallgrímsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok26-110",
+      "label": "Hallgrímur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok68-107",
+      "label": "Vigdís Einarsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok30-61",
+      "label": "Hólmfríður Hallgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1813
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-110",
+      "target": "bok38-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-107",
+      "target": "bok38-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-110",
+      "target": "bok30-61",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-107",
+      "target": "bok30-61",
+      "type": "parent_of"
+    }
+  ]
+}

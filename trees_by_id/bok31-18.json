@@ -1,0 +1,50 @@
+{
+  "root_id": "bok31-18",
+  "nodes": [
+    {
+      "id": "bok31-18",
+      "label": "Illugi Pétursson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1762
+    },
+    {
+      "id": "bok55-177",
+      "label": "Pétur Eiríksson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1728
+    },
+    {
+      "id": "bok17-104",
+      "label": "Guðmundur Pétursson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok54-6",
+      "label": "Ólífer Pétursson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1798
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-177",
+      "target": "bok31-18",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-177",
+      "target": "bok17-104",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-177",
+      "target": "bok54-6",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok7-21",
+  "nodes": [
+    {
+      "id": "bok7-21",
+      "label": "Bergljót Þórðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1717
+    },
+    {
+      "id": "bok32-36",
+      "label": "Ingibjörg Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok42-123",
+      "label": "Jónas Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok58-266",
+      "label": "Sigríður Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok55-104",
+      "label": "Páll Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1881
+    }
+  ],
+  "links": [
+    {
+      "source": "bok7-21",
+      "target": "bok32-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-36",
+      "target": "bok42-123",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-36",
+      "target": "bok58-266",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok32-36",
+      "target": "bok55-104",
+      "type": "parent_of"
+    }
+  ]
+}

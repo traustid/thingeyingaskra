@@ -1,0 +1,180 @@
+{
+  "root_id": "bok9-12",
+  "nodes": [
+    {
+      "id": "bok9-12",
+      "label": "Björn Halldórsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1823
+    },
+    {
+      "id": "bok58-78",
+      "label": "Sigríður Einarsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1819
+    },
+    {
+      "id": "bok25-28",
+      "label": "Halldór Björnsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok59-196",
+      "label": "Sigríður Vigfúsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok58-157",
+      "label": "Þórunn Sigríður Halldórsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok9-15",
+      "label": "Björn Halldórsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok69-100",
+      "label": "Þóra Björnsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1775
+    },
+    {
+      "id": "bok25-29",
+      "label": "Halldór Björnsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1743
+    },
+    {
+      "id": "bok69-226",
+      "label": "Þórdís Bjarnadóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1738
+    },
+    {
+      "id": "bok47-193",
+      "label": "Kristrún Halldórsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok8-43",
+      "label": "Björg Halldórsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1778
+    },
+    {
+      "id": "bok68-223",
+      "label": "Vilhjálmur Björnsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1846
+    },
+    {
+      "id": "bok66-80",
+      "label": "Svava Björnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok70-253",
+      "label": "Þórhallur Bjarnarson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1855
+    }
+  ],
+  "links": [
+    {
+      "source": "bok9-12",
+      "target": "bok58-78",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok25-28",
+      "target": "bok9-12",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok59-196",
+      "target": "bok9-12",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-28",
+      "target": "bok58-157",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-15",
+      "target": "bok25-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-100",
+      "target": "bok25-28",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-29",
+      "target": "bok9-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-226",
+      "target": "bok9-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-29",
+      "target": "bok47-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-29",
+      "target": "bok8-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-226",
+      "target": "bok47-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-226",
+      "target": "bok8-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-12",
+      "target": "bok68-223",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-12",
+      "target": "bok66-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-12",
+      "target": "bok70-253",
+      "type": "parent_of"
+    }
+  ]
+}

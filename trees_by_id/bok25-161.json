@@ -1,0 +1,122 @@
+{
+  "root_id": "bok25-161",
+  "nodes": [
+    {
+      "id": "bok25-161",
+      "label": "Halldóra Guðmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok70-65",
+      "label": "Þorgrímur Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok42-259",
+      "label": "Jónatan Eyjólfsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok41-330",
+      "label": "Jón Þorgrímsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok60-207",
+      "label": "Sigurbjörg Þorgrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok59-209",
+      "label": "Sigríður Þorgrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok42-269",
+      "label": "Jónatan Hjálmarsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok60-231",
+      "label": "Sigurbjörn Hjálmarsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1840
+    },
+    {
+      "id": "bok38-137",
+      "label": "Jón Hjálmarsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1845
+    },
+    {
+      "id": "bok46-235",
+      "label": "Kristján Hjálmarsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1851
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-161",
+      "target": "bok70-65",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok25-161",
+      "target": "bok42-259",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok25-161",
+      "target": "bok41-330",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-161",
+      "target": "bok60-207",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-161",
+      "target": "bok59-209",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-207",
+      "target": "bok42-269",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-207",
+      "target": "bok60-231",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-207",
+      "target": "bok38-137",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-207",
+      "target": "bok46-235",
+      "type": "parent_of"
+    }
+  ]
+}

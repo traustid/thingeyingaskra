@@ -1,0 +1,38 @@
+{
+  "root_id": "bok30-86",
+  "nodes": [
+    {
+      "id": "bok30-86",
+      "label": "Hólmfríður Jóhannesdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1835
+    },
+    {
+      "id": "bok25-109",
+      "label": "Halldór Pétursson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok12-36",
+      "label": "Elín Guðrún Halldórsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    }
+  ],
+  "links": [
+    {
+      "source": "bok30-86",
+      "target": "bok25-109",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok30-86",
+      "target": "bok12-36",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "root_id": "bok59-200",
+  "nodes": [
+    {
+      "id": "bok59-200",
+      "label": "Sigríður Þorbergsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok69-12",
+      "label": "Þorbergur Eiríksson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok1-253",
+      "label": "Andrés Þorbergsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1862
+    },
+    {
+      "id": "bok11-167",
+      "label": "Eiríkur Þorbergsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok6-228",
+      "label": "Benedikt Þorbergsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok59-201",
+      "label": "Sigríður Þorbergsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok41-344",
+      "label": "Jón Þorbergsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1878
+    }
+  ],
+  "links": [
+    {
+      "source": "bok59-200",
+      "target": "bok69-12",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-12",
+      "target": "bok1-253",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-12",
+      "target": "bok11-167",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-12",
+      "target": "bok6-228",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-12",
+      "target": "bok59-201",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-12",
+      "target": "bok41-344",
+      "type": "parent_of"
+    }
+  ]
+}

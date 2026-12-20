@@ -1,0 +1,38 @@
+{
+  "root_id": "bok16-195",
+  "nodes": [
+    {
+      "id": "bok16-195",
+      "label": "Guðmundur Hallgrímur Gottskálksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok14-153",
+      "label": "Gottskálk Þorkelsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok57-49",
+      "label": "Sesselja Gottskálksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1837
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-153",
+      "target": "bok16-195",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-49",
+      "target": "bok16-195",
+      "type": "parent_of"
+    }
+  ]
+}

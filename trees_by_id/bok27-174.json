@@ -1,0 +1,110 @@
+{
+  "root_id": "bok27-174",
+  "nodes": [
+    {
+      "id": "bok27-174",
+      "label": "Helga Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1822
+    },
+    {
+      "id": "bok4-100",
+      "label": "Árni Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok63-79",
+      "label": "Sigurjón Árnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok4-24",
+      "label": "Árni Árnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok63-80",
+      "label": "Sigurjón Árnason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok27-10",
+      "label": "Helga Árnadóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1887
+    },
+    {
+      "id": "bok10-158",
+      "label": "Eiður Árnason",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1890
+    },
+    {
+      "id": "bok10-93",
+      "label": "Dýrleif Árnadóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok66-78",
+      "label": "Svava Árnadóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1895
+    }
+  ],
+  "links": [
+    {
+      "source": "bok27-174",
+      "target": "bok4-100",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok27-174",
+      "target": "bok63-79",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-174",
+      "target": "bok4-24",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok27-174",
+      "target": "bok63-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-24",
+      "target": "bok27-10",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-24",
+      "target": "bok10-158",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-24",
+      "target": "bok10-93",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok4-24",
+      "target": "bok66-78",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok3-153",
+  "nodes": [
+    {
+      "id": "bok3-153",
+      "label": "Arngrímur Andrésson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1833
+    },
+    {
+      "id": "bok51-155",
+      "label": "Margrét Magnúsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1830
+    },
+    {
+      "id": "bok1-230",
+      "label": "Andrés Arngrímsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1871
+    }
+  ],
+  "links": [
+    {
+      "source": "bok3-153",
+      "target": "bok51-155",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok3-153",
+      "target": "bok1-230",
+      "type": "parent_of"
+    }
+  ]
+}

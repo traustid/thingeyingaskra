@@ -1,0 +1,38 @@
+{
+  "root_id": "bok43-117",
+  "nodes": [
+    {
+      "id": "bok43-117",
+      "label": "Jónída Sigríður Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1878
+    },
+    {
+      "id": "bok50-40",
+      "label": "Magnús Friðfinnsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok8-75",
+      "label": "Björg Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1843
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-40",
+      "target": "bok43-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-75",
+      "target": "bok43-117",
+      "type": "parent_of"
+    }
+  ]
+}

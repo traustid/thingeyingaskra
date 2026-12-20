@@ -1,0 +1,62 @@
+{
+  "root_id": "bok26-65",
+  "nodes": [
+    {
+      "id": "bok26-65",
+      "label": "Hallgrímur Davíðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok25-221",
+      "label": "Halldóra Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok1-11",
+      "label": "Aðalbjörg Ágústína Hallgrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok53-111",
+      "label": "Oktavía Guðný Hallgrímsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok26-130",
+      "label": "Hallgrímur Sigfússon",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1895
+    }
+  ],
+  "links": [
+    {
+      "source": "bok26-65",
+      "target": "bok25-221",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok26-65",
+      "target": "bok1-11",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok26-65",
+      "target": "bok53-111",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-11",
+      "target": "bok26-130",
+      "type": "parent_of"
+    }
+  ]
+}

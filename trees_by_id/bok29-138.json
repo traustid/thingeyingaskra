@@ -1,0 +1,67 @@
+{
+  "root_id": "bok29-138",
+  "nodes": [
+    {
+      "id": "bok29-138",
+      "label": "Hjalti Einarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok11-68",
+      "label": "Einar Hjaltason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1747
+    },
+    {
+      "id": "bok54-115",
+      "label": "Ólöf Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1747
+    },
+    {
+      "id": "bok27-53",
+      "label": "Helga Einarsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1782
+    },
+    {
+      "id": "bok8-168",
+      "label": "Björn Einarsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1786
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-68",
+      "target": "bok29-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-115",
+      "target": "bok29-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-68",
+      "target": "bok27-53",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-68",
+      "target": "bok8-168",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok54-115",
+      "target": "bok27-53",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok33-52",
+  "nodes": [
+    {
+      "id": "bok33-52",
+      "label": "Jakob Magnússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok58-98",
+      "label": "Sigríður Friðbjörnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok29-64",
+      "label": "Hermann Jakobsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok60-128",
+      "label": "Sigurbjörg Jakobsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok33-52",
+      "target": "bok58-98",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok33-52",
+      "target": "bok29-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-52",
+      "target": "bok60-128",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok14-94",
+  "nodes": [
+    {
+      "id": "bok14-94",
+      "label": "Gísli Guðmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok53-78",
+      "label": "Oddný Magnúsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1815
+    },
+    {
+      "id": "bok63-174",
+      "label": "Sigurlaug Gísladóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok53-69",
+      "label": "Oddný Gísladóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1858
+    }
+  ],
+  "links": [
+    {
+      "source": "bok14-94",
+      "target": "bok53-78",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok14-94",
+      "target": "bok63-174",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok14-94",
+      "target": "bok53-69",
+      "type": "parent_of"
+    }
+  ]
+}

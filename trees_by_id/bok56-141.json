@@ -1,0 +1,98 @@
+{
+  "root_id": "bok56-141",
+  "nodes": [
+    {
+      "id": "bok56-141",
+      "label": "Reinald Sveinsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok66-19",
+      "label": "Steinvör Guðlaugsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok66-125",
+      "label": "Sveinn Eyjólfsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1734
+    },
+    {
+      "id": "bok16-36",
+      "label": "Guðlaug Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1733
+    },
+    {
+      "id": "bok16-54",
+      "label": "Guðlaug Reinaldsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok61-64",
+      "label": "Sigurður Eiríksson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok25-150",
+      "label": "Halldóra Eiríksdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1836
+    },
+    {
+      "id": "bok42-258",
+      "label": "Jónatan Eiríksson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1842
+    }
+  ],
+  "links": [
+    {
+      "source": "bok56-141",
+      "target": "bok66-19",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok66-125",
+      "target": "bok56-141",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-36",
+      "target": "bok56-141",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-141",
+      "target": "bok16-54",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-54",
+      "target": "bok61-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-54",
+      "target": "bok25-150",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-54",
+      "target": "bok42-258",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "root_id": "bok55-148",
+  "nodes": [
+    {
+      "id": "bok55-148",
+      "label": "Páll Þorbergsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok53-11",
+      "label": "Nanna Jakobsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1869
+    },
+    {
+      "id": "bok33-59",
+      "label": "Jakob Pálsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1892
+    },
+    {
+      "id": "bok56-133",
+      "label": "Rebekka Pálsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok7-39",
+      "label": "Bergþóra Pálsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1896
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-148",
+      "target": "bok53-11",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok55-148",
+      "target": "bok33-59",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-148",
+      "target": "bok56-133",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok55-148",
+      "target": "bok7-39",
+      "type": "parent_of"
+    }
+  ]
+}

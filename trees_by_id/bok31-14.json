@@ -1,0 +1,38 @@
+{
+  "root_id": "bok31-14",
+  "nodes": [
+    {
+      "id": "bok31-14",
+      "label": "Illugi Indriðason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok19-157",
+      "label": "Guðrún Björnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok69-232",
+      "label": "Þórdís Illugadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1795
+    }
+  ],
+  "links": [
+    {
+      "source": "bok31-14",
+      "target": "bok19-157",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok31-14",
+      "target": "bok69-232",
+      "type": "parent_of"
+    }
+  ]
+}

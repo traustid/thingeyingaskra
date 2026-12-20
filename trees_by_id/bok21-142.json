@@ -1,0 +1,38 @@
+{
+  "root_id": "bok21-142",
+  "nodes": [
+    {
+      "id": "bok21-142",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1821
+    },
+    {
+      "id": "bok65-10",
+      "label": "Stefán Árnason",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok65-150",
+      "label": "Stefán Baldv. Stefánsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1863
+    }
+  ],
+  "links": [
+    {
+      "source": "bok21-142",
+      "target": "bok65-10",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok21-142",
+      "target": "bok65-150",
+      "type": "parent_of"
+    }
+  ]
+}

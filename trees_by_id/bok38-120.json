@@ -1,0 +1,149 @@
+{
+  "root_id": "bok38-120",
+  "nodes": [
+    {
+      "id": "bok38-120",
+      "label": "Jón Helgason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok63-213",
+      "label": "Sigurlaug Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok28-140",
+      "label": "Helgi Grímsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok8-9",
+      "label": "Björg Andrésdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok38-132",
+      "label": "Jóhann Helgason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok31-177",
+      "label": "Ingibjörg Helgadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1787
+    },
+    {
+      "id": "bok20-124",
+      "label": "Guðrún Helgadóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok8-78",
+      "label": "Björg Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok1-66",
+      "label": "Aðalbjörg Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok1-95",
+      "label": "Aðalbjörg Sigurðardóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok13-210",
+      "label": "Friðrik Vilhelm Sigurðsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1867
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-120",
+      "target": "bok63-213",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok28-140",
+      "target": "bok38-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-9",
+      "target": "bok38-120",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-140",
+      "target": "bok38-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-140",
+      "target": "bok31-177",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-140",
+      "target": "bok20-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-9",
+      "target": "bok38-132",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-9",
+      "target": "bok31-177",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-9",
+      "target": "bok20-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-120",
+      "target": "bok8-78",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-120",
+      "target": "bok1-66",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-66",
+      "target": "bok1-95",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-66",
+      "target": "bok13-210",
+      "type": "parent_of"
+    }
+  ]
+}

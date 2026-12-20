@@ -1,0 +1,50 @@
+{
+  "root_id": "bok69-33",
+  "nodes": [
+    {
+      "id": "bok69-33",
+      "label": "Þorbjörg (María) Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok40-38",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1856
+    },
+    {
+      "id": "bok11-96",
+      "label": "Einar Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok71-88",
+      "label": "Þorsteinn Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1888
+    }
+  ],
+  "links": [
+    {
+      "source": "bok69-33",
+      "target": "bok40-38",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok69-33",
+      "target": "bok11-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-33",
+      "target": "bok71-88",
+      "type": "parent_of"
+    }
+  ]
+}

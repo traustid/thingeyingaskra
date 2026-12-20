@@ -1,0 +1,50 @@
+{
+  "root_id": "bok43-188",
+  "nodes": [
+    {
+      "id": "bok43-188",
+      "label": "Jósías Rafnsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok44-127",
+      "label": "Katrín Sveinsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok33-77",
+      "label": "Jakobína-Albertína-Björg Jósíasdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1868
+    },
+    {
+      "id": "bok44-49",
+      "label": "Jósías Karl Kristjánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1895
+    }
+  ],
+  "links": [
+    {
+      "source": "bok43-188",
+      "target": "bok44-127",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok43-188",
+      "target": "bok33-77",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok33-77",
+      "target": "bok44-49",
+      "type": "parent_of"
+    }
+  ]
+}

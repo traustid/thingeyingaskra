@@ -1,0 +1,74 @@
+{
+  "root_id": "bok65-234",
+  "nodes": [
+    {
+      "id": "bok65-234",
+      "label": "Steinunn Árnadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok39-110",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok65-283",
+      "label": "Steinunn Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok65-284",
+      "label": "Steinunn Jónsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok53-171",
+      "label": "Ólafur Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok33-57",
+      "label": "Jakob Ólafsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1865
+    }
+  ],
+  "links": [
+    {
+      "source": "bok65-234",
+      "target": "bok39-110",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok65-234",
+      "target": "bok65-283",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-234",
+      "target": "bok65-284",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-234",
+      "target": "bok53-171",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok53-171",
+      "target": "bok33-57",
+      "type": "parent_of"
+    }
+  ]
+}

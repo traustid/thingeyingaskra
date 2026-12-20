@@ -1,0 +1,62 @@
+{
+  "root_id": "bok42-255",
+  "nodes": [
+    {
+      "id": "bok42-255",
+      "label": "Jónatan Einarsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok11-91",
+      "label": "Einar Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok30-226",
+      "label": "Hugrún Jónsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1781
+    },
+    {
+      "id": "bok38-146",
+      "label": "Jón Indriðason",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok30-224",
+      "label": "Hugrún Arngrímsdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1748
+    }
+  ],
+  "links": [
+    {
+      "source": "bok11-91",
+      "target": "bok42-255",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-226",
+      "target": "bok42-255",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-146",
+      "target": "bok30-226",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-224",
+      "target": "bok30-226",
+      "type": "parent_of"
+    }
+  ]
+}

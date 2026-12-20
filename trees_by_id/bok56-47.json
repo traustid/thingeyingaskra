@@ -1,0 +1,62 @@
+{
+  "root_id": "bok56-47",
+  "nodes": [
+    {
+      "id": "bok56-47",
+      "label": "Ragnhildur Sigmundsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1767
+    },
+    {
+      "id": "bok20-44",
+      "label": "Guðrún Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok51-49",
+      "label": "Margrét Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok69-38",
+      "label": "Þorbjörg Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok17-32",
+      "label": "Guðmundur Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1817
+    }
+  ],
+  "links": [
+    {
+      "source": "bok56-47",
+      "target": "bok20-44",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-47",
+      "target": "bok51-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok56-47",
+      "target": "bok69-38",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok51-49",
+      "target": "bok17-32",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok53-220",
+  "nodes": [
+    {
+      "id": "bok53-220",
+      "label": "Ólafur Sigurðsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok29-14",
+      "label": "Herborg Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok45-287",
+      "label": "Kristín Guðrún Ólafsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1859
+    }
+  ],
+  "links": [
+    {
+      "source": "bok53-220",
+      "target": "bok29-14",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok53-220",
+      "target": "bok45-287",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok12-147",
+  "nodes": [
+    {
+      "id": "bok12-147",
+      "label": "Elísabet Einarsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1752
+    },
+    {
+      "id": "bok29-8",
+      "label": "Herborg Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1783
+    },
+    {
+      "id": "bok52-44",
+      "label": "María Guðmundsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1784
+    }
+  ],
+  "links": [
+    {
+      "source": "bok12-147",
+      "target": "bok29-8",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok12-147",
+      "target": "bok52-44",
+      "type": "parent_of"
+    }
+  ]
+}

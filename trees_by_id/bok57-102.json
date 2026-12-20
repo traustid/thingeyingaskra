@@ -1,0 +1,38 @@
+{
+  "root_id": "bok57-102",
+  "nodes": [
+    {
+      "id": "bok57-102",
+      "label": "Sesselja Snorradóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1761
+    },
+    {
+      "id": "bok17-110",
+      "label": "Guðmundur Sigurðsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1768
+    },
+    {
+      "id": "bok50-52",
+      "label": "Magnús Guðmundsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1796
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-102",
+      "target": "bok17-110",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok57-102",
+      "target": "bok50-52",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok28-21",
+  "nodes": [
+    {
+      "id": "bok28-21",
+      "label": "Helga Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok16-6",
+      "label": "Guðlaug Árnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1753
+    },
+    {
+      "id": "bok67-30",
+      "label": "Tómas Magnússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1782
+    },
+    {
+      "id": "bok41-51",
+      "label": "Jón Magnússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1787
+    }
+  ],
+  "links": [
+    {
+      "source": "bok16-6",
+      "target": "bok28-21",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-6",
+      "target": "bok67-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-6",
+      "target": "bok41-51",
+      "type": "parent_of"
+    }
+  ]
+}

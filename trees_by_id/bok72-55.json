@@ -1,0 +1,62 @@
+{
+  "root_id": "bok72-55",
+  "nodes": [
+    {
+      "id": "bok72-55",
+      "label": "Þuríður Jónasdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok13-155",
+      "label": "Friðfinnur Þorkelsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1842
+    },
+    {
+      "id": "bok43-16",
+      "label": "Jónína Guðrún Friðfinnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok58-99",
+      "label": "Sigríður Helga Friðfinnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok59-249",
+      "label": "Sigrún Friðfinnsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1879
+    }
+  ],
+  "links": [
+    {
+      "source": "bok72-55",
+      "target": "bok13-155",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok72-55",
+      "target": "bok43-16",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-55",
+      "target": "bok58-99",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-55",
+      "target": "bok59-249",
+      "type": "parent_of"
+    }
+  ]
+}

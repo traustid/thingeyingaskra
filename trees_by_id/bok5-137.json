@@ -1,0 +1,50 @@
+{
+  "root_id": "bok5-137",
+  "nodes": [
+    {
+      "id": "bok5-137",
+      "label": "Ásta Daníelsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok41-154",
+      "label": "Jón Sigfússon",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1825
+    },
+    {
+      "id": "bok43-213",
+      "label": "Júlíana Margrét Jónsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok24-144",
+      "label": "Gunnlaugur Baldvin Jónsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1859
+    }
+  ],
+  "links": [
+    {
+      "source": "bok5-137",
+      "target": "bok41-154",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-154",
+      "target": "bok43-213",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-154",
+      "target": "bok24-144",
+      "type": "parent_of"
+    }
+  ]
+}

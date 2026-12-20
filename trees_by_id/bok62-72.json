@@ -1,0 +1,38 @@
+{
+  "root_id": "bok62-72",
+  "nodes": [
+    {
+      "id": "bok62-72",
+      "label": "Sigurður Kristjánsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok48-169",
+      "label": "Kristján Sigurðsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1782
+    },
+    {
+      "id": "bok72-117",
+      "label": "Þuríður Þorsteinsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1779
+    }
+  ],
+  "links": [
+    {
+      "source": "bok48-169",
+      "target": "bok62-72",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-117",
+      "target": "bok62-72",
+      "type": "parent_of"
+    }
+  ]
+}

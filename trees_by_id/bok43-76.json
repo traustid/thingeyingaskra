@@ -1,0 +1,91 @@
+{
+  "root_id": "bok43-76",
+  "nodes": [
+    {
+      "id": "bok43-76",
+      "label": "Jónína Ingibjörg Jónsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1870
+    },
+    {
+      "id": "bok29-94",
+      "label": "Hildur Friðriksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1841
+    },
+    {
+      "id": "bok48-36",
+      "label": "Kristján Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok13-203",
+      "label": "Friðrik Magnússon",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok50-105",
+      "label": "Magnús Magnússon",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1764
+    },
+    {
+      "id": "bok29-96",
+      "label": "Hildur Gísladóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok59-38",
+      "label": "Sigríður Magnúsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1795
+    }
+  ],
+  "links": [
+    {
+      "source": "bok29-94",
+      "target": "bok43-76",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-94",
+      "target": "bok48-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-203",
+      "target": "bok29-94",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-105",
+      "target": "bok13-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-96",
+      "target": "bok13-203",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-105",
+      "target": "bok59-38",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok29-96",
+      "target": "bok59-38",
+      "type": "parent_of"
+    }
+  ]
+}

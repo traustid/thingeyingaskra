@@ -1,0 +1,207 @@
+{
+  "root_id": "bok17-170",
+  "nodes": [
+    {
+      "id": "bok17-170",
+      "label": "Guðni Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1876
+    },
+    {
+      "id": "bok38-32",
+      "label": "Jón Guðmundsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1838
+    },
+    {
+      "id": "bok43-89",
+      "label": "Jónína Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1872
+    },
+    {
+      "id": "bok55-105",
+      "label": "Guðmundur Páll Jónsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1884
+    },
+    {
+      "id": "bok17-37",
+      "label": "Guðmundur Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1806
+    },
+    {
+      "id": "bok25-192",
+      "label": "Halldóra Jóhannesdóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1808
+    },
+    {
+      "id": "bok38-90",
+      "label": "Jón Halldórsson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1765
+    },
+    {
+      "id": "bok28-17",
+      "label": "Helga Magnúsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok36-163",
+      "label": "Jóhannes Magnússon",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok20-56",
+      "label": "Guðrún Guðmundsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok25-80",
+      "label": "Halldór Jónsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1798
+    },
+    {
+      "id": "bok65-281",
+      "label": "Steinunn Jónsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok9-138",
+      "label": "Bóthildur Jóhannesdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok51-78",
+      "label": "Margrét Jóhannesdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1810
+    },
+    {
+      "id": "bok53-160",
+      "label": "Ólafur Jóhannesson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1814
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-32",
+      "target": "bok17-170",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-32",
+      "target": "bok43-89",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-32",
+      "target": "bok55-105",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok17-37",
+      "target": "bok38-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-192",
+      "target": "bok38-32",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-90",
+      "target": "bok17-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-17",
+      "target": "bok17-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-163",
+      "target": "bok25-192",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-56",
+      "target": "bok25-192",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-90",
+      "target": "bok25-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-90",
+      "target": "bok65-281",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-17",
+      "target": "bok25-80",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-17",
+      "target": "bok65-281",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-163",
+      "target": "bok9-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-163",
+      "target": "bok51-78",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok36-163",
+      "target": "bok53-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-56",
+      "target": "bok9-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-56",
+      "target": "bok51-78",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok20-56",
+      "target": "bok53-160",
+      "type": "parent_of"
+    }
+  ]
+}

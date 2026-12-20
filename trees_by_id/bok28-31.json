@@ -1,0 +1,98 @@
+{
+  "root_id": "bok28-31",
+  "nodes": [
+    {
+      "id": "bok28-31",
+      "label": "Helga Ólafsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1797
+    },
+    {
+      "id": "bok3-68",
+      "label": "Antoníus Jónsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1785
+    },
+    {
+      "id": "bok56-67",
+      "label": "Rannveig Antoníusdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1824
+    },
+    {
+      "id": "bok19-55",
+      "label": "Guðrún Antoníusdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1828
+    },
+    {
+      "id": "bok3-67",
+      "label": "Antoníus Antoníusson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok28-33",
+      "label": "Antonia Helga Ólafsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok42-183",
+      "label": "Jónas Ólafsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok3-69",
+      "label": "Antoníus Ólafsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1859
+    }
+  ],
+  "links": [
+    {
+      "source": "bok28-31",
+      "target": "bok3-68",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok28-31",
+      "target": "bok56-67",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-31",
+      "target": "bok19-55",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok28-31",
+      "target": "bok3-67",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-55",
+      "target": "bok28-33",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-55",
+      "target": "bok42-183",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok19-55",
+      "target": "bok3-69",
+      "type": "parent_of"
+    }
+  ]
+}

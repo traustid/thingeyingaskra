@@ -1,0 +1,38 @@
+{
+  "root_id": "bok19-255",
+  "nodes": [
+    {
+      "id": "bok19-255",
+      "label": "Guðrún Jósefína Benediktsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1884
+    },
+    {
+      "id": "bok47-18",
+      "label": "Kristjana Elín Benediktsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok43-239",
+      "label": "Jörgen Pétur Benediktsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1884
+    }
+  ],
+  "links": [
+    {
+      "source": "bok47-18",
+      "target": "bok19-255",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok47-18",
+      "target": "bok43-239",
+      "type": "parent_of"
+    }
+  ]
+}

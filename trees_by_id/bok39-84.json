@@ -1,0 +1,62 @@
+{
+  "root_id": "bok39-84",
+  "nodes": [
+    {
+      "id": "bok39-84",
+      "label": "Jón Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1738
+    },
+    {
+      "id": "bok54-50",
+      "label": "Ólöf Árnadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1757
+    },
+    {
+      "id": "bok54-52",
+      "label": "Ólöf Árnadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok54-53",
+      "label": "Ólöf Árnadóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1776
+    },
+    {
+      "id": "bok39-185",
+      "label": "Jón Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1814
+    }
+  ],
+  "links": [
+    {
+      "source": "bok39-84",
+      "target": "bok54-50",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-84",
+      "target": "bok54-52",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-84",
+      "target": "bok54-53",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok39-84",
+      "target": "bok39-185",
+      "type": "parent_of"
+    }
+  ]
+}

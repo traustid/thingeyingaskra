@@ -1,0 +1,38 @@
+{
+  "root_id": "bok57-20",
+  "nodes": [
+    {
+      "id": "bok57-20",
+      "label": "Salómon Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok70-86",
+      "label": "Þorkatla Jónsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1760
+    },
+    {
+      "id": "bok28-13",
+      "label": "Helga Kristjánsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1800
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-20",
+      "target": "bok70-86",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok57-20",
+      "target": "bok28-13",
+      "type": "spouse_of"
+    }
+  ]
+}

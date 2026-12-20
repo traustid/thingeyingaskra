@@ -1,0 +1,38 @@
+{
+  "root_id": "bok56-30",
+  "nodes": [
+    {
+      "id": "bok56-30",
+      "label": "Ragnhildur Indriðadóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1739
+    },
+    {
+      "id": "bok31-34",
+      "label": "Indriði Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1708
+    },
+    {
+      "id": "bok65-67",
+      "label": "Stefán Indriðason",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1758
+    }
+  ],
+  "links": [
+    {
+      "source": "bok31-34",
+      "target": "bok56-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-34",
+      "target": "bok65-67",
+      "type": "parent_of"
+    }
+  ]
+}

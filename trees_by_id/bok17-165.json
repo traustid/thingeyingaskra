@@ -1,0 +1,122 @@
+{
+  "root_id": "bok17-165",
+  "nodes": [
+    {
+      "id": "bok17-165",
+      "label": "Guðni Illugi Jóhannsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1858
+    },
+    {
+      "id": "bok34-57",
+      "label": "Jóhann Eiríksson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1831
+    },
+    {
+      "id": "bok8-24",
+      "label": "Björg Eiríksdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1837
+    },
+    {
+      "id": "bok11-138",
+      "label": "Eiríkur Björnsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok16-109",
+      "label": "Guðleif Illugadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok9-107",
+      "label": "Björn Þórðarson",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok60-191",
+      "label": "Sigurbjörg Þorgrímsdóttir",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok37-113",
+      "label": "Jón Björnsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1812
+    },
+    {
+      "id": "bok56-74",
+      "label": "Rannveig Björnsdóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok8-57",
+      "label": "Björg Illugadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1807
+    }
+  ],
+  "links": [
+    {
+      "source": "bok34-57",
+      "target": "bok17-165",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok8-24",
+      "target": "bok17-165",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok11-138",
+      "target": "bok8-24",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok16-109",
+      "target": "bok8-24",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-107",
+      "target": "bok11-138",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-191",
+      "target": "bok16-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-107",
+      "target": "bok37-113",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-107",
+      "target": "bok56-74",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok60-191",
+      "target": "bok8-57",
+      "type": "parent_of"
+    }
+  ]
+}

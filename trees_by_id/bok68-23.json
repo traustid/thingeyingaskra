@@ -1,0 +1,50 @@
+{
+  "root_id": "bok68-23",
+  "nodes": [
+    {
+      "id": "bok68-23",
+      "label": "Valgerður Erlendsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok65-145",
+      "label": "Stefán Stefánsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1849
+    },
+    {
+      "id": "bok64-320",
+      "label": "Sólveig Stefánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1879
+    },
+    {
+      "id": "bok26-43",
+      "label": "Hallfríður Stefanía Stefánsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1884
+    }
+  ],
+  "links": [
+    {
+      "source": "bok68-23",
+      "target": "bok65-145",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok68-23",
+      "target": "bok64-320",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-23",
+      "target": "bok26-43",
+      "type": "parent_of"
+    }
+  ]
+}

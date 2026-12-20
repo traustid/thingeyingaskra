@@ -1,0 +1,89 @@
+{
+  "root_id": "bok41-223",
+  "nodes": [
+    {
+      "id": "bok41-223",
+      "label": "Jón Skúlason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok64-127",
+      "label": "Skúli Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1744
+    },
+    {
+      "id": "bok72-30",
+      "label": "Þuríður Gísladóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1759
+    },
+    {
+      "id": "bok15-15",
+      "label": "Gróa Skúladóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1793
+    },
+    {
+      "id": "bok26-42",
+      "label": "Hallfríður Skúladóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok30-174",
+      "label": "Hólmfríður Skúladóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1797
+    }
+  ],
+  "links": [
+    {
+      "source": "bok64-127",
+      "target": "bok41-223",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-30",
+      "target": "bok41-223",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-127",
+      "target": "bok15-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-127",
+      "target": "bok26-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok64-127",
+      "target": "bok30-174",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-30",
+      "target": "bok15-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-30",
+      "target": "bok26-42",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok72-30",
+      "target": "bok30-174",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "root_id": "bok47-193",
+  "nodes": [
+    {
+      "id": "bok47-193",
+      "label": "Kristrún Halldórsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok25-29",
+      "label": "Halldór Björnsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1743
+    },
+    {
+      "id": "bok69-226",
+      "label": "Þórdís Bjarnadóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1738
+    },
+    {
+      "id": "bok9-15",
+      "label": "Björn Halldórsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1774
+    },
+    {
+      "id": "bok8-43",
+      "label": "Björg Halldórsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1778
+    }
+  ],
+  "links": [
+    {
+      "source": "bok25-29",
+      "target": "bok47-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-226",
+      "target": "bok47-193",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-29",
+      "target": "bok9-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-29",
+      "target": "bok8-43",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-226",
+      "target": "bok9-15",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok69-226",
+      "target": "bok8-43",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "root_id": "bok59-209",
+  "nodes": [
+    {
+      "id": "bok59-209",
+      "label": "Sigríður Þorgrímsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1813
+    },
+    {
+      "id": "bok70-65",
+      "label": "Þorgrímur Jónsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok25-161",
+      "label": "Halldóra Guðmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1780
+    },
+    {
+      "id": "bok41-330",
+      "label": "Jón Þorgrímsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1804
+    },
+    {
+      "id": "bok60-207",
+      "label": "Sigurbjörg Þorgrímsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1807
+    },
+    {
+      "id": "bok41-327",
+      "label": "Jón Þorgrímsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1726
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-65",
+      "target": "bok59-209",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-161",
+      "target": "bok59-209",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-65",
+      "target": "bok41-330",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-65",
+      "target": "bok60-207",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-161",
+      "target": "bok41-330",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok25-161",
+      "target": "bok60-207",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok41-327",
+      "target": "bok70-65",
+      "type": "parent_of"
+    }
+  ]
+}

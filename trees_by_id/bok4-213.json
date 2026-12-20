@@ -1,0 +1,50 @@
+{
+  "root_id": "bok4-213",
+  "nodes": [
+    {
+      "id": "bok4-213",
+      "label": "Arnþrúður Magnúsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok9-96",
+      "label": "Björn Sigurgeirsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1871
+    },
+    {
+      "id": "bok33-11",
+      "label": "Jakob Björnsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok13-157",
+      "label": "Friðgeir Björnsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1899
+    }
+  ],
+  "links": [
+    {
+      "source": "bok4-213",
+      "target": "bok9-96",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-96",
+      "target": "bok33-11",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok9-96",
+      "target": "bok13-157",
+      "type": "parent_of"
+    }
+  ]
+}

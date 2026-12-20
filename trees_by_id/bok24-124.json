@@ -1,0 +1,72 @@
+{
+  "root_id": "bok24-124",
+  "nodes": [
+    {
+      "id": "bok24-124",
+      "label": "Gunnar Magnússon",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1834
+    },
+    {
+      "id": "bok50-61",
+      "label": "Magnús Gunnarsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok7-40",
+      "label": "Bergþóra Randversdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok56-64",
+      "label": "Randver Magnússon",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1827
+    },
+    {
+      "id": "bok22-119",
+      "label": "Guðrún Magnúsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1828
+    }
+  ],
+  "links": [
+    {
+      "source": "bok50-61",
+      "target": "bok24-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-40",
+      "target": "bok24-124",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-61",
+      "target": "bok56-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok50-61",
+      "target": "bok22-119",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-40",
+      "target": "bok56-64",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-40",
+      "target": "bok22-119",
+      "type": "parent_of"
+    }
+  ]
+}

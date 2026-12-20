@@ -1,0 +1,98 @@
+{
+  "root_id": "bok23-87",
+  "nodes": [
+    {
+      "id": "bok23-87",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1739
+    },
+    {
+      "id": "bok14-174",
+      "label": "Grímur Hallgrímsson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1745
+    },
+    {
+      "id": "bok10-36",
+      "label": "Davíð Grímsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1770
+    },
+    {
+      "id": "bok71-37",
+      "label": "Þorsteinn Grímsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok19-175",
+      "label": "Guðrún Davíðsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok57-37",
+      "label": "Sesselja Davíðsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok26-149",
+      "label": "Hallgrímur Þorsteinsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok24-53",
+      "label": "Guðrún Þorsteinsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1806
+    }
+  ],
+  "links": [
+    {
+      "source": "bok23-87",
+      "target": "bok14-174",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok23-87",
+      "target": "bok10-36",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-87",
+      "target": "bok71-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-36",
+      "target": "bok19-175",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-36",
+      "target": "bok57-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-37",
+      "target": "bok26-149",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok71-37",
+      "target": "bok24-53",
+      "type": "parent_of"
+    }
+  ]
+}

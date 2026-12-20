@@ -1,0 +1,55 @@
+{
+  "root_id": "bok62-117",
+  "nodes": [
+    {
+      "id": "bok62-117",
+      "label": "Sigurður Sigmundsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1788
+    },
+    {
+      "id": "bok57-187",
+      "label": "Sigmundur Árnason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1743
+    },
+    {
+      "id": "bok66-20",
+      "label": "Steinvör Guðmundsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1748
+    },
+    {
+      "id": "bok28-49",
+      "label": "Helga Sigmundsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1790
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-187",
+      "target": "bok62-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-20",
+      "target": "bok62-117",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-187",
+      "target": "bok28-49",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok66-20",
+      "target": "bok28-49",
+      "type": "parent_of"
+    }
+  ]
+}

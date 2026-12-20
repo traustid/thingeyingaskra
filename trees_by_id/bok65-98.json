@@ -1,0 +1,67 @@
+{
+  "root_id": "bok65-98",
+  "nodes": [
+    {
+      "id": "bok65-98",
+      "label": "Stefán Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1897
+    },
+    {
+      "id": "bok38-77",
+      "label": "Jón Gunnlaugsson",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1867
+    },
+    {
+      "id": "bok7-43",
+      "label": "Bergþóra Stefanía Stefánsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1864
+    },
+    {
+      "id": "bok21-35",
+      "label": "Guðrún Jónsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1895
+    },
+    {
+      "id": "bok23-103",
+      "label": "Guðrún Sigurðardóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1829
+    }
+  ],
+  "links": [
+    {
+      "source": "bok38-77",
+      "target": "bok65-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-43",
+      "target": "bok65-98",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok38-77",
+      "target": "bok21-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok7-43",
+      "target": "bok21-35",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok23-103",
+      "target": "bok7-43",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "root_id": "bok6-204",
+  "nodes": [
+    {
+      "id": "bok6-204",
+      "label": "Benedikt Pétursson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1839
+    },
+    {
+      "id": "bok60-181",
+      "label": "Sigurbjörg Sigurðardóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1832
+    },
+    {
+      "id": "bok61-31",
+      "label": "Sigurður Tryggvi Benediktsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1863
+    },
+    {
+      "id": "bok31-106",
+      "label": "Ingibjörg Benediktsdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1865
+    }
+  ],
+  "links": [
+    {
+      "source": "bok6-204",
+      "target": "bok60-181",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok6-204",
+      "target": "bok61-31",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-204",
+      "target": "bok31-106",
+      "type": "parent_of"
+    }
+  ]
+}

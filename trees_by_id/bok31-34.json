@@ -1,0 +1,98 @@
+{
+  "root_id": "bok31-34",
+  "nodes": [
+    {
+      "id": "bok31-34",
+      "label": "Indriði Árnason",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1708
+    },
+    {
+      "id": "bok31-124",
+      "label": "Ingibjörg Björnsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1727
+    },
+    {
+      "id": "bok56-30",
+      "label": "Ragnhildur Indriðadóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1739
+    },
+    {
+      "id": "bok65-67",
+      "label": "Stefán Indriðason",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1758
+    },
+    {
+      "id": "bok46-50",
+      "label": "Kristin Stefánsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1783
+    },
+    {
+      "id": "bok31-68",
+      "label": "Indriði Stefánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1789
+    },
+    {
+      "id": "bok53-230",
+      "label": "Ólafur Stefánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1790
+    },
+    {
+      "id": "bok17-119",
+      "label": "Guðmundur Stefánsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1793
+    }
+  ],
+  "links": [
+    {
+      "source": "bok31-34",
+      "target": "bok31-124",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok31-34",
+      "target": "bok56-30",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-34",
+      "target": "bok65-67",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-67",
+      "target": "bok46-50",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-67",
+      "target": "bok31-68",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-67",
+      "target": "bok53-230",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-67",
+      "target": "bok17-119",
+      "type": "parent_of"
+    }
+  ]
+}

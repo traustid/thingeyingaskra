@@ -1,0 +1,86 @@
+{
+  "root_id": "bok3-46",
+  "nodes": [
+    {
+      "id": "bok3-46",
+      "label": "Anna Sveinsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1854
+    },
+    {
+      "id": "bok57-214",
+      "label": "Signý Ásgrímsdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1820
+    },
+    {
+      "id": "bok33-146",
+      "label": "Signý Jakobína Sveinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok57-254",
+      "label": "Signý Jakobína Sveinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1851
+    },
+    {
+      "id": "bok5-60",
+      "label": "Ásgrímur Sveinsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1857
+    },
+    {
+      "id": "bok18-220",
+      "label": "Guðný Sveinsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1859
+    },
+    {
+      "id": "bok5-54",
+      "label": "Ásgrímur Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1763
+    }
+  ],
+  "links": [
+    {
+      "source": "bok57-214",
+      "target": "bok3-46",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-214",
+      "target": "bok33-146",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-214",
+      "target": "bok57-254",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-214",
+      "target": "bok5-60",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok57-214",
+      "target": "bok18-220",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok5-54",
+      "target": "bok57-214",
+      "type": "parent_of"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "root_id": "bok10-76",
+  "nodes": [
+    {
+      "id": "bok10-76",
+      "label": "Dínus Þorláksson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1743
+    },
+    {
+      "id": "bok4-37",
+      "label": "Árni Dínusson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1772
+    },
+    {
+      "id": "bok8-22",
+      "label": "Björg Dínusdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1774
+    }
+  ],
+  "links": [
+    {
+      "source": "bok10-76",
+      "target": "bok4-37",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok10-76",
+      "target": "bok8-22",
+      "type": "parent_of"
+    }
+  ]
+}

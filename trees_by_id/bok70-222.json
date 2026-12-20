@@ -1,0 +1,98 @@
+{
+  "root_id": "bok70-222",
+  "nodes": [
+    {
+      "id": "bok70-222",
+      "label": "Þórður Þórðarson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1777
+    },
+    {
+      "id": "bok59-62",
+      "label": "Sigríður Ólafsdóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1769
+    },
+    {
+      "id": "bok17-127",
+      "label": "Guðmundur Þórðarson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1799
+    },
+    {
+      "id": "bok25-278",
+      "label": "Halldóra Þórðardóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1801
+    },
+    {
+      "id": "bok70-224",
+      "label": "Þórður Þórðarson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1809
+    },
+    {
+      "id": "bok62-212",
+      "label": "Sigurður Þórðarson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1816
+    },
+    {
+      "id": "bok65-165",
+      "label": "Stefán Þórðarson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1818
+    },
+    {
+      "id": "bok65-188",
+      "label": "Stefanía Stefánsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1851
+    }
+  ],
+  "links": [
+    {
+      "source": "bok70-222",
+      "target": "bok59-62",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok70-222",
+      "target": "bok17-127",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-222",
+      "target": "bok25-278",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-222",
+      "target": "bok70-224",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-222",
+      "target": "bok62-212",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok70-222",
+      "target": "bok65-165",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok65-165",
+      "target": "bok65-188",
+      "type": "parent_of"
+    }
+  ]
+}

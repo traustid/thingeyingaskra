@@ -1,0 +1,38 @@
+{
+  "root_id": "bok55-208",
+  "nodes": [
+    {
+      "id": "bok55-208",
+      "label": "Pétur Jónsson",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1850
+    },
+    {
+      "id": "bok28-77",
+      "label": "Helga Skúladóttir",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1866
+    },
+    {
+      "id": "bok35-143",
+      "label": "Jóhanna Sigríður Pétursdóttir",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1888
+    }
+  ],
+  "links": [
+    {
+      "source": "bok55-208",
+      "target": "bok28-77",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok55-208",
+      "target": "bok35-143",
+      "type": "parent_of"
+    }
+  ]
+}

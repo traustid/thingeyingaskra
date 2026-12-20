@@ -1,0 +1,72 @@
+{
+  "root_id": "bok12-131",
+  "nodes": [
+    {
+      "id": "bok12-131",
+      "label": "Elínborg Kristjánsdóttir",
+      "generation": 0,
+      "relation": "self",
+      "birth_year": 1796
+    },
+    {
+      "id": "bok46-233",
+      "label": "Kristján Helgason",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1766
+    },
+    {
+      "id": "bok68-182",
+      "label": "Vilborg Pétursdóttir",
+      "generation": -1,
+      "relation": "parent",
+      "birth_year": 1763
+    },
+    {
+      "id": "bok24-160",
+      "label": "Gunnlaugur Kristjánsson",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1795
+    },
+    {
+      "id": "bok18-169",
+      "label": "Guðný Kristjánsdóttir",
+      "generation": 0,
+      "relation": "sibling",
+      "birth_year": 1803
+    }
+  ],
+  "links": [
+    {
+      "source": "bok46-233",
+      "target": "bok12-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-182",
+      "target": "bok12-131",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-233",
+      "target": "bok24-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok46-233",
+      "target": "bok18-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-182",
+      "target": "bok24-160",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok68-182",
+      "target": "bok18-169",
+      "type": "parent_of"
+    }
+  ]
+}
