@@ -138,7 +138,9 @@ function FamilyTree(props) {
 		</div>
 		{
 			data && <FamilyTreeGraph data={data} onClick={(event) => {
-				navigate('/einstaklingar/'+event+'/aett');
+				navigate('/einstaklingar/'+event+'/aett', {
+					preventScrollReset: true
+				});
 			}} />
 		}
 	</div>
