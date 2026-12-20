@@ -32,6 +32,8 @@ services:
     container_name: react_container
     ports:
       - "3016:80" # Maps port 80 inside Nginx to http://localhost:3000 on your machine
+    volumes:
+      - ../trees_by_id:/usr/share/nginx/html/trees_by_id:ro
     depends_on:
       - backend
     networks:
