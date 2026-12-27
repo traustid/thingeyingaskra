@@ -56,6 +56,41 @@
       "generation": 0,
       "relation": "sibling",
       "birth_year": 1884
+    },
+    {
+      "id": "bok39-159",
+      "label": "Jón Jónsson",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1800
+    },
+    {
+      "id": "bok30-70",
+      "label": "Hólmfríður Indriðadóttir",
+      "generation": -2,
+      "relation": "grandparent",
+      "birth_year": 1802
+    },
+    {
+      "id": "bok31-47",
+      "label": "Indriði Illugason",
+      "generation": -3,
+      "relation": "great_grandparent",
+      "birth_year": 1773
+    },
+    {
+      "id": "bok54-101",
+      "label": "Ólöf Indriðadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1805
+    },
+    {
+      "id": "bok26-23",
+      "label": "Hallfríður Indriðadóttir",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1809
     }
   ],
   "links": [
@@ -117,6 +152,31 @@
     {
       "source": "bok63-247",
       "target": "bok30-41",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok39-159",
+      "target": "bok13-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-70",
+      "target": "bok13-169",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-47",
+      "target": "bok30-70",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-47",
+      "target": "bok54-101",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok31-47",
+      "target": "bok26-23",
       "type": "parent_of"
     }
   ]

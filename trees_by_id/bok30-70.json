@@ -79,6 +79,13 @@
       "birth_year": 1845
     },
     {
+      "id": "bok13-169",
+      "label": "Friðlaugur Jónsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1849
+    },
+    {
       "id": "bok60-85",
       "label": "Sigurbjörg Agústína Friðbjörnsdóttir",
       "generation": 2,
@@ -182,6 +189,48 @@
       "generation": 2,
       "relation": "grandchild",
       "birth_year": 1882
+    },
+    {
+      "id": "bok29-79",
+      "label": "Hernit Friðlaugsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1873
+    },
+    {
+      "id": "bok45-88",
+      "label": "Kristín Sigurlaug Friðlaugsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1875
+    },
+    {
+      "id": "bok6-40",
+      "label": "Baldvin Friðlaugsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1877
+    },
+    {
+      "id": "bok68-228",
+      "label": "Vilhjálmur Friðlaugsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1879
+    },
+    {
+      "id": "bok36-41",
+      "label": "Jóhannes Friðlaugsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1882
+    },
+    {
+      "id": "bok30-41",
+      "label": "Hólmfríður Friðlaugsdóttir",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1884
     }
   ],
   "links": [
@@ -233,6 +282,11 @@
     {
       "source": "bok30-70",
       "target": "bok30-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-70",
+      "target": "bok13-169",
       "type": "parent_of"
     },
     {
@@ -308,6 +362,36 @@
     {
       "source": "bok30-109",
       "target": "bok24-17",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-169",
+      "target": "bok29-79",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-169",
+      "target": "bok45-88",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-169",
+      "target": "bok6-40",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-169",
+      "target": "bok68-228",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-169",
+      "target": "bok36-41",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok13-169",
+      "target": "bok30-41",
       "type": "parent_of"
     }
   ]

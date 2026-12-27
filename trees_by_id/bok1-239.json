@@ -107,6 +107,13 @@
       "birth_year": 1840
     },
     {
+      "id": "bok6-93",
+      "label": "Benedikt Andrésson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1842
+    },
+    {
       "id": "bok56-120",
       "label": "Rebekka Andrésdóttir",
       "generation": 1,
@@ -259,6 +266,13 @@
       "generation": 2,
       "relation": "grandchild",
       "birth_year": 1881
+    },
+    {
+      "id": "bok46-153",
+      "label": "Kristján Benediktsson",
+      "generation": 2,
+      "relation": "grandchild",
+      "birth_year": 1867
     }
   ],
   "links": [
@@ -340,6 +354,11 @@
     {
       "source": "bok1-239",
       "target": "bok1-229",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok1-239",
+      "target": "bok6-93",
       "type": "parent_of"
     },
     {
@@ -450,6 +469,11 @@
     {
       "source": "bok1-229",
       "target": "bok55-39",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok6-93",
+      "target": "bok46-153",
       "type": "parent_of"
     }
   ]

@@ -341,7 +341,7 @@ export default function Person() {
 					}
 				</Panel>
 
-				<TabContainer personId={personId} tabs={[
+				<TabContainer rootPath="/einstaklingar/" personId={personId} tabs={[
 					{
 						title: 'Búsetusaga',
 						tabName: 'buseta',

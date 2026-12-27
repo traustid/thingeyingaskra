@@ -3,11 +3,60 @@
   "nodes": [
     {
       "id": "bok45-293",
-      "label": "Ingibjörg Kristín Pétursdóttir",
+      "label": "Kristín Ingibjörg Pétursdóttir",
       "generation": 0,
       "relation": "self",
       "birth_year": 1872
+    },
+    {
+      "id": "bok63-62",
+      "label": "Sigurgeir Tómasson",
+      "generation": 0,
+      "relation": "spouse",
+      "birth_year": 1860
+    },
+    {
+      "id": "bok41-212",
+      "label": "Jón Sigurgeirsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1894
+    },
+    {
+      "id": "bok55-238",
+      "label": "Pétur Sigurgeirsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1896
+    },
+    {
+      "id": "bok62-163",
+      "label": "Sigurður Sigurgeirsson",
+      "generation": 1,
+      "relation": "child",
+      "birth_year": 1899
     }
   ],
-  "links": []
+  "links": [
+    {
+      "source": "bok45-293",
+      "target": "bok63-62",
+      "type": "spouse_of"
+    },
+    {
+      "source": "bok45-293",
+      "target": "bok41-212",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-293",
+      "target": "bok55-238",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok45-293",
+      "target": "bok62-163",
+      "type": "parent_of"
+    }
+  ]
 }
