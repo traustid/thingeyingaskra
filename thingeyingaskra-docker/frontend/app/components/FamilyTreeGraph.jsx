@@ -12,6 +12,18 @@ const RELATION_COLORS = {
   grandchild: "#c08d0c",
 };
 
+const RELATION_TRANSLATIONS = {
+  self: "",
+  parent: "foreldri",
+  spouse: "maki",
+  grandparent: "afi/amma",
+  great_grandparent: "langafi/langamma",
+  grandparent_sibling: "systkin langafa/langömmu",
+  sibling: "systkin",
+  child: "barn",
+  grandchild: "barnabarn",
+};
+
 const DIMMED_STROKE = "#cbd5e1";
 const DIMMED_FILL = "#f1f5f9";
 const DIMMED_TEXT = "#94a3b8";
@@ -583,7 +595,7 @@ export default function FamilyTreeGraph({
                   </text>
                 )}
                 <title>
-                  {`${label}${node.birth_year ? ` (f. ${node.birth_year})` : ""} — ${node.relation} [gen ${node.generation}]`}
+                  {`${label}${node.birth_year ? ` (f. ${node.birth_year})` : ""} — ${RELATION_TRANSLATIONS[node.relation]}`}
                 </title>
               </g>
             );
