@@ -100,6 +100,13 @@
       "birth_year": 1845
     },
     {
+      "id": "bok13-169",
+      "label": "Friðlaugur Jónsson",
+      "generation": -2,
+      "relation": "grandparent_sibling",
+      "birth_year": 1849
+    },
+    {
       "id": "bok68-159",
       "label": "Vigfús Sigurðsson",
       "generation": -2,
@@ -195,6 +202,11 @@
       "type": "parent_of"
     },
     {
+      "source": "bok39-159",
+      "target": "bok13-169",
+      "type": "parent_of"
+    },
+    {
       "source": "bok30-70",
       "target": "bok13-104",
       "type": "parent_of"
@@ -217,6 +229,11 @@
     {
       "source": "bok30-70",
       "target": "bok30-109",
+      "type": "parent_of"
+    },
+    {
+      "source": "bok30-70",
+      "target": "bok13-169",
       "type": "parent_of"
     },
     {

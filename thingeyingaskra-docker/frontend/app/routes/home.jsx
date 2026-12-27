@@ -11,14 +11,16 @@ export function meta() {
 
 export default function Home() {
 	return <div>
-		<TabContainer tabs={[
+		<TabContainer rootPath="/" tabs={[
 			{
 				'title': 'Einstaklingar',
-				'element': <Persons />
+				'element': <Persons />,
+				tabName: 'einstaklingar'
 			},
 			{
 				'title': 'Staðir',
-				'element': <Places />
+				'element': <Places />,
+				tabName: 'stadir'
 			}
 		]} />
 	</div>
